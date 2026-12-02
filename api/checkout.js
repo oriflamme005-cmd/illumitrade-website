@@ -38,6 +38,10 @@ function bfOn(early, now) {
   return now >= BF.from || (!!early && now >= BF.earlyFrom);
 }
 
+// Promo codes can be typed in the checkout or carried by /lp?promo=CODE. Only these plans accept one (the Stripe coupon is also limited to them).
+const PROMO_PLANS = new Set(['m6']);
+const PROMO_RE = /^[A-Za-z0-9-]{3,40}$/;
+
 const ALLOWED_HOSTS = /(^|\.)illumitrade\.com$|\.vercel\.app$|^localhost(:\d+)?$/;
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const USERNAME_RE = /^[A-Za-z0-9_.\-]{2,40}$/;
@@ -185,6 +189,8 @@ module.exports = async (req, res) => {
   const username = String(body.username || '').trim().replace(/^@/, '').slice(0, 40);
   const earlyFlag = body.early === true || body.early === '1' || body.early === 1;
   const bf = plan === 'y1' && body.bf === true && bfOn(earlyFlag);
+  const promoIn = String(body.promo || '').trim();
+  const promoCode = PROMO_PLANS.has(plan) && PROMO_RE.test(promoIn) ? promoIn : '';
 
   if (!PLANS[plan]) return res.status(400).json({ error: 'Unknown plan' });
   if (!EMAIL_RE.test(email)) return res.status(400).json({ error: 'Please enter a valid email.', field: 'email' });
@@ -219,13 +225,37 @@ module.exports = async (req, res) => {
       params.payment_intent_data = { metadata: meta, description: label };
     }
 
-    const session = await stripe('POST', '/checkout/sessions', params);
+    // promo code from the link (/lp?promo=CODE): applied only if it exists and is active; otherwise ignored
+    let appliedPromo = null;
+    if (promoCode) {
+      try {
+        const r = await stripe('GET', '/promotion_codes', { code: promoCode, active: 'true', limit: 1 });
+        const pc = r.data && r.data[0];
+        if (pc && pc.id) appliedPromo = { id: pc.id, code: pc.code };
+      } catch (e) { console.error('[checkout] promo lookup', e.message); }
+    }
+    let session;
+    if (appliedPromo) {
+      try {
+        session = await stripe('POST', '/checkout/sessions', {
+          ...params,
+          allow_promotion_codes: undefined,            // Stripe refuses both at once
+          discounts: { 0: { promotion_code: appliedPromo.id } },
+          metadata: { ...meta, promo_code: appliedPromo.code },
+        });
+      } catch (e) {
+        console.error('[checkout] promo session, retrying without it:', e.message);
+        appliedPromo = null;
+      }
+    }
+    if (!session) session = await stripe('POST', '/checkout/sessions', params);
     return res.status(200).json({
       clientSecret: session.client_secret,
       publishableKey: process.env.STRIPE_PUBLISHABLE_KEY,
       mode: p.mode,
       trialDays: p.trialDays,
       bf,
+      promo: appliedPromo ? appliedPromo.code : null,
     });
   } catch (err) {
     console.error('[checkout]', plan, err.message);
