@@ -41,6 +41,8 @@ function bfOn(early, now) {
 // Promo codes can be typed in the checkout or carried by /lp?promo=CODE. Only these plans accept one (the Stripe coupon is also limited to them).
 const PROMO_PLANS = new Set(['m6']);
 const PROMO_RE = /^[A-Za-z0-9-]{3,40}$/;
+// Known promotion codes (id of the promotion code + its coupon), used if the live lookup is not allowed for this API key.
+const PROMO_KNOWN = { DIAMOND20: { promotion_code: 'promo_1Ui7f0Bt72v6u5uxSBLnyEvk', coupon: 'diamond20-6m' } };
 
 const ALLOWED_HOSTS = /(^|\.)illumitrade\.com$|\.vercel\.app$|^localhost(:\d+)?$/;
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
@@ -225,27 +227,36 @@ module.exports = async (req, res) => {
       params.payment_intent_data = { metadata: meta, description: label };
     }
 
-    // promo code from the link (/lp?promo=CODE): applied only if it exists and is active; otherwise ignored
+    // promo code from the link (/lp?promo=CODE): applied only if it exists and is active; otherwise ignored.
+    // Order: (1) look the code up live, (2) known promotion-code id, (3) the coupon itself. Each step is tried if the previous one is refused
+    // (e.g. a restricted Stripe key that cannot list promotion codes). Stripe enforces the expiry on the code and on the coupon.
     let appliedPromo = null;
+    const promoDebug = [];
+    let session;
     if (promoCode) {
+      const candidates = [];
       try {
         const r = await stripe('GET', '/promotion_codes', { code: promoCode, active: 'true', limit: 1 });
         const pc = r.data && r.data[0];
-        if (pc && pc.id) appliedPromo = { id: pc.id, code: pc.code };
-      } catch (e) { console.error('[checkout] promo lookup', e.message); }
-    }
-    let session;
-    if (appliedPromo) {
-      try {
-        session = await stripe('POST', '/checkout/sessions', {
-          ...params,
-          allow_promotion_codes: undefined,            // Stripe refuses both at once
-          discounts: { 0: { promotion_code: appliedPromo.id } },
-          metadata: { ...meta, promo_code: appliedPromo.code },
-        });
-      } catch (e) {
-        console.error('[checkout] promo session, retrying without it:', e.message);
-        appliedPromo = null;
+        if (pc && pc.id) candidates.push({ key: 'promotion_code', val: pc.id, code: pc.code });
+        else promoDebug.push('lookup: no active code');
+      } catch (e) { console.error('[checkout] promo lookup', e.message); promoDebug.push('lookup: ' + e.message.slice(0, 160)); }
+      const known = PROMO_KNOWN[promoCode.toUpperCase()];
+      if (known && !candidates.some(c => c.val === known.promotion_code)) {
+        candidates.push({ key: 'promotion_code', val: known.promotion_code, code: promoCode.toUpperCase() });
+        candidates.push({ key: 'coupon', val: known.coupon, code: promoCode.toUpperCase() });
+      }
+      for (const c of candidates) {
+        try {
+          session = await stripe('POST', '/checkout/sessions', {
+            ...params,
+            allow_promotion_codes: undefined,            // Stripe refuses both at once
+            discounts: { 0: { [c.key]: c.val } },
+            metadata: { ...meta, promo_code: c.code },
+          });
+          appliedPromo = { id: c.val, code: c.code };
+          break;
+        } catch (e) { console.error('[checkout] promo session (' + c.key + ')', e.message); promoDebug.push(c.key + ': ' + e.message.slice(0, 160)); }
       }
     }
     if (!session) session = await stripe('POST', '/checkout/sessions', params);
@@ -256,6 +267,7 @@ module.exports = async (req, res) => {
       trialDays: p.trialDays,
       bf,
       promo: appliedPromo ? appliedPromo.code : null,
+      ...(promoCode && !appliedPromo ? { promo_debug: promoDebug } : {}),
     });
   } catch (err) {
     console.error('[checkout]', plan, err.message);
