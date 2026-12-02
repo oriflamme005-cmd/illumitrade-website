@@ -386,23 +386,6 @@ nav.scrolled{background:rgba(5,5,6,.88);border-bottom:1px solid var(--line);}
   border:1px solid var(--line);border-radius:var(--r);text-align:center;}
 .trial-banner span{color:var(--ink-2);font-size:14px;}
 .trial-banner strong{color:var(--ink);font-weight:600;}
-.bf-banner{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px;
-  max-width:760px;margin:-14px auto 36px;padding:16px 24px;background:var(--surface);
-  border:1px solid var(--accent);border-radius:var(--r);text-align:center;}
-.bf-banner[hidden]{display:none;}
-.bf-pill{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0 0 18px;padding:7px 12px 7px 8px;
-  border:1px solid var(--accent);border-radius:4px;background:rgba(95,202,189,.07);color:var(--ink-2);font-size:13px;line-height:1.35;
-  text-decoration:none;transition:background .2s,border-color .2s;}
-.bf-pill:hover{background:rgba(95,202,189,.14);}
-.bf-pill[hidden]{display:none;}
-.bf-pill .bf-pill-tag{font-family:var(--font-mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#050506;background:var(--accent);padding:3px 8px;border-radius:2px;}
-.bf-pill b{color:var(--ink,#f3f5f7);font-weight:600;}
-.bf-pill .bf-pill-go{color:var(--accent);font-family:var(--font-mono);font-size:11px;letter-spacing:.06em;}
-@media (max-width:420px){.bf-pill{font-size:12px;}.bf-pill .bf-pill-go{display:none;}}
-.bf-banner .bf-tag{font-family:var(--font-mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;
-  color:var(--accent);border:1px solid var(--accent);padding:4px 10px;border-radius:2px;}
-.bf-banner span.bf-txt{color:var(--ink-2);font-size:14px;}
-.bf-banner strong{color:var(--ink);font-weight:600;}
 .pricing-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;max-width:1000px;margin:0 auto;}
 .price-card{
   flex:1 1 290px;max-width:320px;display:flex;flex-direction:column;
@@ -438,6 +421,10 @@ nav.scrolled{background:rgba(5,5,6,.88);border-bottom:1px solid var(--line);}
 .price-card.featured .btn-plan{background:var(--ink);color:var(--void);border-color:var(--ink);}
 .price-card.featured .btn-plan:hover{background:#fff;}
 
+.more-plans{max-width:760px;margin:22px auto 0;text-align:center;}
+.more-plans summary{display:inline-block;cursor:pointer;font-family:var(--font-mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);list-style:none;border-bottom:1px solid var(--line-strong);padding-bottom:2px;}
+.more-plans summary::-webkit-details-marker{display:none;}
+.more-plans summary:hover{color:var(--accent);}
 .price-bookends{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;max-width:760px;margin:18px auto 0;}
 .price-bookend{flex:1;min-width:300px;display:flex;align-items:center;gap:16px;
   background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:18px 22px;transition:border-color .25s;}
@@ -910,6 +897,16 @@ body.co-lock .chat-fab,body.co-lock .chat{opacity:0;pointer-events:none;}
 .co-total b{font-family:var(--font-display);font-size:20px;letter-spacing:-.02em;color:var(--ink);text-transform:none;}
 .co-then{font-size:12px;color:var(--ink-faint);text-align:right;margin-bottom:6px;}
 .co-err{color:var(--ember);font-size:13px;margin-top:10px;min-height:1px;}
+.co-promo{margin:12px 0 0;font-size:12px;}
+.co-promo[hidden],.co-promo-form[hidden],.co-promo-toggle[hidden]{display:none;}
+.co-promo-toggle{background:none;border:0;padding:0;color:var(--ink-faint);font:inherit;text-decoration:underline;cursor:pointer;}
+.co-promo-toggle:hover{color:var(--ink-2);}
+.co-promo-form{display:flex;gap:8px;margin-top:8px;}
+.co-promo-form input{flex:1;min-width:0;padding:10px 12px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);color:var(--ink);font-family:var(--font-mono);font-size:16px;letter-spacing:.06em;text-transform:uppercase;}
+.co-promo-form button{padding:10px 14px;background:none;border:1px solid var(--line);border-radius:var(--r);color:var(--ink-2);font-family:var(--font-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;}
+.co-promo-msg{margin-top:6px;min-height:1px;color:var(--ink-dim);}
+.co-promo-msg.ok{color:var(--accent);}
+.co-promo-msg.bad{color:var(--ember);}
 .co-trust{margin-top:16px;text-align:center;font-family:var(--font-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-faint);}
 .co-trust b{color:var(--ink-dim);font-weight:500;}
 body.co-lock{overflow:hidden;}
@@ -988,8 +985,8 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
 <!-- DISCLAIMER BAR (ad landing page: keep it — do not replace with "latest call") -->
 <div class="urgency-bar disc-bar" role="note">
   <span class="dot"></span>
-  <span class="ub-k">7 days free</span>
-  <span class="ub-v"><b>$0 today</b> · cancel in 1 click<span class="ub-mid"> · <em>charting software, not financial advice</em></span></span>
+  <span class="ub-k">14-day guarantee</span>
+  <span class="ub-v"><b>Prepaid plans</b> · money back within 14 days<span class="ub-mid"> · <em>charting software, not financial advice</em></span></span>
 </div>
 
 <!-- NAV -->
@@ -998,15 +995,13 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
     <img src="/logo.png" alt="IllumiTrade®">
     <span class="wm">Illumi<span>Trade®</span></span>
   </a>
-  <a href="https://buy.stripe.com/bJe7sK0Jnd4t4uEfxK0Ba0b" data-plan="monthly" target="_blank" rel="noopener" class="nav-cta">Start Free Week</a>
+  <a href="https://buy.stripe.com/cNi28qeAd9She5e0CQ0Ba02" data-plan="m6" target="_blank" rel="noopener" class="nav-cta">Get 6 Months</a>
 </nav>
 
 <!-- HERO -->
 <header class="hero">
   <div class="container hero-grid">
     <div class="hero-copy">
-      <!-- Black Friday 2026: same offer as the pricing banner; hidden automatically after Dec 1 (hideBf) -->
-      <a href="#pricing" class="bf-pill" id="bf-pill"><span class="bf-pill-tag">◆ Black Friday</span><span class="bf-pill-txt">1-year plan: <b>15 months for the price of 12</b> · ends Dec 1</span><span class="bf-pill-go">See offer ↓</span></a>
       <div class="hero-badge"><span class="dia">◆</span> The ILT® indicator suite for TradingView</div>
       <h1>
         <span class="dia-wrap" aria-hidden="true">
@@ -1021,7 +1016,7 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
             </g>
           </svg>
         </span>Stop staring at charts.
-        <span class="turn">Let the Diamond tell you when to look.</span>
+        <span class="turn">Know when the big move is loading.</span>
       </h1>
       <p class="lede">ILT® reads <b>21 timeframes at once</b> on your TradingView chart. When volatility coils to an extreme, a <b>Diamond prints and your phone pings</b>. Until then, close the laptop. One color-coded dashboard shows where trend, momentum and volatility agree, and where they don't. <b>You make the call.</b></p>
       <ul class="hero-checks">
@@ -1031,10 +1026,10 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
         <li>Works on the free TradingView plan</li>
       </ul>
       <div class="hero-cta">
-        <a href="https://buy.stripe.com/bJe7sK0Jnd4t4uEfxK0Ba0b" data-plan="monthly" target="_blank" rel="noopener" class="btn">Start My Free Week <span class="arr">→</span></a>
-        <a href="#dashboard" class="btn-line">See the dashboard <span class="arr">→</span></a>
+        <a href="https://buy.stripe.com/cNi28qeAd9She5e0CQ0Ba02" data-plan="m6" target="_blank" rel="noopener" class="btn">Get 6 Months · $360 <span class="arr">→</span></a>
+        <a href="https://buy.stripe.com/bJe7sK0Jnd4t4uEfxK0Ba0b" data-plan="monthly" target="_blank" rel="noopener" class="btn-line">Or try 7 days free <span class="arr">→</span></a>
       </div>
-      <p class="hero-micro">$0 today · then $80/mo after 7 days · cancel in 1 click before then · <a href="#pricing">What's inside</a></p>
+      <p class="hero-micro">One-time payment · no auto-renew · 14-day money-back guarantee · free week: $0 today, card required · <a href="#pricing">See plans</a></p>
       <div class="hero-proof" aria-label="What members say">
         <span class="hp-rating">430+ traders since 2022 · members say</span>
         <a class="hp-pill" href="#testimonials">"A monster"</a>
@@ -1350,10 +1345,6 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
         <li><b>Free TradingView plan is enough</b><span>No paid TradingView subscription needed</span></li>
       </ul>
     </div>
-    <div class="bf-banner" id="bf-banner">
-      <span class="bf-tag">◆ Black Friday</span>
-      <span class="bf-txt"><strong>1-year plan: 15 months for the price of 12.</strong> Pay once ($699) and get 3 extra months of access. Offer ends <b id="bf-end">December 1</b>. Same 14-day money-back guarantee.</span>
-    </div>
     <div class="pq reveal" aria-label="What members say">
       <div class="pq-h"><span class="dia">◆</span> In members' own words</div>
       <div class="pq-grid">
@@ -1365,25 +1356,14 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
     </div>
     <div class="pricing-grid reveal">
       <div class="price-card featured">
-        <span class="price-tag trial">◆ Start here · first week free</span>
-        <div class="price-period">1 Month</div>
-        <div class="price-amount"><sup>$</sup>80<span class="mo">/mo</span></div>
-        <div class="price-billing">7 days free, then $80/mo until you cancel</div>
-        <div class="guar" style="visibility:hidden" aria-hidden="true">◆ 14-day money-back guarantee</div>
-        <div class="price-divider"></div>
-        
-        <div class="pay"><a href="https://buy.stripe.com/bJe7sK0Jnd4t4uEfxK0Ba0b" data-plan="monthly" target="_blank" rel="noopener" class="btn-plan">Start my free week →</a></div>
-        <div class="near-trust">$0 today · card required<br><a href="https://billing.stripe.com/p/login/cNidR877L6G56CM85i0Ba00" target="_blank" rel="noopener">Cancel in 1 click</a> before day 7 and pay nothing</div>
-      </div>
-      <div class="price-card">
-        <span class="price-tag ghost">·</span>
+        <span class="price-tag trial">◆ Recommended</span>
         <div class="price-period">6 Months <span class="best">· Save 25%</span></div>
         <div class="price-amount"><sup>$</sup>60<span class="mo">/mo</span></div>
         <div class="price-billing"><s>$480</s> <span class="now">$360 one-time</span> · <span class="save">save $120</span> · no auto-renew</div>
         <div class="guar">◆ 14-day money-back guarantee</div>
         <div class="price-divider"></div>
-        
         <div class="pay"><a href="https://buy.stripe.com/cNi28qeAd9She5e0CQ0Ba02" data-plan="m6" target="_blank" rel="noopener" class="btn-plan">Get the 6-month plan →</a></div>
+        <div class="near-trust">Or pay in 2 installments of $180: <a href="https://buy.stripe.com/4gM7sKajX5C18KUfxK0Ba0g" target="_blank" rel="noopener">split payment</a></div>
       </div>
       <div class="price-card" id="card-y1">
         <span class="price-tag ghost" data-y1="tag">·</span>
@@ -1392,11 +1372,22 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
         <div class="price-billing" data-y1="billing"><s>$960</s> <span class="now">$699 one-time</span> · <span class="save">save $261</span> · no auto-renew</div>
         <div class="guar">◆ 14-day money-back guarantee</div>
         <div class="price-divider"></div>
-        
         <div class="pay"><a href="https://buy.stripe.com/8x214m63H5C1e5egBO0Ba03" data-plan="y1" target="_blank" rel="noopener" class="btn-plan">Get the 1-year plan →</a></div>
+        <div class="near-trust">Or pay in 2 installments of $349.50: <a href="https://buy.stripe.com/6oUcN49fT9Sh8KU4T60Ba0h" target="_blank" rel="noopener">split payment</a></div>
+      </div>
+      <div class="price-card">
+        <span class="price-tag trial">◆ First week free</span>
+        <div class="price-period">1 Month</div>
+        <div class="price-amount"><sup>$</sup>80<span class="mo">/mo</span></div>
+        <div class="price-billing">7 days free, then $80/mo until you cancel</div>
+        <div class="guar" style="visibility:hidden" aria-hidden="true">◆ 14-day money-back guarantee</div>
+        <div class="price-divider"></div>
+        <div class="pay"><a href="https://buy.stripe.com/bJe7sK0Jnd4t4uEfxK0Ba0b" data-plan="monthly" target="_blank" rel="noopener" class="btn-plan">Start my free week →</a></div>
+        <div class="near-trust">$0 today · card required<br><a href="https://billing.stripe.com/p/login/cNidR877L6G56CM85i0Ba00" target="_blank" rel="noopener">Cancel in 1 click</a> before day 7 and pay nothing</div>
       </div>
     </div>
 
+    <details class="more-plans reveal"><summary>Other plans: 3 months · Lifetime</summary>
     <div class="price-bookends reveal">
       <div class="price-bookend">
         <div>
@@ -1415,6 +1406,7 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
         <a href="https://buy.stripe.com/dRm4gyeAd7K95yIcly0Ba04" data-plan="lifetime" target="_blank" rel="noopener" class="pb-link">Choose →</a>
       </div>
     </div>
+    </details>
 
     <div class="checkout-reassure reveal">
       <p>Access within hours (24h max) · Questions? <a href="mailto:illumitrade.contact@gmail.com" data-chat-open>Email us</a></p>
@@ -1423,7 +1415,6 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
         <div class="pa-body">
           <p style="margin-bottom:10px;">We accept <b style="color:var(--ink-2);">USDC or USDT on BNB Smart Chain (BEP-20)</b> for any plan:</p>
           <p class="pa-amounts">1 Month $80 · 3 Months $210 · 6 Months $360 · 1 Year $699 · Lifetime $3,750</p>
-          <p class="pa-bf" id="pa-bf" hidden style="margin-bottom:10px;color:var(--accent);">Black Friday: the 1 Year plan includes 3 extra months (15 months for $699). Mention it in your message.</p>
           <div class="pa-address">
             <div>
               <span class="pa-net">BNB Smart Chain (BEP-20)</span>
@@ -1483,8 +1474,8 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
     <div class="eyebrow centered" style="margin-bottom:22px;">Try It</div>
     <h2>Close the laptop. <span class="q">Let the Diamond call you.</span></h2>
     <p>Seven days, the full suite, every market you trade. <b>$0 today.</b></p>
-    <a href="https://buy.stripe.com/bJe7sK0Jnd4t4uEfxK0Ba0b" data-plan="monthly" target="_blank" rel="noopener" class="btn">Start My Free Week <span class="arr">→</span></a>
-    <p class="hero-micro">$0 today · then $80/mo after 7 days · cancel in 1 click before then · <a href="#pricing" style="color:var(--ink-dim);">Compare plans ↑</a></p>
+    <a href="https://buy.stripe.com/cNi28qeAd9She5e0CQ0Ba02" data-plan="m6" target="_blank" rel="noopener" class="btn">Get 6 Months · $360 <span class="arr">→</span></a>
+    <p class="hero-micro">One-time payment · 14-day money-back guarantee · or <a href="https://buy.stripe.com/bJe7sK0Jnd4t4uEfxK0Ba0b" data-plan="monthly" target="_blank" rel="noopener" style="color:var(--ink-dim);">start 7 days free</a> · <a href="#pricing" style="color:var(--ink-dim);">Compare plans ↑</a></p>
     <div class="near-proof"><q>Only used it on smaller time frames but it works wel, I'll send payment tmr once this trial expires.</q><span class="np-by">Trial member · unedited message · <a href="#testimonials">Read more member messages ↓</a></span></div>
   </div>
 </section>
@@ -1513,8 +1504,8 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
 <!-- LIGHTBOX -->
 <!-- STICKY MOBILE CTA -->
 <div class="m-cta" id="m-cta" aria-hidden="true">
-  <a href="https://buy.stripe.com/bJe7sK0Jnd4t4uEfxK0Ba0b" data-plan="monthly" target="_blank" rel="noopener" class="btn" tabindex="-1">Start my free week <span class="arr">→</span></a>
-  <span class="m-cta-sub">$0 today · cancel in 1 click</span>
+  <a href="https://buy.stripe.com/cNi28qeAd9She5e0CQ0Ba02" data-plan="m6" target="_blank" rel="noopener" class="btn" tabindex="-1">Get 6 Months · $360 <span class="arr">→</span></a>
+  <span class="m-cta-sub">14-day money-back guarantee</span>
 </div>
 
 <!-- CHAT QUICK CONTACT (looks like a chat, arrives in Gmail via /api/contact) -->
@@ -1566,6 +1557,14 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
       <div id="co-express"></div>
       <div class="co-or" id="co-or" hidden>or pay with card</div>
       <div id="co-payment"><div class="co-sk"></div><div class="co-sk"></div><div class="co-sk" style="width:60%"></div></div>
+      <div class="co-promo" id="co-promo" hidden>
+        <button type="button" class="co-promo-toggle" id="co-promo-toggle">Have a promo code?</button>
+        <form class="co-promo-form" id="co-promo-form" hidden autocomplete="off">
+          <input id="co-promo-input" type="text" autocapitalize="characters" spellcheck="false" maxlength="40" placeholder="Promo code" aria-label="Promo code">
+          <button type="submit">Apply</button>
+        </form>
+        <div class="co-promo-msg" id="co-promo-msg" role="status" aria-live="polite"></div>
+      </div>
       <div class="co-total"><span>Due today</span><b id="co-due">—</b></div>
       <div class="co-then" id="co-then"></div>
       <button type="button" class="btn co-btn" id="co-pay" disabled>Start my free trial <span class="arr">→</span></button>
@@ -1890,50 +1889,25 @@ window.addEventListener('scroll', () => {
   var co=$('co'); if(!co || !window.fetch || !window.Promise) return;
   // plain reminder, monthly free trial only (no checkbox, no extra click)
   var NOTE_MONTHLY='I understand my free week turns into $80/month unless I cancel (1 click) before it ends. We email you a reminder 2 days before it ends.';
+  // Promo code (6-month plan only): typed in the checkout, or carried by /lp?promo=CODE (applied when the session is created)
+  var PROMO_PLANS={m6:1}, urlPromo='';
+  try{
+    var pm=/[?&]promo=([A-Za-z0-9-]{3,40})(&|#|$)/.exec(location.search);
+    if(pm) sessionStorage.setItem('ilt_promo',pm[1]);
+    urlPromo=sessionStorage.getItem('ilt_promo')||'';
+  }catch(e){}
+  function promoMsg(t,c){ var m=$('co-promo-msg'); if(!m) return; m.textContent=t||''; m.className='co-promo-msg'+(c?' '+c:''); }
+  function promoReset(p){
+    var box=$('co-promo'); if(!box) return;
+    box.hidden=!PROMO_PLANS[p];
+    $('co-promo-form').hidden=true; $('co-promo-toggle').hidden=false; $('co-promo-input').value=''; promoMsg('');
+  }
   var ready=false, plan=null, fallbackUrl=null, stripeP=null, checkout=null, actionsP=null, lastFocus=null, busy=false;
 
   // is checkout configured on the server? (until then: normal Stripe links)
-  // Black Friday 2026 — the server says whether the offer is on (dates are decided server-side, in /api/checkout)
-  var early=false;
-  try{
-    if(/[?&]bf=early(&|$)/.test(location.search)) sessionStorage.setItem('ilt_bf_early','1');
-    early=sessionStorage.getItem('ilt_bf_early')==='1';
-  }catch(e){}
-  var bfOn=false;
-  // The Black Friday banner is in the static HTML (so it is readable without JavaScript, e.g. by ad reviewers).
-  // Hide it once the offer is over (Dec 2 00:00 Paris) or if the server says the offer is off.
-  function hideBf(){ try{ var b=$('bf-banner'); if(b) b.hidden=true; var p=$('bf-pill'); if(p) p.hidden=true; }catch(e){} }
-  if(Date.now() >= Date.UTC(2026,11,1,23,0,0)) hideBf();
-  function applyBf(bf){
-    try{
-      bfOn=true;
-      PLANS.y1={name:'1 Year + 3 months free', sub:'One-time $699 · 15 months of access (Black Friday) · no auto-renew', cta:'Pay & get 15 months', then:'One-time payment · 15 months of access · no auto-renew', trust:'One-time payment · 14-day money-back guarantee'};
-      var until=bf&&bf.until?new Date(bf.until):null;
-      var endTxt=until?until.toLocaleDateString('en-US',{month:'long',day:'numeric',timeZone:'Europe/Paris'}):'December 1';
-      var b=$('bf-banner'); if(b){ var e=$('bf-end'); if(e) e.textContent=endTxt; b.hidden=false; }
-      var card=$('card-y1');
-      if(card){
-        var q=function(k){return card.querySelector('[data-y1="'+k+'"]');};
-        var t=q('tag'); if(t){ t.textContent='◆ Black Friday'; t.className='price-tag trial'; }
-        var pe=q('period'); if(pe) pe.innerHTML='15 Months <span class="best">· Pay for 12</span>';
-        var am=q('amount'); if(am) am.innerHTML='<sup>$</sup>47<span class="mo">/mo</span>';
-        var bl=q('billing'); if(bl) bl.innerHTML='<s>$1,200</s> <span class="now">$699 one-time</span> · <span class="save">save $501</span> · 15 months · no auto-renew';
-        var link=card.querySelector('a[data-plan="y1"]');
-        if(link){
-          link.textContent='Get 15 months for $699 →';
-          // fallback (Payment Link): carry the Black Friday flag to Stripe, next to the usual source tag
-          try{ var base=(link.getAttribute('href')||'').split('?')[0]; var ref=((window.ILT&&ILT.ref&&ILT.ref())||'ilt1').split('__b-')[0]+'__b-bf2026';
-            link.setAttribute('href', base+'?client_reference_id='+encodeURIComponent(ref)); }catch(e){}
-        }
-      }
-      var pa=$('pa-bf'); if(pa) pa.hidden=false;
-      window.ILT&&ILT.track('bf_offer_view',{early:early?1:0});
-    }catch(e){}
-  }
-
   var checked=false;   // true once the server has answered (or failed)
-  var readyP=fetch(API+(early?'?early=1':''),{cache:'no-store'}).then(function(r){return r.ok?r.json():{ready:false};})
-    .then(function(j){ ready=!!(j && j.ready); if(ready) setTimeout(loadStripe, 2500); if(ready && j.bf && j.bf.on) applyBf(j.bf); else if(ready && j.bf && !j.bf.on) hideBf(); })
+  var readyP=fetch(API,{cache:'no-store'}).then(function(r){return r.ok?r.json():{ready:false};})
+    .then(function(j){ ready=!!(j && j.ready); if(ready) setTimeout(loadStripe, 2500); })
     .catch(function(){ ready=false; })
     .then(function(){ checked=true; });
 
@@ -1970,13 +1944,15 @@ window.addEventListener('scroll', () => {
   }
   function open(p, href, src){
     plan=p; fallbackUrl=href; lastFocus=src||null;
+    if(PROMO_PLANS[p] && urlPromo){ fallbackUrl=href+(href.indexOf('?')<0?'?':'&')+'prefilled_promo_code='+encodeURIComponent(urlPromo); }
+    promoReset(p);
     var c=PLANS[p];
     $('co-plan-name').textContent=c.name; $('co-plan-sub').textContent=c.sub;
     $('co-trust').innerHTML='🔒 Secured by <b>Stripe</b> · '+c.trust;
     $('co-err1').textContent=''; $('co-err2').textContent='';
     var nt=$('co-note'); nt.textContent=NOTE_MONTHLY; nt.hidden=(p!=='monthly');
     step(1); loadStripe().catch(function(){});
-    window.ILT&&ILT.track('checkout_open',{plan:p,bf:(bfOn&&p==='y1')?1:0},'checkout',{});
+    window.ILT&&ILT.track('checkout_open',{plan:p},'checkout',{});
     co.hidden=false; document.body.classList.add('co-lock');
     requestAnimationFrame(function(){ co.classList.add('open'); });
     setTimeout(function(){ ($('co-email').value?$('co-user'):$('co-email')).focus(); }, 60);
@@ -2015,10 +1991,11 @@ window.addEventListener('scroll', () => {
     $('co-who-email').textContent=email; $('co-who-user').textContent=user?('@'+user):'TradingView username: later';
     $('co-then').textContent=PLANS[plan].then;
     $('co-pay').innerHTML=PLANS[plan].cta+' <span class="arr">→</span>';
+    promoReset(plan);
     step(2);
 
     var sessionP=fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},
-      body:JSON.stringify({plan:plan,email:email,username:user,bf:(bfOn&&plan==='y1'),early:early})})
+      body:JSON.stringify({plan:plan,email:email,username:user,promo:(PROMO_PLANS[plan]&&urlPromo)?urlPromo:undefined})})
       .then(function(r){ return r.json().then(function(j){ j._status=r.status; return j; }); });
 
     Promise.all([sessionP, loadStripe()]).then(function(v){
@@ -2026,7 +2003,7 @@ window.addEventListener('scroll', () => {
       if(j._status===400){ step(1); err.textContent=j.error||'Please check your details.';
         if(j.field){ var f=j.field==='email'?em:us; f.setAttribute('aria-invalid','true'); f.focus(); } throw 'handled'; }
       if(!j.clientSecret || !j.publishableKey) throw new Error(j.error||'no session');
-      if(plan==='y1' && bfOn && !j.bf){ $('co-plan-sub').textContent='One-time $699 · 12 months · the Black Friday offer has just ended'; $('co-then').textContent='One-time payment · 12 months · no auto-renew'; }
+      if(j.promo){ $('co-promo-toggle').hidden=true; promoMsg('\u2713 Code '+String(j.promo).toUpperCase()+' applied','ok'); }
       mount(j);
     }).catch(function(x){ if(x!=='handled') goFallback(); })
       .then(function(){ busy=false; nb.disabled=false; });
@@ -2080,6 +2057,25 @@ window.addEventListener('scroll', () => {
       .then(function(){ b.innerHTML=label; b.disabled=false; });
   }
   $('co-pay').addEventListener('click',function(){ confirmWith(); });
+
+  // promo code box (6-month plan)
+  (function(){
+    var pt=$('co-promo-toggle'), pf=$('co-promo-form'); if(!pt||!pf) return;
+    pt.addEventListener('click',function(){ pt.hidden=true; pf.hidden=false; $('co-promo-input').focus(); });
+    pf.addEventListener('submit',function(e){
+      e.preventDefault();
+      var code=$('co-promo-input').value.trim(); if(!code||!actionsP) return;
+      var btn=pf.querySelector('button'); btn.disabled=true; promoMsg('');
+      actionsP.then(function(r){
+        if(!r||r.type==='error') throw new Error('load');
+        return r.actions.applyPromotionCode(code);
+      }).then(function(res){
+        if(res && res.type==='success'){ pf.hidden=true; promoMsg('\u2713 Code '+code.toUpperCase()+' applied','ok'); window.ILT&&ILT.track('promo_apply',{ok:1,plan:plan}); }
+        else { promoMsg((res&&res.error&&res.error.message)||'This code is not valid.','bad'); window.ILT&&ILT.track('promo_apply',{ok:0,plan:plan}); }
+      }).catch(function(){ promoMsg('Could not apply the code. Please try again.','bad'); })
+        .then(function(){ btn.disabled=false; });
+    });
+  })();
 })();
 </script>
 
@@ -2095,8 +2091,7 @@ window.addEventListener('scroll', () => {
   document.addEventListener('click',function(e){
     var a=e.target.closest&&e.target.closest('a[href="#pricing"]');
     if(!a || a.hasAttribute('data-co-close') || e.metaKey || e.ctrlKey || e.shiftKey) return;
-    var bf=document.getElementById('bf-banner');
-    var target=(a.id==='bf-pill' && bf && !bf.hidden) ? bf : document.getElementById('pricing');
+    var target=document.getElementById('pricing');
     if(!target) return;
     e.preventDefault();
     try{ document.querySelectorAll('img[loading="lazy"]').forEach(function(im){
@@ -2109,5 +2104,38 @@ window.addEventListener('scroll', () => {
   });
 })();
 </script>
+
+<script>
+/* DIAMOND20 — visible only with the promo link (/lp?promo=DIAMOND20) and until Dec 15 2026 23:59 Paris. Server + Stripe enforce the real expiry. */
+(function(){
+  try{
+    var code=''; var m=/[?&]promo=([A-Za-z0-9-]{3,40})(&|#|$)/.exec(location.search);
+    if(m) sessionStorage.setItem('ilt_promo',m[1]);
+    code=(sessionStorage.getItem('ilt_promo')||'').toUpperCase();
+    if(code!=='DIAMOND20' || Date.now()>1797375540000) return;
+    document.documentElement.classList.add('promo-d20');
+    var bar=document.querySelector('.urgency-bar');
+    if(bar){
+      bar.innerHTML='<span class="dot"></span><span class="ub-k">Promo applied</span><span class="ub-v"><b>DIAMOND20: 20% off</b> · <em>6 Months $288</em> · ends Dec 15</span>';
+      bar.classList.add('promo-bar'); if(bar.tagName==='A'){ bar.removeAttribute('onclick'); bar.onclick=null; bar.setAttribute('href','#pricing'); }
+    }
+    var a=document.querySelectorAll('a[data-plan="m6"]');
+    for(var i=0;i<a.length;i++){
+      if(/\$360/.test(a[i].innerHTML)) a[i].innerHTML=a[i].innerHTML.replace('$360','$288');
+      if(/Get the 6-month plan/.test(a[i].textContent)) a[i].innerHTML='Get 6 Months · $288 <span class="arr">→</span>';
+    }
+    var fb=document.querySelector('.price-card.featured .price-billing');
+    if(fb) fb.innerHTML='<s>$360</s> <span class="now">$288 one-time</span> · <span class="save">code DIAMOND20 · ends Dec 15</span> · no auto-renew';
+    var fp=document.querySelector('.price-card.featured .best'); if(fp) fp.textContent='\u00b7 Save 40%';
+    var fn=document.querySelector('.price-card.featured .near-trust'); if(fn) fn.style.display='none';
+    var fa=document.querySelector('.price-card.featured .price-amount');
+    if(fa) fa.innerHTML='<sup>$</sup>48<span class="mo">/mo</span>';
+    var cs=document.getElementById('co-plan-sub');
+    if(cs && window.MutationObserver){ new MutationObserver(function(){ if(/^One-time \$360/.test(cs.textContent)) cs.textContent='One-time $288 with DIAMOND20 \u00b7 save $192 \u00b7 no auto-renew'; }).observe(cs,{childList:true,characterData:true,subtree:true}); }
+    var sub=document.querySelector('.m-cta-sub'); if(sub) sub.textContent='DIAMOND20 applied · 14-day money-back guarantee';
+  }catch(e){}
+})();
+</script>
+<style>.urgency-bar.promo-bar .ub-k{color:var(--accent);}</style>
 </body>
 </html>
