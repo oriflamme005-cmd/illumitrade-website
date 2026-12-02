@@ -2137,5 +2137,33 @@ window.addEventListener('scroll', () => {
 })();
 </script>
 <style>.urgency-bar.promo-bar .ub-k{color:var(--accent);}</style>
+<script>
+/* Ad traffic mode: lp?offer=trial puts the free week first (matches the ads). Promo mode wins if DIAMOND20 is active. */
+(function(){
+  try{
+    var m=/[?&]offer=(trial)(&|#|$)/.exec(location.search);
+    if(m) sessionStorage.setItem('ilt_offer','trial');
+    if(sessionStorage.getItem('ilt_offer')!=='trial') return;
+    var pc=(sessionStorage.getItem('ilt_promo')||'').toUpperCase();
+    if(pc==='DIAMOND20' && Date.now()<=1797375540000) return;
+    var hp=document.querySelector('.hero-cta .btn'), hl=document.querySelector('.hero-cta .btn-line');
+    if(!hp||!hl) return;
+    var m6=hp.getAttribute('href'), tr=hl.getAttribute('href');
+    if(hp.getAttribute('data-plan')!=='m6'||hl.getAttribute('data-plan')!=='monthly') return;
+    function set(a,plan,href,html){ a.setAttribute('data-plan',plan); a.setAttribute('href',href); a.innerHTML=html; }
+    set(hp,'monthly',tr,'Try 7 days free <span class="arr">→</span>');
+    set(hl,'m6',m6,'Or prepay 6 months · $360 <span class="arr">→</span>');
+    var mi=document.querySelector('.hero-micro');
+    if(mi) mi.innerHTML='Free week: $0 today · card required · reminder 2 days before it ends · cancel in 1 click · <a href="#pricing">See plans</a>';
+    var nv=document.querySelector('.nav-cta');
+    if(nv && nv.getAttribute('data-plan')==='m6'){ set(nv,'monthly',tr,'Start free week'); }
+    var all=document.querySelectorAll('a.btn[data-plan="m6"]');
+    for(var i=0;i<all.length;i++){ var a=all[i];
+      if(/^Get 6 Months · \$360/.test(a.textContent.trim())) set(a,'monthly',tr,'Try 7 days free <span class="arr">→</span>');
+    }
+    var sub=document.querySelector('.m-cta-sub'); if(sub) sub.textContent='$0 today · cancel in 1 click';
+  }catch(e){}
+})();
+</script>
 </body>
 </html>
