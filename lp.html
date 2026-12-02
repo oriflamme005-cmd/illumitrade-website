@@ -689,12 +689,14 @@ nav.scrolled{top:0;}
 .feat img{display:block;width:100%;height:auto;padding:10px;}
 @media (max-width:900px){.feat-grid{grid-template-columns:1fr;max-width:560px;margin-left:auto;margin-right:auto;}}
 .testi-solo{max-width:560px;margin:0 auto 14px;}
-/* wall: first 12 visible, the rest behind "Show all" (6 on mobile) */
-.wall:not(.open) .wall-tile:nth-child(n+13){display:none;}
+/* wall: every testimonial is visible, no click needed */
+/* cascade: tiles open one after another as they scroll into view (opacity + transform only, GPU-friendly) */
+.wall-tile.wt-hide{opacity:0;transform:translateY(20px) scale(.985);border-color:var(--accent);}
+.wall-tile.wt-go{transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1),border-color .9s ease;}
+@media (prefers-reduced-motion:reduce){.wall-tile.wt-hide{opacity:1;transform:none;border-color:var(--line);}}
 .wall-more{display:block;margin:6px auto 0;font-family:var(--font-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;
   color:var(--ink-2);background:transparent;border:1px solid var(--line-strong);border-radius:var(--r);padding:13px 22px;cursor:pointer;transition:border-color .2s,color .2s;}
 .wall-more:hover{border-color:var(--accent);color:var(--ink);}
-@media (max-width:640px){.wall:not(.open) .wall-tile:nth-child(n+7){display:none;}}
 
 /* ── STICKY MOBILE CTA ── */
 .m-cta{display:none;}
@@ -1145,7 +1147,6 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
       <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-best-ever.webp" alt="Member message: Best indicator ever"></figure>
       <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-magic.webp" alt="Member message: Works like magic"></figure>
     </div>
-    <button class="wall-more" id="wall-more" type="button" onclick="document.getElementById('wall').classList.add('open');this.remove();">Show all 20 messages ↓</button>
     <p class="disclaimer-fine">Members' own words. Individual results vary, and nothing here is a guarantee of results.</p>
   </div>
 </section>
@@ -1586,7 +1587,7 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
 
 <script>
 // ─── SCROLL REVEAL ───
-const reveals = document.querySelectorAll('.reveal');
+const reveals = document.querySelectorAll('.reveal:not(.wall-tile)');
 if ('IntersectionObserver' in window) {
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(e => { if (e.isIntersecting){ e.target.classList.remove('hidden'); e.target.classList.add('visible'); } });
@@ -1594,6 +1595,29 @@ if ('IntersectionObserver' in window) {
   reveals.forEach(el => { el.classList.add('hidden'); observer.observe(el); });
   setTimeout(() => { reveals.forEach(el => { el.classList.remove('hidden'); el.classList.add('visible'); }); }, 1600);
 }
+
+// ─── TESTIMONIAL WALL: cascade reveal (one tile after another, scroll-triggered) ───
+(function(){
+  var tiles=[].slice.call(document.querySelectorAll('#wall .wall-tile'));
+  if(!tiles.length || !('IntersectionObserver' in window)) return;
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  tiles.forEach(function(t){ t.classList.add('wt-hide'); });
+  var io=new IntersectionObserver(function(entries){
+    var batch=entries.filter(function(e){return e.isIntersecting;})
+      .sort(function(a,b){return a.boundingClientRect.top-b.boundingClientRect.top || a.boundingClientRect.left-b.boundingClientRect.left;});
+    batch.forEach(function(e,i){
+      var el=e.target, d=Math.min(i,9)*110;
+      io.unobserve(el);
+      el.style.transitionDelay=d+'ms';
+      el.classList.add('wt-go');
+      requestAnimationFrame(function(){ requestAnimationFrame(function(){ el.classList.remove('wt-hide'); }); });
+      setTimeout(function(){ el.classList.remove('wt-go'); el.style.transitionDelay=''; }, d+1000);
+    });
+  },{threshold:0.05, rootMargin:'0px 0px -40px 0px'});
+  tiles.forEach(function(t){ io.observe(t); });
+  // safety net: never leave a tile hidden
+  setTimeout(function(){ tiles.forEach(function(t){ t.classList.remove('wt-hide'); }); }, 15000);
+})();
 
 // ─── PROOF FILTER TABS ───
 function filterProof(btn, type){
