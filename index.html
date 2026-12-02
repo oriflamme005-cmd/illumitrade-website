@@ -2009,7 +2009,7 @@ function openLatestCall(bar){
       if(j._status===400){ step(1); err.textContent=j.error||'Please check your details.';
         if(j.field){ var f=j.field==='email'?em:us; f.setAttribute('aria-invalid','true'); f.focus(); } throw 'handled'; }
       if(!j.clientSecret || !j.publishableKey) throw new Error(j.error||'no session');
-      if(j.promo){ $('co-promo-toggle').hidden=true; promoMsg('\u2713 Code '+String(j.promo).toUpperCase()+' applied','ok'); }
+      if(j.promo){ $('co-promo-toggle').hidden=true; promoMsg('\u2713 Code '+String(j.promo).toUpperCase()+' applied','ok'); } else if(j.promo_debug){ try{ console.warn('promo not applied',j.promo_debug); }catch(e){} }
       mount(j);
     }).catch(function(x){ if(x!=='handled') goFallback(); })
       .then(function(){ busy=false; nb.disabled=false; });
