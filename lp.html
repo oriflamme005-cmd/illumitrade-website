@@ -43,9 +43,7 @@ twq('config','omn00');
 
 <!-- Structured Data: Product + FAQ -->
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Hanken+Grotesk:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>@font-face{font-family:'Archivo';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/archivo-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Archivo';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/archivo-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'Archivo';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/archivo-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Archivo';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/archivo-latin-700-normal.woff2) format('woff2')}@font-face{font-family:'Archivo';font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/archivo-latin-800-normal.woff2) format('woff2')}@font-face{font-family:'Archivo';font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/archivo-latin-900-normal.woff2) format('woff2')}@font-face{font-family:'Hanken Grotesk';font-style:normal;font-weight:300;font-display:swap;src:url(/fonts/hanken-grotesk-latin-300-normal.woff2) format('woff2')}@font-face{font-family:'Hanken Grotesk';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/hanken-grotesk-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Hanken Grotesk';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/hanken-grotesk-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'Hanken Grotesk';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/hanken-grotesk-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Hanken Grotesk';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/hanken-grotesk-latin-700-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-600-normal.woff2) format('woff2')}</style>
 
 <style>
 /* =====================================================================
@@ -98,7 +96,7 @@ body{
   -webkit-font-smoothing:antialiased;
   text-rendering:optimizeLegibility;
 }
-img{max-width:100%;}
+img{max-width:100%;height:auto;}
 a{color:inherit;}
 
 /* ── Architectural background: column hairlines (the logo motif) ── */
@@ -994,7 +992,7 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
 <!-- NAV -->
 <nav id="nav">
   <a href="#" class="nav-logo">
-    <img src="/logo.png" alt="IllumiTrade®">
+    <img src="/logo.png" width="500" height="500" alt="IllumiTrade®">
     <span class="wm">Illumi<span>Trade®</span></span>
   </a>
   <a href="https://buy.stripe.com/cNi28qeAd9She5e0CQ0Ba02" data-plan="m6" target="_blank" rel="noopener" class="nav-cta">Get 6 Months</a>
@@ -1020,7 +1018,7 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
         </span>Stop staring at charts.
         <span class="turn">Know when the big move is loading.</span>
       </h1>
-      <p class="lede">ILT® reads <b>21 timeframes at once</b> on your TradingView chart. When volatility coils to an extreme, a <b>Diamond prints and your phone pings</b>. Until then, close the laptop. One color-coded dashboard shows where trend, momentum and volatility agree, and where they don't. <b>You make the call.</b></p>
+      <p class="lede">ILT® reads <b>21 timeframes at once</b> on your TradingView chart. When volatility coils to an extreme, a <b>Diamond prints and your phone pings</b>. <b>You make the call.</b></p>
       <ul class="hero-checks">
         <li>21 timeframes, one dashboard</li>
         <li>Diamond &amp; divergence alerts</li>
@@ -1039,19 +1037,18 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
         <a class="hp-pill" href="#testimonials">"3 indicators in one"</a>
         <a class="hp-pill" href="#testimonials">"No longer in the dark"</a>
       </div>
-      <blockquote class="hero-quote"><q>The indicators remove all the stress.</q><cite>Member message · unedited</cite></blockquote>
     </div>
     <figure class="hv-proof">
       <div class="frame">
         <span class="corner tl"></span><span class="corner br"></span>
         <div class="hv-chart">
-        <img src="/proof-oil-diamond.jpg" fetchpriority="high" alt="ILT® indicator displayed on an OIL chart in TradingView, April 2026">
+        <img src="/proof-oil-diamond.webp" width="1200" height="1200" fetchpriority="high" alt="ILT® indicator displayed on an OIL chart in TradingView, April 2026">
         <span class="hv-ring" aria-hidden="true"></span>
       </div>
       </div>
       <figcaption>
         <span class="badge-live"><span class="d"></span> Chart example · OIL · Apr 2026</span>
-        <div class="cap-txt">How ILT® displays on a TradingView chart: markers, zones, trendlines and the smoothed trend line.</div>
+        <div class="cap-txt">How ILT® displays on a TradingView chart.</div>
         <div class="cap-txt" style="margin-top:6px;font-size:11.5px;color:var(--ink-faint);">Selected historical example. Not a trading result and not indicative of future performance.</div>
       </figcaption>
       <svg class="hv-neon" aria-hidden="true" focusable="false">
@@ -1097,15 +1094,15 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
     <div class="shead reveal">
       <div class="eyebrow centered">The Dashboard</div>
       <h2 class="section-title">21 timeframes. <span class="q">One glance.</span></h2>
-      <p class="shead-sub">Most traders check one or two timeframes. ILT® reads all of them, from 15 minutes to the month, and colors each one, so you see in a second where they agree and where they fight.</p>
+      <p class="shead-sub">From 15 minutes to the month, color-coded: see where they agree.</p>
     </div>
     <div class="db-grid">
       <div class="reveal">
         <ul class="db-list">
-          <li><span class="db-key up">▲ / ▼</span><div><b>Trend on every timeframe</b><p>Aqua is up, pink is down, from 15m to the monthly. When they disagree, you see it before you click.</p></div></li>
-          <li><span class="db-key">💎 GCL ≤ 8</span><div><b>Diamond: volatility coiled</b><p>Compression at an extreme on that timeframe. The chart has gone quiet, and you know where.</p></div></li>
-          <li><span class="db-key dn">◆ GCL ≥ 92</span><div><b>Pink Diamond: volatility stretched</b><p>Expansion at an extreme. The move on that timeframe is already extended.</p></div></li>
-          <li><span class="db-key">H.BULL / BIAS</span><div><b>Divergences and overall bias</b><p>Hidden divergences and the bias across all timeframes, counted for you, in plain words.</p></div></li>
+          <li><span class="db-key up">▲ / ▼</span><div><b>Trend on every timeframe</b><p>Aqua is up, pink is down.</p></div></li>
+          <li><span class="db-key">💎 GCL ≤ 8</span><div><b>Diamond: volatility coiled</b><p>Compression at an extreme: the chart has gone quiet.</p></div></li>
+          <li><span class="db-key dn">◆ GCL ≥ 92</span><div><b>Pink Diamond: volatility stretched</b><p>Expansion at an extreme: the move is already extended.</p></div></li>
+          <li><span class="db-key">H.BULL / BIAS</span><div><b>Divergences and overall bias</b><p>Counted for you, in plain words.</p></div></li>
         </ul>
         <div class="db-cta"><a href="https://buy.stripe.com/bJe7sK0Jnd4t4uEfxK0Ba0b" data-plan="monthly" target="_blank" rel="noopener" class="btn">See it on your charts · 7 days free <span class="arr">→</span></a></div>
       </div>
@@ -1118,34 +1115,23 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
     <div class="shead reveal">
       <div class="eyebrow centered">Member Feedback</div>
       <h2 class="section-title">Real messages. <span class="q">Unedited.</span></h2>
-      <p class="shead-sub">Screenshots from our DMs and X, unedited, names hidden for privacy.</p>
+      <p class="shead-sub">From our DMs and X. Unedited, names hidden.</p>
     </div>
     <div class="feat-grid">
-      <figure class="feat reveal"><figcaption class="feat-k"><span class="feat-d"></span>Came back after trying others</figcaption><img loading="lazy" decoding="async" src="/review-others-playing-catch.webp" alt="Member message: coming back to the best tool I've used. I tried some others &amp; have to say you developed a monster &amp; others are just playing catch"></figure>
-      <figure class="feat reveal"><figcaption class="feat-k"><span class="feat-d"></span>Renewed after the subscription ended</figcaption><img loading="lazy" decoding="async" src="/review-blind-trader.webp" alt="Member message: I've run out of subscription and I feel like a blind trader. I'm renewing it tomorrow"></figure>
-      <figure class="feat reveal"><figcaption class="feat-k"><span class="feat-d"></span>Just renewed for 3 months</figcaption><img loading="lazy" decoding="async" src="/review-renewed-3-months.webp" alt="Member message: Great! Just renewed for 3 months!"></figure>
+      <figure class="feat reveal"><figcaption class="feat-k"><span class="feat-d"></span>Came back after trying others</figcaption><img loading="lazy" decoding="async" src="/review-others-playing-catch.webp" width="760" height="183" alt="Member message: coming back to the best tool I've used. I tried some others &amp; have to say you developed a monster &amp; others are just playing catch"></figure>
+      <figure class="feat reveal"><figcaption class="feat-k"><span class="feat-d"></span>Renewed after the subscription ended</figcaption><img loading="lazy" decoding="async" src="/review-blind-trader.webp" width="469" height="150" alt="Member message: I've run out of subscription and I feel like a blind trader. I'm renewing it tomorrow"></figure>
+      <figure class="feat reveal"><figcaption class="feat-k"><span class="feat-d"></span>Just renewed for 3 months</figcaption><img loading="lazy" decoding="async" src="/review-renewed-3-months.webp" width="540" height="174" alt="Member message: Great! Just renewed for 3 months!"></figure>
     </div>
     <div class="wall" id="wall">
-      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-predicted-dump.webp" alt="Public post on X replying to @Trader_XO: There is only one indicator worth using, works like a charm and predicted this dump in advance. @illumi_trade Cant recommend enough"></figure>
-      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-desk-setup.webp" alt="Member photo of their trading desk with the IllumiTrade guide on screen: I'm in now and feeling much more confident thank you! And thank you for the updated guide as well as your indicator"></figure>
-      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-edge-without-it.webp" alt="Member message after renewing: Was losing too much of an edge without it. Very enlightening, I am no longer in the dark"></figure>
-      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-trial-impressed.webp" alt="Trial user message: Well I must say I'm impressed. Only used it on smaller time frames but it works well, I'll send payment tomorrow once this trial expires"></figure>
-      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-recommended-friends.webp" alt="Member message: Sick indicator bro! I recommended it to my friends as well, they will buy too"></figure>
-      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-3-in-1.webp" alt="Member message: I really like the indicator. It also shows big moves, accurate support and resistance channels, also trendlines. 3 indicator in one"></figure>
-      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-patient-trader.webp" alt="Member message: Just wanted to say how great your indicator and strategies are. It keeps me patient and a better trader"></figure>
-      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-diamonds-work.webp" alt="Member message with a TradingView chart showing ILT on a daily chart: I think ur diamonds work"></figure>
-      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-aqua-diamonds.webp" alt="Member message: Ordinals has so many aqua diamonds on 2 and 4 hr. Love the indicator my friend"></figure>
-      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-wizardry-suite.webp" alt="Public post on X, Oct 29 2024: Sir, I'm loving using your wizardry indicator suite once again"></figure>
-      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-trendlines-auto.webp" alt="Member message: I see the trendlines prints automatically this is amazing bro"></figure>
-      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-improved-a-lot.webp" alt="Member message: I used your first version of the indicator a while ago and I must say you improved a lot my friend! Great work"></figure>
-      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-monster.webp" alt="Member message: Not going to lie, that indicator you created is a monster. Absolute incredible job"></figure>
-      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-no-stress.webp" alt="Member message: The indicators remove all the stress"></figure>
-      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-best-method.webp" alt="Member message: So this is THE BEST method/indicator I have ever used"></figure>
-      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-crazy-good.webp" alt="Member message: Dude your indicator is crazy good"></figure>
-      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-confidence.webp" alt="Member message: Haha sir I love your indicator. Every day I look at it and it gives me so much confidence"></figure>
-      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-sick-amazing.webp" alt="Member message: Wow thank so much sir. Ur indicator is sick amazing"></figure>
-      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-best-ever.webp" alt="Member message: Best indicator ever"></figure>
-      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-magic.webp" alt="Member message: Works like magic"></figure>
+      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-predicted-dump.webp" width="496" height="165" alt="Public post on X replying to @Trader_XO: There is only one indicator worth using, works like a charm and predicted this dump in advance. @illumi_trade Cant recommend enough"></figure>
+      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-desk-setup.webp" width="669" height="642" alt="Member photo of their trading desk with the IllumiTrade guide on screen: I'm in now and feeling much more confident thank you! And thank you for the updated guide as well as your indicator"></figure>
+      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-edge-without-it.webp" width="760" height="246" alt="Member message after renewing: Was losing too much of an edge without it. Very enlightening, I am no longer in the dark"></figure>
+      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-trial-impressed.webp" width="760" height="439" alt="Trial user message: Well I must say I'm impressed. Only used it on smaller time frames but it works well, I'll send payment tomorrow once this trial expires"></figure>
+      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-recommended-friends.webp" width="760" height="302" alt="Member message: Sick indicator bro! I recommended it to my friends as well, they will buy too"></figure>
+      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-3-in-1.webp" width="529" height="359" alt="Member message: I really like the indicator. It also shows big moves, accurate support and resistance channels, also trendlines. 3 indicator in one"></figure>
+      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-patient-trader.webp" width="670" height="240" alt="Member message: Just wanted to say how great your indicator and strategies are. It keeps me patient and a better trader"></figure>
+      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-diamonds-work.webp" width="382" height="718" alt="Member message with a TradingView chart showing ILT on a daily chart: I think ur diamonds work"></figure>
+      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-aqua-diamonds.webp" width="760" height="242" alt="Member message: Ordinals has so many aqua diamonds on 2 and 4 hr. Love the indicator my friend"></figure>
     </div>
     <p class="disclaimer-fine">Members' own words. Individual results vary, and nothing here is a guarantee of results.</p>
   </div>
@@ -1162,32 +1148,32 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
       <div class="ft-card reveal">
         <span class="ft-k">01 · Volatility</span>
         <h3>Compression, measured</h3>
-        <p>The GCL measures how tight volatility is against its own history, on every timeframe. When it reaches an extreme, a <b>Diamond</b> prints. Compression is the quiet phase markets often go through before they expand. ILT® makes sure you see it.</p>
+        <p>The GCL measures how tight volatility is on every timeframe. At an extreme, a <b>Diamond</b> prints.</p>
       </div>
       <div class="ft-card reveal">
         <span class="ft-k">02 · Momentum</span>
         <h3>Divergences, labeled</h3>
-        <p>Bull, Bear, <b>hidden Bull and hidden Bear</b> divergences found and labeled automatically on any timeframe. No more squinting at oscillators.</p>
+        <p><b>Bull, Bear and hidden</b> divergences, labeled automatically.</p>
       </div>
       <div class="ft-card reveal">
         <span class="ft-k">03 · Structure</span>
         <h3>Levels, drawn for you</h3>
-        <p>Support &amp; resistance <b>channels and zones</b> plotted from real price structure and updated with every bar. Stop redrawing the same lines.</p>
+        <p>Support &amp; resistance <b>channels and zones</b>, updated every bar.</p>
       </div>
       <div class="ft-card reveal">
         <span class="ft-k">04 · Structure</span>
         <h3>Trendlines that redraw themselves</h3>
-        <p><b>Multi-timeframe trendlines</b> built from pivot structure. As new pivots form, they update on their own, and your chart stays clean.</p>
+        <p><b>Multi-timeframe trendlines</b> that update on their own.</p>
       </div>
       <div class="ft-card reveal">
         <span class="ft-k">05 · Readability</span>
         <h3>21 timeframes in one table</h3>
-        <p>Trend, compression and divergences on <b>every timeframe from 15 minutes to the month</b>, side by side. The whole picture in one glance.</p>
+        <p>Trend, compression and divergences on <b>every timeframe</b>, side by side.</p>
       </div>
       <div class="ft-card reveal">
         <span class="ft-k">06 · Workflow</span>
         <h3>Alerts that watch for you</h3>
-        <p>Native <b>TradingView alerts</b> on Diamonds, divergences and compression levels. Close the laptop. Your phone pings when your conditions appear.</p>
+        <p>Native <b>TradingView alerts</b>. Close the laptop, your phone pings.</p>
       </div>
     </div>
   </div>
@@ -1199,7 +1185,7 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
     <div class="shead reveal">
       <div class="eyebrow centered">On the Chart</div>
       <h2 class="section-title">ILT<sup>®</sup> on real charts. <span class="q">Examples.</span></h2>
-      <p class="shead-sub">How the indicator displays across crypto, stocks and commodities.</p>
+      <p class="shead-sub">Crypto, stocks and commodities.</p>
     </div>
 
     <div class="proof-tabs reveal">
@@ -1210,38 +1196,22 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
 
     <!-- CRYPTO -->
     <div class="proof-grid" id="proof-crypto">
-      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-usdt-supply-top-2026-nov8.webp" alt="ILT® on TradingView — USDT SUPPLY — Diamond marker · Oct–Nov 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">USDT SUPPLY — Diamond marker · Oct–Nov 2026 <span class="tag tag-conf">Chart example</span></div></div>
-      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-btc-sep-oct-2025.webp" alt="ILT® on TradingView — BTC — Sep–Oct 2025"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Sep–Oct 2025 <span class="tag tag-conf">Chart example</span></div></div>
-      <div class="proof-card reveal" data-x="https://x.com/illumi_trade/status/2128426535342510443" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-btc-85k-to-54k-dec2026.webp" alt="ILT® Bear labels near the $86k Bitcoin top in early Oct 2026, an IllumiTrade post on Oct 21 near $85k, then BTC falling to about $54k by Dec 3 2026 (BTC/USD daily, TradingView)"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label"><span>BTC — $85k Top Flagged → $54k</span> <span class="proof-tags"><a class="proof-x" href="https://x.com/illumi_trade/status/2128426535342510443" target="_blank" rel="noopener" onclick="event.stopPropagation()">View on X ↗</a><span class="tag tag-conf">Confirmed</span></span></div></div>
-      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-btc-diamond.webp" alt="ILT® on TradingView — BTC — Diamond marker · Feb 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Diamond marker · Feb 2026 <span class="tag tag-conf">Chart example</span></div></div>
-      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-btc-three-tops-nov2025.webp" alt="ILT® on TradingView — BTC — Oct–Nov 2025"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Oct–Nov 2025 <span class="tag tag-conf">Chart example</span></div></div>
-      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/65a106cfdd206_6584311dc999c_INJUSDT.P_2023-12-21_13-34-24.webp" alt="ILT® on TradingView — INJ — Dec 2023"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">INJ — Dec 2023 <span class="tag tag-conf">Chart example</span></div></div>
-      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/67652773480c9_BTCUSDT.P_2024-12-20_09-13-19.webp" alt="ILT® on TradingView — BTC — Dec 2024"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Dec 2024 <span class="tag tag-conf">Chart example</span></div></div>
-      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/68ee160934db8_BTCUSDT.P_2025-10-14_11-13-58.webp" alt="ILT® on TradingView — BTC — Oct 2025"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Oct 2025 <span class="tag tag-conf">Chart example</span></div></div>
-      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/65ccf007aad58_GGTiBwnWkAAeH5-.webp" alt="ILT® on TradingView — BTC — Chart example"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Chart example <span class="tag tag-conf">Chart example</span></div></div>
-      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/67d93de12a62a_GmKV03IboAA37Op.webp" alt="ILT® on TradingView — BTC — Long-term view"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Long-term view <span class="tag tag-conf">Chart example</span></div></div>
-      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/65a1061ab86d8_659556581b9db_BTCUSD_2024-01-03_13-30-11.webp" alt="ILT® on TradingView — BTC — Divergence label · Jan 2024"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Divergence label · Jan 2024 <span class="tag tag-conf">Chart example</span></div></div>
-      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/6968f45dd8659_G6BeR69XUAA7DkV.webp" alt="ILT® on TradingView — BTC — Chart example (2)"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Chart example (2) <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-usdt-supply-top-2026-nov8.webp" width="1300" height="1300" alt="ILT® on TradingView — USDT SUPPLY — Diamond marker · Oct–Nov 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">USDT SUPPLY — Diamond marker · Oct–Nov 2026 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-btc-sep-oct-2025.webp" width="2200" height="1008" alt="ILT® on TradingView — BTC — Sep–Oct 2025"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Sep–Oct 2025 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" data-x="https://x.com/illumi_trade/status/2128426535342510443" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-btc-85k-to-54k-dec2026.webp" width="2400" height="1392" alt="ILT® Bear labels near the $86k Bitcoin top in early Oct 2026, an IllumiTrade post on Oct 21 near $85k, then BTC falling to about $54k by Dec 3 2026 (BTC/USD daily, TradingView)"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label"><span>BTC — $85k Top Flagged → $54k</span> <span class="proof-tags"><a class="proof-x" href="https://x.com/illumi_trade/status/2128426535342510443" target="_blank" rel="noopener" onclick="event.stopPropagation()">View on X ↗</a><span class="tag tag-conf">Confirmed</span></span></div></div>
+      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-btc-diamond.webp" width="1100" height="1100" alt="ILT® on TradingView — BTC — Diamond marker · Feb 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Diamond marker · Feb 2026 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-btc-three-tops-nov2025.webp" width="1471" height="791" alt="ILT® on TradingView — BTC — Oct–Nov 2025"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Oct–Nov 2025 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/65a106cfdd206_6584311dc999c_INJUSDT.P_2023-12-21_13-34-24.webp" width="1300" height="1494" alt="ILT® on TradingView — INJ — Dec 2023"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">INJ — Dec 2023 <span class="tag tag-conf">Chart example</span></div></div>
     </div>
 
     <!-- STOCKS & COMMODITIES -->
     <div class="proof-grid" id="proof-stocks" style="display:none;">
-      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-vix-warning-oct-2026.webp" alt="ILT® on TradingView — VIX 4-day chart — Oct–Nov 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">VIX — Oct–Nov 2026 <span class="tag tag-conf">Chart example</span></div></div>
-      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-oil-oct25-apr26.webp" alt="ILT® on TradingView — OIL — Oct 2025–Jul 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">OIL — Oct 2025–Jul 2026 <span class="tag tag-conf">Chart example</span></div></div>
-      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-gold-top-2026.webp" alt="ILT® on TradingView — GOLD — Aug 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">GOLD — Aug 2026 <span class="tag tag-conf">Chart example</span></div></div>
-      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-silver-surge-sep25.webp" alt="ILT® on TradingView — SILVER — Diamond marker"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">SILVER — Diamond marker <span class="tag tag-conf">Chart example</span></div></div>
-      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-brent-breakout-2026.webp" alt="ILT® on TradingView — BRENT — Oct 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BRENT — Oct 2026 <span class="tag tag-conf">Chart example</span></div></div>
-      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/68f90487a51a4_G335YG8WwAAs8li.webp" alt="ILT® on TradingView — PLTR — Chart example"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">PLTR — Chart example <span class="tag tag-conf">Chart example</span></div></div>
-      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-jpm-tops-bottoms-2026.webp" alt="ILT® on TradingView — JPM — Bull / Bear labels over 12 months"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">JPM — Bull / Bear labels over 12 months <span class="tag tag-conf">Chart example</span></div></div>
-      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/697c72c69859e_XAGEUR_2026-01-29_13-55-27.webp" alt="ILT® on TradingView — SILVER/EUR — Jan 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">SILVER/EUR — Jan 2026 <span class="tag tag-conf">Chart example</span></div></div>
-      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/68fa004542d53_25329c56-87d3-4094-94bd-04571255617d.webp" alt="ILT® on TradingView — OIL — Chart example"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">OIL — Chart example <span class="tag tag-conf">Chart example</span></div></div>
-      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/68e373332d913_G2j30dIXAAA80Z8.webp" alt="ILT® on TradingView — SOCIÉTÉ GÉNÉRALE — Chart example"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">SOCIÉTÉ GÉNÉRALE — Chart example <span class="tag tag-conf">Chart example</span></div></div>
-      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/68a579c6e6e06_Gyx0Os7XAAAqd_k.webp" alt="ILT® on TradingView — PLTR — Chart example (2)"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">PLTR — Chart example (2) <span class="tag tag-conf">Chart example</span></div></div>
-      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/691dc82dcbb76_PLATINUM_2025-11-19_14-24-32.webp" alt="ILT® on TradingView — PLATINUM — Nov 2025"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">PLATINUM — Nov 2025 <span class="tag tag-conf">Chart example</span></div></div>
-      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/6979ce0cc7e8f_HSI1_2026-01-28_09-44-26.webp" alt="ILT® on TradingView — HSI — Jan 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">HSI — Jan 2026 <span class="tag tag-conf">Chart example</span></div></div>
-      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/697cfc520cf9c_XAGEUR_2026-01-30_19-24-28.webp" alt="ILT® on TradingView — SILVER — Jan 2026 (2)"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">SILVER — Jan 2026 (2) <span class="tag tag-conf">Chart example</span></div></div>
-      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-vix-may-2025.webp" alt="ILT® on TradingView — VIX — Diamond marker · May 2025"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">VIX — Diamond marker · May 2025 <span class="tag tag-conf">Chart example</span></div></div>
-      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/6924903d0090f_VIX_2025-10-10_17-34-13.webp" alt="ILT® on TradingView — VIX — Oct 2025"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">VIX — Oct 2025 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-vix-warning-oct-2026.webp" width="2400" height="1460" alt="ILT® on TradingView — VIX 4-day chart — Oct–Nov 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">VIX — Oct–Nov 2026 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-oil-oct25-apr26.webp" width="2200" height="1101" alt="ILT® on TradingView — OIL — Oct 2025–Jul 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">OIL — Oct 2025–Jul 2026 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-gold-top-2026.webp" width="1600" height="974" alt="ILT® on TradingView — GOLD — Aug 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">GOLD — Aug 2026 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-silver-surge-sep25.webp" width="2200" height="1380" alt="ILT® on TradingView — SILVER — Diamond marker"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">SILVER — Diamond marker <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-brent-breakout-2026.webp" width="1200" height="1200" alt="ILT® on TradingView — BRENT — Oct 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BRENT — Oct 2026 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/68f90487a51a4_G335YG8WwAAs8li.webp" width="1434" height="1434" alt="ILT® on TradingView — PLTR — Chart example"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">PLTR — Chart example <span class="tag tag-conf">Chart example</span></div></div>
     </div>
     <p class="gal-note reveal">Chart examples show how the indicator displays, not trading results or predictions. Not financial advice.</p>
   </div>
@@ -1260,22 +1230,22 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
       <div class="hiw-step">
         <span class="hiw-num">01</span>
         <h3>Pick your plan</h3>
-        <p>Start with the <b>7-day free trial</b> on monthly, or lock in a prepaid plan and save up to 27%. Checkout takes under a minute.</p>
+        <p><b>7-day free trial</b> on monthly, or save up to 27% prepaid.</p>
       </div>
       <div class="hiw-step">
         <span class="hiw-num">02</span>
-        <h3>Enter your TradingView username at checkout</h3>
-        <p>One field on the payment page — that's all we need. <b>No downloads, no installs</b> — the indicator lives inside TradingView.</p>
+        <h3>Enter your TradingView username</h3>
+        <p>One field at checkout. <b>No downloads</b>: it lives inside TradingView.</p>
       </div>
       <div class="hiw-step">
         <span class="hiw-num">03</span>
         <h3>Access appears in your account</h3>
-        <p>We grant you invite-only access, usually <b>within a few hours</b>. Open any chart, add ILT® from your Invite-only scripts.</p>
+        <p>Invite-only access, usually <b>within a few hours</b>.</p>
       </div>
       <div class="hiw-step">
         <span class="hiw-num">04</span>
         <h3>Set up your alerts</h3>
-        <p>Choose the conditions you want to be notified about (markers, divergences, compression levels) on <b>any asset and timeframe</b>. What you do with them is your call.</p>
+        <p>Pick your conditions on <b>any asset and timeframe</b>. Your call.</p>
       </div>
     </div>
     <p class="hiw-note reveal">Works with the <b>free TradingView plan</b> — no paid TradingView subscription required.</p>
@@ -1442,19 +1412,19 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
     <div class="faq-list reveal">
       <details class="faq-item">
         <summary>Do I need a paid TradingView plan?</summary>
-        <div class="faq-a">No — the <b>free TradingView plan is enough</b>. ILT® is an invite-only script: once we grant access, it appears in your Indicators menu like any built-in tool.</div>
+        <div class="faq-a">No, the <b>free TradingView plan is enough</b>.</div>
       </details>
       <details class="faq-item">
         <summary>How fast do I get access after paying?</summary>
-        <div class="faq-a">Access is granted to your TradingView username <b>usually within a few hours</b>, 24h maximum. You'll get a confirmation once it's live, plus a quick-start guide.</div>
+        <div class="faq-a"><b>Usually within a few hours</b>, 24h maximum.</div>
       </details>
       <details class="faq-item">
         <summary>Which assets and timeframes does it work on?</summary>
-        <div class="faq-a"><b>Every asset TradingView offers</b> — Bitcoin and crypto, forex pairs, stocks, indices, gold, silver, oil — and every timeframe. Many members prefer higher timeframes (4H, 12H, Daily) for a cleaner read.</div>
+        <div class="faq-a"><b>Every asset TradingView offers</b> (crypto, forex, stocks, indices, gold, oil) and every timeframe.</div>
       </details>
       <details class="faq-item">
         <summary>Do I need trading experience?</summary>
-        <div class="faq-a">No advanced charting skills are needed to use it: the indicator labels zones and lets you set alerts, which makes the chart easier to read. It is a <b>charting and analysis tool, not a trading system</b>. You still make your own decisions.</div>
+        <div class="faq-a">No. It is a <b>charting and analysis tool, not a trading system</b>. You make your own decisions.</div>
       </details>
       <details class="faq-item">
         <summary>How do I cancel the free trial?</summary>
