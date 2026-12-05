@@ -2130,46 +2130,12 @@ window.addEventListener('scroll', () => {
 </script>
 
 <script>
-/* DIAMOND20 — visible only with the promo link (/lp?promo=DIAMOND20) and until Dec 15 2026 23:59 Paris. Server + Stripe enforce the real expiry. */
-(function(){
-  try{
-    var code=''; var m=/[?&]promo=([A-Za-z0-9-]{3,40})(&|#|$)/.exec(location.search);
-    if(m) sessionStorage.setItem('ilt_promo',m[1]);
-    code=(sessionStorage.getItem('ilt_promo')||'').toUpperCase();
-    if(code!=='DIAMOND20' || Date.now()>1797375540000) return;
-    document.documentElement.classList.add('promo-d20');
-    var bar=document.querySelector('.urgency-bar');
-    if(bar){
-      bar.innerHTML='<span class="dot"></span><span class="ub-k">Promo applied</span><span class="ub-v"><b>DIAMOND20: 20% off</b> · <em>6 Months $288</em> · ends Dec 15</span>';
-      bar.classList.add('promo-bar'); if(bar.tagName==='A'){ bar.removeAttribute('onclick'); bar.onclick=null; bar.setAttribute('href','#pricing'); }
-    }
-    var a=document.querySelectorAll('a[data-plan="m6"]');
-    for(var i=0;i<a.length;i++){
-      if(/\$360/.test(a[i].innerHTML)) a[i].innerHTML=a[i].innerHTML.replace('$360','$288');
-      if(/Get the 6-month plan/.test(a[i].textContent)) a[i].innerHTML='Get 6 Months · $288 <span class="arr">→</span>';
-    }
-    var fb=document.querySelector('.price-card.featured .price-billing');
-    if(fb) fb.innerHTML='<s>$360</s> <span class="now">$288 one-time</span> · <span class="save">code DIAMOND20 · ends Dec 15</span> · no auto-renew';
-    var fp=document.querySelector('.price-card.featured .best'); if(fp) fp.textContent='\u00b7 Save 40%';
-    var fn=document.querySelector('.price-card.featured .near-trust'); if(fn) fn.style.display='none';
-    var fa=document.querySelector('.price-card.featured .price-amount');
-    if(fa) fa.innerHTML='<sup>$</sup>48<span class="mo">/mo</span>';
-    var cs=document.getElementById('co-plan-sub');
-    if(cs && window.MutationObserver){ new MutationObserver(function(){ if(/^One-time \$360/.test(cs.textContent)) cs.textContent='One-time $288 with DIAMOND20 \u00b7 save $192 \u00b7 no auto-renew'; }).observe(cs,{childList:true,characterData:true,subtree:true}); }
-    var sub=document.querySelector('.m-cta-sub'); if(sub) sub.textContent='DIAMOND20 applied · 14-day money-back guarantee';
-  }catch(e){}
-})();
-</script>
-<style>.urgency-bar.promo-bar .ub-k{color:var(--accent);}</style>
-<script>
-/* Ad traffic mode: lp?offer=trial puts the free week first (matches the ads). Promo mode wins if DIAMOND20 is active. */
+/* Ad traffic mode: lp?offer=trial puts the free week first (matches the ads). */
 (function(){
   try{
     var m=/[?&]offer=(trial)(&|#|$)/.exec(location.search);
     if(m) sessionStorage.setItem('ilt_offer','trial');
     if(sessionStorage.getItem('ilt_offer')!=='trial') return;
-    var pc=(sessionStorage.getItem('ilt_promo')||'').toUpperCase();
-    if(pc==='DIAMOND20' && Date.now()<=1797375540000) return;
     var hp=document.querySelector('.hero-cta .btn'), hl=document.querySelector('.hero-cta .btn-line');
     if(!hp||!hl) return;
     var m6=hp.getAttribute('href'), tr=hl.getAttribute('href');
