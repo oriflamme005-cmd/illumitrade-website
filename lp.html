@@ -689,9 +689,12 @@ nav.scrolled{top:0;}
 .testi-solo{max-width:560px;margin:0 auto 14px;}
 /* wall: every testimonial is visible, no click needed */
 /* cascade: tiles open one after another as they scroll into view (opacity + transform only, GPU-friendly) */
-.wall-tile.wt-hide{opacity:0;transform:translateY(20px) scale(.985);border-color:var(--accent);}
-.wall-tile.wt-go{transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1),border-color .9s ease;}
-@media (prefers-reduced-motion:reduce){.wall-tile.wt-hide{opacity:1;transform:none;border-color:var(--line);}}
+.proof-sub{font-family:var(--font-mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-2);margin:0 0 16px;display:flex;align-items:center;gap:12px;}
+.proof-sub::after{content:"";flex:1;height:1px;background:var(--line);}
+#proof-stocks{margin-top:46px;}
+.wall-tile.wt-hide,.proof-card.wt-hide{opacity:0;transform:translateY(20px) scale(.985);border-color:var(--accent);}
+.wall-tile.wt-go,.proof-card.wt-go{transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1),border-color .9s ease;}
+@media (prefers-reduced-motion:reduce){.wall-tile.wt-hide,.proof-card.wt-hide{opacity:1;transform:none;border-color:var(--line);}}
 .wall-more{display:block;margin:6px auto 0;font-family:var(--font-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;
   color:var(--ink-2);background:transparent;border:1px solid var(--line-strong);border-radius:var(--r);padding:13px 22px;cursor:pointer;transition:border-color .2s,color .2s;}
 .wall-more:hover{border-color:var(--accent);color:var(--ink);}
@@ -1015,8 +1018,8 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
               <line x1="50" y1="22" x2="50" y2="90" stroke-width="1"/>
             </g>
           </svg>
-        </span>Stop staring at charts.
-        <span class="turn">Know when the big move is loading.</span>
+        </span>You can anticipate
+        <span class="turn">market moves.</span>
       </h1>
       <p class="lede">ILT® reads <b>21 timeframes at once</b> on your TradingView chart. When volatility coils to an extreme, a <b>Diamond prints and your phone pings</b>. <b>You make the call.</b></p>
       <ul class="hero-checks">
@@ -1188,13 +1191,8 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
       <p class="shead-sub">Crypto, stocks and commodities.</p>
     </div>
 
-    <div class="proof-tabs reveal">
-      <button class="proof-tab active" onclick="filterProof(this,'crypto')">Crypto</button>
-      <button class="proof-tab" onclick="filterProof(this,'stocks')">Stocks &amp; Commodities</button>
-      <button class="proof-tab" onclick="filterProof(this,'all')">All</button>
-    </div>
-
     <!-- CRYPTO -->
+    <div class="proof-sub">Crypto</div>
     <div class="proof-grid" id="proof-crypto">
       <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-usdt-supply-top-2026-nov8.webp" width="1300" height="1300" alt="ILT® on TradingView — USDT SUPPLY — Diamond marker · Oct–Nov 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">USDT SUPPLY — Diamond marker · Oct–Nov 2026 <span class="tag tag-conf">Chart example</span></div></div>
       <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-btc-sep-oct-2025.webp" width="2200" height="1008" alt="ILT® on TradingView — BTC — Sep–Oct 2025"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Sep–Oct 2025 <span class="tag tag-conf">Chart example</span></div></div>
@@ -1202,16 +1200,33 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
       <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-btc-diamond.webp" width="1100" height="1100" alt="ILT® on TradingView — BTC — Diamond marker · Feb 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Diamond marker · Feb 2026 <span class="tag tag-conf">Chart example</span></div></div>
       <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-btc-three-tops-nov2025.webp" width="1471" height="791" alt="ILT® on TradingView — BTC — Oct–Nov 2025"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Oct–Nov 2025 <span class="tag tag-conf">Chart example</span></div></div>
       <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/65a106cfdd206_6584311dc999c_INJUSDT.P_2023-12-21_13-34-24.webp" width="1300" height="1494" alt="ILT® on TradingView — INJ — Dec 2023"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">INJ — Dec 2023 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/67652773480c9_BTCUSDT.P_2024-12-20_09-13-19.webp" width="778" height="872" alt="ILT® on TradingView — BTC — Dec 2024"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Dec 2024 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/68ee160934db8_BTCUSDT.P_2025-10-14_11-13-58.webp" width="971" height="870" alt="ILT® on TradingView — BTC — Oct 2025"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Oct 2025 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/65ccf007aad58_GGTiBwnWkAAeH5-.webp" width="1200" height="1200" alt="ILT® on TradingView — BTC — Chart example"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Chart example <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/67d93de12a62a_GmKV03IboAA37Op.webp" width="954" height="954" alt="ILT® on TradingView — BTC — Long-term view"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Long-term view <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/65a1061ab86d8_659556581b9db_BTCUSD_2024-01-03_13-30-11.webp" width="1782" height="1493" alt="ILT® on TradingView — BTC — Divergence label · Jan 2024"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Divergence label · Jan 2024 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/6968f45dd8659_G6BeR69XUAA7DkV.webp" width="1500" height="941" alt="ILT® on TradingView — BTC — Chart example (2)"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Chart example (2) <span class="tag tag-conf">Chart example</span></div></div>
     </div>
 
     <!-- STOCKS & COMMODITIES -->
-    <div class="proof-grid" id="proof-stocks" style="display:none;">
+    <div class="proof-sub">Stocks &amp; Commodities</div>
+    <div class="proof-grid" id="proof-stocks">
       <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-vix-warning-oct-2026.webp" width="2400" height="1460" alt="ILT® on TradingView — VIX 4-day chart — Oct–Nov 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">VIX — Oct–Nov 2026 <span class="tag tag-conf">Chart example</span></div></div>
       <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-oil-oct25-apr26.webp" width="2200" height="1101" alt="ILT® on TradingView — OIL — Oct 2025–Jul 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">OIL — Oct 2025–Jul 2026 <span class="tag tag-conf">Chart example</span></div></div>
       <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-gold-top-2026.webp" width="1600" height="974" alt="ILT® on TradingView — GOLD — Aug 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">GOLD — Aug 2026 <span class="tag tag-conf">Chart example</span></div></div>
       <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-silver-surge-sep25.webp" width="2200" height="1380" alt="ILT® on TradingView — SILVER — Diamond marker"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">SILVER — Diamond marker <span class="tag tag-conf">Chart example</span></div></div>
       <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-brent-breakout-2026.webp" width="1200" height="1200" alt="ILT® on TradingView — BRENT — Oct 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BRENT — Oct 2026 <span class="tag tag-conf">Chart example</span></div></div>
       <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/68f90487a51a4_G335YG8WwAAs8li.webp" width="1434" height="1434" alt="ILT® on TradingView — PLTR — Chart example"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">PLTR — Chart example <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-jpm-tops-bottoms-2026.webp" width="1600" height="973" alt="ILT® on TradingView — JPM — Bull / Bear labels over 12 months"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">JPM — Bull / Bear labels over 12 months <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/697c72c69859e_XAGEUR_2026-01-29_13-55-27.webp" width="1500" height="892" alt="ILT® on TradingView — SILVER/EUR — Jan 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">SILVER/EUR — Jan 2026 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/68fa004542d53_25329c56-87d3-4094-94bd-04571255617d.webp" width="897" height="897" alt="ILT® on TradingView — OIL — Chart example"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">OIL — Chart example <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/68e373332d913_G2j30dIXAAA80Z8.webp" width="1500" height="883" alt="ILT® on TradingView — SOCIÉTÉ GÉNÉRALE — Chart example"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">SOCIÉTÉ GÉNÉRALE — Chart example <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/68a579c6e6e06_Gyx0Os7XAAAqd_k.webp" width="949" height="949" alt="ILT® on TradingView — PLTR — Chart example (2)"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">PLTR — Chart example (2) <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/691dc82dcbb76_PLATINUM_2025-11-19_14-24-32.webp" width="1500" height="944" alt="ILT® on TradingView — PLATINUM — Nov 2025"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">PLATINUM — Nov 2025 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/6979ce0cc7e8f_HSI1_2026-01-28_09-44-26.webp" width="1500" height="892" alt="ILT® on TradingView — HSI — Jan 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">HSI — Jan 2026 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/697cfc520cf9c_XAGEUR_2026-01-30_19-24-28.webp" width="1500" height="917" alt="ILT® on TradingView — SILVER — Jan 2026 (2)"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">SILVER — Jan 2026 (2) <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-vix-may-2025.webp" width="853" height="918" alt="ILT® on TradingView — VIX — Diamond marker · May 2025"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">VIX — Diamond marker · May 2025 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/6924903d0090f_VIX_2025-10-10_17-34-13.webp" width="1500" height="1033" alt="ILT® on TradingView — VIX — Oct 2025"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">VIX — Oct 2025 <span class="tag tag-conf">Chart example</span></div></div>
     </div>
     <p class="gal-note reveal">Chart examples show how the indicator displays, not trading results or predictions. Not financial advice.</p>
   </div>
@@ -1557,7 +1572,7 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
 
 <script>
 // ─── SCROLL REVEAL ───
-const reveals = document.querySelectorAll('.reveal:not(.wall-tile)');
+const reveals = document.querySelectorAll('.reveal:not(.wall-tile):not(.proof-card)');
 if ('IntersectionObserver' in window) {
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(e => { if (e.isIntersecting){ e.target.classList.remove('hidden'); e.target.classList.add('visible'); } });
@@ -1568,7 +1583,7 @@ if ('IntersectionObserver' in window) {
 
 // ─── TESTIMONIAL WALL: cascade reveal (one tile after another, scroll-triggered) ───
 (function(){
-  var tiles=[].slice.call(document.querySelectorAll('#wall .wall-tile'));
+  var tiles=[].slice.call(document.querySelectorAll('#wall .wall-tile, #proof .proof-card'));
   if(!tiles.length || !('IntersectionObserver' in window)) return;
   if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   tiles.forEach(function(t){ t.classList.add('wt-hide'); });
