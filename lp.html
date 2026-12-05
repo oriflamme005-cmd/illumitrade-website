@@ -442,7 +442,7 @@ nav.scrolled{background:rgba(5,5,6,.88);border-bottom:1px solid var(--line);}
 
 /* ── HOW IT WORKS ── */
 #how-it-works{border-top:1px solid var(--line-soft);}
-.hiw-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;}
+.hiw-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;}
 .hiw-step{padding:34px 28px 38px;background:var(--surface);border-right:1px solid var(--line);position:relative;transition:background .25s;}
 .hiw-step:last-child{border-right:0;}
 .hiw-step:hover{background:var(--surface-2);}
@@ -585,7 +585,7 @@ footer{background:var(--void);border-top:1px solid var(--line);padding:48px 0 32
 @media (max-width:900px){
   .hero-grid{grid-template-columns:1fr;gap:40px;}
   .arch::after{display:none;}
-  .hiw-grid{grid-template-columns:1fr 1fr;}
+  .hiw-grid{grid-template-columns:repeat(3,1fr);}
   .hiw-step:nth-child(2){border-right:0;}
   .hiw-step:nth-child(-n+2){border-bottom:1px solid var(--line);}
 }
@@ -936,7 +936,7 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
 .risk-note.center{margin:30px auto 0;max-width:720px;text-align:left;}
 /* features grid (replaces the public-call gallery) */
 #features{border-top:1px solid var(--line-soft);}
-.ft-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;}
+.ft-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:900px;margin:0 auto;}
 .ft-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:30px 28px 32px;position:relative;transition:border-color .25s,transform .25s;}
 .ft-card:hover{border-color:var(--line-strong);transform:translateY(-2px);}
 .ft-card::before{content:'';position:absolute;top:0;left:28px;width:30px;height:1px;background:var(--accent);}
@@ -945,7 +945,7 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
 .ft-card p{font-size:13.5px;color:var(--ink-dim);line-height:1.7;}
 .ft-card p b{color:var(--ink-2);font-weight:600;}
 .ft-note{text-align:center;font-family:var(--font-mono);font-size:11px;letter-spacing:.04em;color:var(--ink-faint);margin-top:26px;}
-@media (max-width:900px){.ft-grid{grid-template-columns:1fr 1fr;}}
+
 @media (max-width:640px){.ft-grid{grid-template-columns:1fr;}}
 /* ════ CONVERSION LAYER (Nov 2026) — persuasive, still ad-policy safe ════ */
 .hero-disc{margin-top:14px;font-size:11.5px;line-height:1.55;color:var(--ink-faint);max-width:520px;}
@@ -1089,16 +1089,6 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
   </div>
 </header>
 
-<!-- FEATURE STRIP (ad landing page: no track-record / performance stats here) -->
-<div class="track reveal" aria-label="At a glance">
-  <div class="track-in">
-    <div class="track-i"><b>21</b><span>Timeframes read at once</span></div>
-    <div class="track-i"><b>430+</b><span>Traders since 2022</span></div>
-    <div class="track-i"><b>Any</b><span>TradingView asset · crypto to stocks</span></div>
-    <div class="track-i"><b>$0</b><span>Today · 7 days free</span></div>
-  </div>
-</div>
-
 <!-- THE DASHBOARD — same visual as the X ads (message match) -->
 <section id="dashboard">
   <div class="container">
@@ -1163,21 +1153,11 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
       </div>
       <div class="ft-card reveal">
         <span class="ft-k">03 · Structure</span>
-        <h3>Levels, drawn for you</h3>
-        <p>Support &amp; resistance <b>channels and zones</b>, updated every bar.</p>
+        <h3>Levels &amp; trendlines, drawn for you</h3>
+        <p>Support &amp; resistance <b>channels, zones and multi-timeframe trendlines</b>, updated every bar.</p>
       </div>
       <div class="ft-card reveal">
-        <span class="ft-k">04 · Structure</span>
-        <h3>Trendlines that redraw themselves</h3>
-        <p><b>Multi-timeframe trendlines</b> that update on their own.</p>
-      </div>
-      <div class="ft-card reveal">
-        <span class="ft-k">05 · Readability</span>
-        <h3>21 timeframes in one table</h3>
-        <p>Trend, compression and divergences on <b>every timeframe</b>, side by side.</p>
-      </div>
-      <div class="ft-card reveal">
-        <span class="ft-k">06 · Workflow</span>
+        <span class="ft-k">04 · Workflow</span>
         <h3>Alerts that watch for you</h3>
         <p>Native <b>TradingView alerts</b>. Close the laptop, your phone pings.</p>
       </div>
@@ -1250,47 +1230,24 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
     <div class="hiw-grid reveal">
       <div class="hiw-step">
         <span class="hiw-num">01</span>
-        <h3>Pick your plan</h3>
-        <p><b>7-day free trial</b> on monthly, or save up to 27% prepaid.</p>
-      </div>
-      <div class="hiw-step">
-        <span class="hiw-num">02</span>
         <h3>Enter your TradingView username</h3>
         <p>One field at checkout. <b>No downloads</b>: it lives inside TradingView.</p>
       </div>
       <div class="hiw-step">
-        <span class="hiw-num">03</span>
+        <span class="hiw-num">02</span>
         <h3>Access appears in your account</h3>
         <p>Invite-only access, usually <b>within a few hours</b>.</p>
       </div>
       <div class="hiw-step">
-        <span class="hiw-num">04</span>
+        <span class="hiw-num">03</span>
         <h3>Set up your alerts</h3>
         <p>Pick your conditions on <b>any asset and timeframe</b>. Your call.</p>
       </div>
     </div>
-    <p class="hiw-note reveal">Works with the <b>free TradingView plan</b> — no paid TradingView subscription required.</p>
   </div>
 </section>
 
 <!-- WHY ILT -->
-<section id="why">
-  <div class="container">
-    <div class="shead reveal">
-      <div class="eyebrow centered">Why ILT</div>
-      <h2 class="section-title">One suite. <span class="q">A clearer chart.</span></h2>
-    </div>
-    <div class="cmp reveal" role="table" aria-label="ILT compared with typical indicators">
-      <div class="cmp-row cmp-head" role="row"><div role="columnheader"></div><div role="columnheader">Typical indicators</div><div role="columnheader" class="cmp-ilt">ILT<sup>®</sup> suite</div></div>
-      <div class="cmp-row" role="row"><div role="rowheader">Volatility</div><div role="cell">Raw bands you read yourself</div><div role="cell" class="cmp-ilt">Compression zones <b>measured and highlighted</b> on the chart</div></div>
-      <div class="cmp-row" role="row"><div role="rowheader">What you get</div><div role="cell">One line, you decode the rest</div><div role="cell" class="cmp-ilt"><b>3-in-1:</b> markers &amp; alerts, divergences, S/R channels &amp; trendlines</div></div>
-      <div class="cmp-row" role="row"><div role="rowheader">Markets</div><div role="cell">Tuned for one market</div><div role="cell" class="cmp-ilt">Any TradingView asset, <b>any timeframe</b></div></div>
-      <div class="cmp-row" role="row"><div role="rowheader">Reading it</div><div role="cell">Cluttered oscillators to interpret</div><div role="cell" class="cmp-ilt">Clear labels: <b>Bull / Bear, Diamond, zones</b></div></div>
-      <div class="cmp-row" role="row"><div role="rowheader">Commitment</div><div role="cell">Upfront payment, no trial</div><div role="cell" class="cmp-ilt"><b>7 days free</b> on monthly · cancel anytime</div></div>
-    </div>
-  </div>
-</section>
-
 <!-- FIT CHECK -->
 <section id="fit">
   <div class="container">
@@ -1303,7 +1260,6 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
         <div class="fit-h">ILT<sup>®</sup> is for you if</div>
         <ul>
           <li>You already trade on TradingView and want a <b>clearer read</b> of trend, momentum and volatility.</li>
-          <li>You want <b>alerts</b> to watch the chart for you while you step away.</li>
           <li>You are fine paying for a tool and <b>making your own decisions</b>.</li>
         </ul>
       </div>
@@ -1312,7 +1268,6 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
         <ul>
           <li>You are looking for a <b>free or open-source</b> indicator. ILT® is a paid, invite-only script.</li>
           <li>You want signals to copy blindly or a <b>promise of profit</b>. ILT® shows you the chart; you make the call.</li>
-          <li>You won't give the Quick Start Guide <b>15 minutes</b>. The setup is quick, but the method is worth learning.</li>
         </ul>
       </div>
     </div>
@@ -1332,19 +1287,8 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
         <li><b>4 indicators</b><span>Add-on, V1, 2.0 and 2+, the complete 2026 suite</span></li>
         <li><b>21-timeframe dashboards</b><span>Trend, Diamonds and divergences from 15m to the month</span></li>
         <li><b>Diamond &amp; divergence alerts</b><span>Native TradingView alerts, on your phone</span></li>
-        <li><b>Quick-start guide</b><span>From checkout to your first alert in minutes</span></li>
         <li><b>Every future update</b><span>New versions land in your account at no extra cost</span></li>
-        <li><b>Free TradingView plan is enough</b><span>No paid TradingView subscription needed</span></li>
       </ul>
-    </div>
-    <div class="pq reveal" aria-label="What members say">
-      <div class="pq-h"><span class="dia">◆</span> In members' own words</div>
-      <div class="pq-grid">
-        <figure class="pq-card"><q>Sir your indicator is the best I had ever used.</q><figcaption>Member · unedited message</figcaption></figure>
-        <figure class="pq-card"><q>Just bought the Dark again. Was losing too much of an edge without it.</q><figcaption>Renewing member · unedited message</figcaption></figure>
-        <figure class="pq-card"><q>Very enlightening, I am no longer in the dark.</q><figcaption>Member · unedited message</figcaption></figure>
-      </div>
-      <div class="pq-foot">Real screenshots · <a href="#testimonials">See them all ↓</a></div>
     </div>
     <div class="pricing-grid reveal">
       <div class="price-card featured">
@@ -1431,14 +1375,6 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
       <h2 class="section-title">Everything traders ask <span class="q">before joining.</span></h2>
     </div>
     <div class="faq-list reveal">
-      <details class="faq-item">
-        <summary>Do I need a paid TradingView plan?</summary>
-        <div class="faq-a">No, the <b>free TradingView plan is enough</b>.</div>
-      </details>
-      <details class="faq-item">
-        <summary>How fast do I get access after paying?</summary>
-        <div class="faq-a"><b>Usually within a few hours</b>, 24h maximum.</div>
-      </details>
       <details class="faq-item">
         <summary>Which assets and timeframes does it work on?</summary>
         <div class="faq-a"><b>Every asset TradingView offers</b> (crypto, forex, stocks, indices, gold, oil) and every timeframe.</div>
