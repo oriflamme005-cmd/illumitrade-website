@@ -2057,10 +2057,11 @@ window.addEventListener('scroll', () => {
 </script>
 
 <script>
-/* Ad traffic mode: lp?offer=trial puts the free week first (matches the ads). */
+/* Ad traffic mode: lp?offer=trial, or any paid X click (utm_source=X&utm_medium=paid), puts the free week first (matches the ads). */
 (function(){
   try{
-    var m=/[?&]offer=(trial)(&|#|$)/.exec(location.search);
+    var q=location.search;
+    var m=/[?&]offer=(trial)(&|#|$)/.exec(q) || (/[?&]utm_source=x(&|#|$)/i.test(q) && /[?&]utm_medium=paid(&|#|$)/i.test(q));
     if(m) sessionStorage.setItem('ilt_offer','trial');
     if(sessionStorage.getItem('ilt_offer')!=='trial') return;
     var hp=document.querySelector('.hero-cta .btn'), hl=document.querySelector('.hero-cta .btn-line');
