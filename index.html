@@ -497,6 +497,22 @@ nav.scrolled{background:rgba(5,5,6,.88);border-bottom:1px solid var(--line);}
     .pricing-grid>.price-card>.near-trust{align-self:start;}
   }
 }
+.pricing-grid>.price-card.pc-extra{display:none;}
+@media (min-width:1200px){
+  .pricing-grid>.price-card.pc-extra{display:flex;}
+  .more-plans{display:none;}
+  @supports (grid-template-rows:subgrid){
+    .pricing-grid{grid-template-columns:repeat(5,minmax(0,1fr));max-width:none;column-gap:12px;}
+    .pricing-grid>.price-card.pc-extra{display:grid;}
+    .pricing-grid>.price-card{padding:28px 18px;}
+    .pricing-grid>.pc-m1{order:1;}.pricing-grid>.pc-m3{order:2;}.pricing-grid>.pc-m6{order:3;}.pricing-grid>.pc-y1{order:4;}.pricing-grid>.pc-life{order:5;}
+    .pricing-grid>.price-card>.price-amount{font-size:40px;}
+    .pricing-grid>.price-card>.price-amount .mo{font-size:12px;}
+    .pricing-grid>.price-card>.price-billing,.pricing-grid>.price-card>.near-trust{font-size:10.5px;}
+    .pricing-grid>.price-card .btn-plan{font-size:11px;letter-spacing:.05em;padding:13px 6px;}
+    .pricing-grid>.price-card>.guar{font-size:9.5px;letter-spacing:.05em;padding:8px 8px;}
+  }
+}
 .more-plans{max-width:760px;margin:22px auto 0;text-align:center;}
 .more-plans summary{display:inline-block;cursor:pointer;font-family:var(--font-mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);list-style:none;border-bottom:1px solid var(--line-strong);padding-bottom:2px;}
 .more-plans summary::-webkit-details-marker{display:none;}
@@ -1076,8 +1092,7 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
         <li>Works on the free TradingView plan</li>
       </ul>
       <div class="hero-cta">
-        <a href="https://buy.stripe.com/cNi28qeAd9She5e0CQ0Ba02" data-plan="m6" target="_blank" rel="noopener" class="btn">Get 6 Months · $360 <span class="arr">→</span></a>
-        <a href="#dashboard" class="btn-line">See it on your charts <span class="arr">→</span></a>
+        <a href="#pricing" class="btn">Start now · pick your plan <span class="arr">→</span></a>
       </div>
       <p class="hero-micro">One-time payment · 14-day money-back guarantee · or <a href="https://buy.stripe.com/bJe7sK0Jnd4t4uEfxK0Ba0b" data-plan="monthly" target="_blank" rel="noopener">start 7 days free</a> ($0 today, card required) · <a href="#pricing">Compare all plans</a></p>
       <div class="hero-proof reveal" aria-label="Trader results">
@@ -1376,35 +1391,55 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
       <div class="pq-foot">Real screenshots · <a href="#testimonials">See them all ↓</a></div>
     </div>
     <div class="pricing-grid reveal">
-      <div class="price-card featured">
+      <div class="price-card featured pc-m6">
         <span class="price-tag trial">◆ Recommended</span>
         <div class="price-period">6 Months <span class="best">· Save 25%</span></div>
         <div class="price-amount"><sup>$</sup>60<span class="mo">/mo</span></div>
         <div class="price-billing"><s>$480</s> <span class="now">$360 one-time</span> · <span class="save">save $120</span> · no auto-renew</div>
         <div class="guar">◆ 14-day money-back guarantee</div>
         <div class="price-divider"></div>
-        <div class="pay"><a href="https://buy.stripe.com/cNi28qeAd9She5e0CQ0Ba02" data-plan="m6" target="_blank" rel="noopener" class="btn-plan">Get the 6-month plan →</a></div>
+        <div class="pay"><a href="https://buy.stripe.com/cNi28qeAd9She5e0CQ0Ba02" data-plan="m6" target="_blank" rel="noopener" class="btn-plan">Get 6 months →</a></div>
         <div class="near-trust">Or pay in 2 installments of $180: <a href="https://buy.stripe.com/4gM7sKajX5C18KUfxK0Ba0g" target="_blank" rel="noopener">split payment</a></div>
       </div>
-      <div class="price-card" id="card-y1">
+      <div class="price-card pc-y1" id="card-y1">
         <span class="price-tag ghost" data-y1="tag">·</span>
         <div class="price-period" data-y1="period">1 Year <span class="best">· Best value</span></div>
         <div class="price-amount" data-y1="amount"><sup>$</sup>58<span class="mo">/mo</span></div>
         <div class="price-billing" data-y1="billing"><s>$960</s> <span class="now">$699 one-time</span> · <span class="save">save $261</span> · no auto-renew</div>
         <div class="guar">◆ 14-day money-back guarantee</div>
         <div class="price-divider"></div>
-        <div class="pay"><a href="https://buy.stripe.com/8x214m63H5C1e5egBO0Ba03" data-plan="y1" target="_blank" rel="noopener" class="btn-plan">Get the 1-year plan →</a></div>
+        <div class="pay"><a href="https://buy.stripe.com/8x214m63H5C1e5egBO0Ba03" data-plan="y1" target="_blank" rel="noopener" class="btn-plan">Get 1 year →</a></div>
         <div class="near-trust">Or pay in 2 installments of $349.50: <a href="https://buy.stripe.com/6oUcN49fT9Sh8KU4T60Ba0h" target="_blank" rel="noopener">split payment</a></div>
       </div>
-      <div class="price-card">
+      <div class="price-card pc-m1">
         <span class="price-tag trial">◆ First week free</span>
         <div class="price-period">1 Month</div>
         <div class="price-amount"><sup>$</sup>80<span class="mo">/mo</span></div>
         <div class="price-billing">7 days free, then $80/mo until you cancel</div>
         <div class="guar" style="visibility:hidden" aria-hidden="true">◆ 14-day money-back guarantee</div>
         <div class="price-divider"></div>
-        <div class="pay"><a href="https://buy.stripe.com/bJe7sK0Jnd4t4uEfxK0Ba0b" data-plan="monthly" target="_blank" rel="noopener" class="btn-plan">Start my free week →</a></div>
+        <div class="pay"><a href="https://buy.stripe.com/bJe7sK0Jnd4t4uEfxK0Ba0b" data-plan="monthly" target="_blank" rel="noopener" class="btn-plan">Start free week →</a></div>
         <div class="near-trust">$0 today · card required<br><a href="https://billing.stripe.com/p/login/cNidR877L6G56CM85i0Ba00" target="_blank" rel="noopener">Cancel in 1 click</a> before day 7 and pay nothing</div>
+      </div>
+      <div class="price-card pc-m3 pc-extra">
+        <span class="price-tag ghost">·</span>
+        <div class="price-period">3 Months</div>
+        <div class="price-amount"><sup>$</sup>70<span class="mo">/mo</span></div>
+        <div class="price-billing"><s>$240</s> <span class="now">$210 one-time</span> · <span class="save">save $30</span> · no auto-renew</div>
+        <div class="guar">◆ 14-day money-back guarantee</div>
+        <div class="price-divider"></div>
+        <div class="pay"><a href="https://buy.stripe.com/5kQdR8dw9e8x8KU2KY0Ba01" data-plan="m3" target="_blank" rel="noopener" class="btn-plan">Get 3 months →</a></div>
+        <div class="near-trust" style="visibility:hidden" aria-hidden="true">&nbsp;</div>
+      </div>
+      <div class="price-card pc-life pc-extra">
+        <span class="price-tag ghost">·</span>
+        <div class="price-period">Lifetime</div>
+        <div class="price-amount"><sup>$</sup>3,750<span class="mo"> once</span></div>
+        <div class="price-billing">One-time payment · no renewals, ever</div>
+        <div class="guar">◆ 14-day money-back guarantee</div>
+        <div class="price-divider"></div>
+        <div class="pay"><a href="https://buy.stripe.com/dRm4gyeAd7K95yIcly0Ba04" data-plan="lifetime" target="_blank" rel="noopener" class="btn-plan">Get lifetime →</a></div>
+        <div class="near-trust">Or pay <a href="mailto:illumitrade.contact@gmail.com?subject=Lifetime%20plan" data-chat-open="Hi, I'm interested in the Lifetime plan (4 × $990 or USDT).">4 × $990</a></div>
       </div>
     </div>
 
