@@ -497,6 +497,10 @@ nav.scrolled{background:rgba(5,5,6,.88);border-bottom:1px solid var(--line);}
     .pricing-grid>.price-card>.near-trust{align-self:start;}
   }
 }
+.kit-line{max-width:760px;margin:0 auto 34px;text-align:center;font-family:var(--font-mono);font-size:11.5px;letter-spacing:.06em;color:var(--ink-dim);line-height:1.7;}
+.kit-line .dia{color:var(--accent);margin-right:6px;}
+.footer-links a.footer-oracle{color:var(--accent);}
+.footer-links a.footer-oracle:hover{color:var(--ink);}
 .pricing-grid>.price-card.pc-extra{display:none;}
 @media (min-width:1200px){
   .pricing-grid>.price-card.pc-extra{display:flex;}
@@ -550,8 +554,10 @@ nav.scrolled{background:rgba(5,5,6,.88);border-bottom:1px solid var(--line);}
 
 /* ── FAQ ── */
 #faq{border-top:1px solid var(--line-soft);background:linear-gradient(180deg,var(--void),var(--bg));}
-.faq-list{max-width:760px;margin:0 auto;}
-.faq-item{border:1px solid var(--line);border-radius:var(--r);background:var(--surface);margin-bottom:10px;transition:border-color .25s;}
+.faq-list{max-width:1040px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start;}
+.faq-col{display:flex;flex-direction:column;gap:10px;min-width:0;}
+@media(max-width:820px){.faq-list{grid-template-columns:1fr;}}
+.faq-item{border:1px solid var(--line);border-radius:var(--r);background:var(--surface);margin-bottom:0;transition:border-color .25s;}
 .faq-item:hover,.faq-item[open]{border-color:var(--line-strong);}
 .faq-item summary{
   list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;
@@ -1195,6 +1201,7 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
     <!-- CRYPTO -->
     <div class="proof-sub">Crypto</div>
     <div class="proof-grid" id="proof-crypto">
+      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/dashboard-ilt-btc-2m-dec2026.webp" width="2200" height="939" alt="ILT® Add-on and ILT® 2+ on a Bitcoin 2M chart in TradingView, Dec 2026, with the multi-timeframe dashboard in the corner"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC 2M — ILT® Add-on + ILT® 2+ with the 21-timeframe dashboard <span class="tag tag-conf">Chart example</span></div></div>
       <div class="proof-card reveal" data-x="https://x.com/illumi_trade/status/2119416125670801811" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-usdt-supply-top-2026-nov8.webp" width="1300" height="1300" alt="Public call on Oct 9 2026: ILT Diamond alerts on the GCL at the top of the USDT supply chart, followed by a drop from about $184.1B to $176.8B by Nov 8 as stablecoin liquidity left crypto"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label"><span>USDT SUPPLY — Top Flagged Oct 9, 2026 → <span style="white-space:nowrap">−$7.3B</span> Liquidity Out</span> <span class="proof-tags"><a class="proof-x" href="https://x.com/illumi_trade/status/2119416125670801811" target="_blank" rel="noopener" onclick="event.stopPropagation()">View on X ↗</a><span class="tag tag-pred">◆ Predicted</span></span></div></div>
       <div class="proof-card reveal" data-x="https://x.com/illumi_trade/status/2128426535342510443" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-btc-85k-to-54k-dec2026.webp" width="2400" height="1392" alt="ILT® Bear labels near the $86k Bitcoin top in early Oct 2026, an IllumiTrade post on Oct 21 near $85k, then BTC falling to about $54k by Dec 3 2026 (BTC/USD daily, TradingView)"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label"><span>BTC — $85k Top Flagged → $54k</span> <span class="proof-tags"><a class="proof-x" href="https://x.com/illumi_trade/status/2128426535342510443" target="_blank" rel="noopener" onclick="event.stopPropagation()">View on X ↗</a><span class="tag tag-conf">Confirmed</span></span></div></div>
       <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-btc-tops-sep-oct-2026.webp" width="2400" height="1192" alt="IllumiTrade flagged Bitcoin near $87k on Sep 21 2026 and again near $85k on Oct 21 2026; BTC was near $76k on Nov 6"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Two Tops Flagged ($87k, $85k) → $76k <span class="tag tag-pred">◆ Predicted</span></div></div>
@@ -1305,7 +1312,6 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
     </div>
     <div class="dash-shots">
       <figure class="feat reveal"><figcaption class="feat-k"><span class="feat-d"></span>ILT® V1 on a real chart · the key elements labelled</figcaption><a href="/dashboard-ilt-v1-annotated.webp" target="_blank" rel="noopener" aria-label="Open the full-size chart"><img loading="lazy" decoding="async" src="/dashboard-ilt-v1-annotated.webp" width="2200" height="1101" alt="ILT® V1 on a TradingView chart with labels: Gradient Colored Line, Colored Line direction, Aqua and Fuchsia Diamonds and the multi-timeframe dashboard"></a></figure>
-      <figure class="feat reveal"><figcaption class="feat-k"><span class="feat-d"></span>ILT® Add-on (top) + ILT® 2+ (bottom) · BTC 2M</figcaption><a href="/dashboard-ilt-btc-2m-dec2026.webp" target="_blank" rel="noopener" aria-label="Open the full-size chart"><img loading="lazy" decoding="async" src="/dashboard-ilt-btc-2m-dec2026.webp" width="2200" height="939" alt="ILT® Add-on and ILT® 2+ on a Bitcoin 2M chart in TradingView, Dec 2026, with the multi-timeframe dashboard in the corner"></a></figure>
       <p class="dash-note">Chart example showing how the indicator displays. Not a trading result.</p>
       <div class="db-cta"><a href="https://buy.stripe.com/bJe7sK0Jnd4t4uEfxK0Ba0b" data-plan="monthly" target="_blank" rel="noopener" class="btn">See it on your charts · 7 days free <span class="arr">→</span></a></div>
     </div>
@@ -1354,10 +1360,13 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
     <div class="cmp reveal" role="table" aria-label="ILT compared with typical indicators">
       <div class="cmp-row cmp-head" role="row"><div role="columnheader"></div><div role="columnheader">Typical indicators</div><div role="columnheader" class="cmp-ilt">ILT<sup>®</sup> suite</div></div>
       <div class="cmp-row" role="row"><div role="rowheader">Timing</div><div role="cell">Signal after the move has started</div><div role="cell" class="cmp-ilt">Flags compression <b>before</b> the breakout</div></div>
-      <div class="cmp-row" role="row"><div role="rowheader">Proof</div><div role="cell">Backtests &amp; hand-picked screenshots</div><div role="cell" class="cmp-ilt">Every call <b>timestamped publicly on X</b></div></div>
-      <div class="cmp-row" role="row"><div role="rowheader">What you get</div><div role="cell">One line, you decode the rest</div><div role="cell" class="cmp-ilt"><b>3-in-1:</b> Diamond alerts, divergences, S/R channels &amp; trendlines</div></div>
-      <div class="cmp-row" role="row"><div role="rowheader">Markets</div><div role="cell">Tuned for one market</div><div role="cell" class="cmp-ilt">Any TradingView asset, <b>any timeframe</b></div></div>
+      <div class="cmp-row" role="row"><div role="rowheader">What you get</div><div role="cell">One line, you decode the rest</div><div role="cell" class="cmp-ilt"><b>4 indicators, one suite:</b> Diamond alerts, divergences, S/R channels &amp; trendlines</div></div>
+      <div class="cmp-row" role="row"><div role="rowheader">Markets</div><div role="cell">Tuned for one market</div><div role="cell" class="cmp-ilt">Any TradingView asset, <b>21 timeframes</b> on one dashboard</div></div>
+      <div class="cmp-row" role="row"><div role="rowheader">Alerts</div><div role="cell">You watch the chart yourself</div><div role="cell" class="cmp-ilt"><b>Diamond &amp; divergence alerts</b> on your phone</div></div>
       <div class="cmp-row" role="row"><div role="rowheader">Reading it</div><div role="cell">Cluttered oscillators to interpret</div><div role="cell" class="cmp-ilt">Clear labels: <b>Bull / Bear, Diamond, zones</b></div></div>
+      <div class="cmp-row" role="row"><div role="rowheader">Setup</div><div role="cell">Figure it out alone</div><div role="cell" class="cmp-ilt"><b>Quick-start guide</b> · first alert in minutes · works on the free TradingView plan</div></div>
+      <div class="cmp-row" role="row"><div role="rowheader">Updates</div><div role="cell">Upgrades often cost extra</div><div role="cell" class="cmp-ilt"><b>Every future update</b> included</div></div>
+      <div class="cmp-row" role="row"><div role="rowheader">Proof</div><div role="cell">Backtests &amp; hand-picked screenshots</div><div role="cell" class="cmp-ilt">Every call <b>timestamped publicly on X</b></div></div>
       <div class="cmp-row" role="row"><div role="rowheader">Commitment</div><div role="cell">Upfront payment, no trial</div><div role="cell" class="cmp-ilt"><b>7 days free</b> · cancel in 1 click</div></div>
     </div>
   </div>
@@ -1370,17 +1379,7 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
       <div class="eyebrow centered">Pricing</div>
       <h2 class="section-title">The ILT<sup>®</sup> Trader Kit. <span class="q">One price, everything inside.</span></h2>
     </div>
-    <div class="kit reveal">
-      <div class="kit-h"><span class="dia">◆</span> Every plan includes the full ILT® Trader Kit</div>
-      <ul class="kit-list">
-        <li><b>4 indicators</b><span>Add-on, V1, 2.0 and 2+, the complete 2026 suite</span></li>
-        <li><b>21-timeframe dashboards</b><span>Trend, Diamonds and divergences from 15m to the month</span></li>
-        <li><b>Diamond &amp; divergence alerts</b><span>Native TradingView alerts, on your phone</span></li>
-        <li><b>Quick-start guide</b><span>From checkout to your first alert in minutes</span></li>
-        <li><b>Every future update</b><span>New versions land in your account at no extra cost</span></li>
-        <li><b>Free TradingView plan is enough</b><span>No paid TradingView subscription needed</span></li>
-      </ul>
-    </div>
+    <p class="kit-line reveal"><span class="dia">◆</span> Every plan includes the full kit above — all 4 indicators, no tiers, no locked features.</p>
     <div class="pq reveal" aria-label="What members say">
       <div class="pq-h"><span class="dia">◆</span> In members' own words</div>
       <div class="pq-grid">
@@ -1495,6 +1494,7 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
       <h2 class="section-title">Everything traders ask <span class="q">before joining.</span></h2>
     </div>
     <div class="faq-list reveal">
+      <div class="faq-col">
       <details class="faq-item">
         <summary>Do I need a paid TradingView plan?</summary>
         <div class="faq-a">No — the <b>free TradingView plan is enough</b>. ILT® is an invite-only script: once we grant access, it appears in your Indicators menu like any built-in tool.</div>
@@ -1507,6 +1507,8 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
         <summary>Which assets and timeframes does it work on?</summary>
         <div class="faq-a"><b>Every asset TradingView offers</b> — Bitcoin and crypto, forex pairs, stocks, indices, gold, silver, oil — and every timeframe. Higher timeframes (4H, 12H, Daily) tend to produce the highest-conviction Diamond signals.</div>
       </details>
+      </div>
+      <div class="faq-col">
       <details class="faq-item">
         <summary>Do I need trading experience?</summary>
         <div class="faq-a">No advanced charting skills needed. The indicator marks the zones and fires the alerts — <b>you don't have to interpret raw price action</b>. Members range from first-year traders to full-time professionals.</div>
@@ -1519,6 +1521,7 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
         <summary>Is there a money-back guarantee?</summary>
         <div class="faq-a">Yes. The monthly plan starts with <b>7 free days</b>. Every prepaid plan, lifetime included, comes with a <b>14-day money-back guarantee</b>: if ILT® isn't for you, send us one message within 14 days of your purchase and we refund you in full, no questions asked. The guarantee applies to first-time customers. Your TradingView access is removed when the refund is issued.</div>
       </details>
+      </div>
     </div>
     <p class="faq-more reveal">Still have a question? <a href="mailto:illumitrade.contact@gmail.com" data-chat-open>Email us →</a> — we reply personally.</p>
   </div>
@@ -1564,6 +1567,7 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
       <a href="mailto:illumitrade.contact@gmail.com">Contact</a>
       <a href="https://billing.stripe.com/p/login/cNidR877L6G56CM85i0Ba00" target="_blank" rel="noopener">Manage subscription</a>
       <a href="https://x.com/illumi_trade" target="_blank" rel="noopener">X (Twitter)</a>
+      <a href="https://www.iltoracle.com/" target="_blank" rel="noopener" class="footer-oracle">ILT Oracle ↗</a>
     </div>
   </div>
   <div class="footer-inner" style="margin-top:16px;">
