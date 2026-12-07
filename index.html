@@ -499,8 +499,6 @@ nav.scrolled{background:rgba(5,5,6,.88);border-bottom:1px solid var(--line);}
 }
 .kit-line{max-width:760px;margin:0 auto 34px;text-align:center;font-family:var(--font-mono);font-size:11.5px;letter-spacing:.06em;color:var(--ink-dim);line-height:1.7;}
 .kit-line .dia{color:var(--accent);margin-right:6px;}
-.footer-links a.footer-oracle{color:var(--accent);}
-.footer-links a.footer-oracle:hover{color:var(--ink);}
 .pricing-grid>.price-card.pc-extra{display:none;}
 @media (min-width:1200px){
   .pricing-grid>.price-card.pc-extra{display:flex;}
@@ -640,6 +638,13 @@ footer{background:var(--void);border-top:1px solid var(--line);padding:48px 0 32
 .footer-links{display:flex;gap:14px 24px;flex-wrap:wrap;}
 .footer-links a{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);text-decoration:none;transition:color .2s;}
 .footer-links a:hover{color:var(--ink);}
+.footer-disc2{display:flex;align-items:flex-start;gap:28px;}
+.footer-disc2 .fd-main{flex:1;min-width:0;}
+.footer-disc2 .fd-side{flex:0 0 auto;max-width:270px;padding-left:28px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:6px;}
+.footer-disc2 .fd-k{font-family:var(--font-mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);opacity:.8;}
+.footer-disc2 .fd-side a{font-family:var(--font-mono);font-size:10px;letter-spacing:.04em;line-height:1.6;color:var(--ink-dim);text-decoration:none;transition:color .2s;}
+.footer-disc2 .fd-side a:hover{color:var(--accent);}
+@media(max-width:760px){.footer-disc2{flex-direction:column;gap:18px;}.footer-disc2 .fd-side{max-width:none;padding:16px 0 0;border-left:0;border-top:1px solid var(--line);}}
 .footer-copy{font-family:var(--font-mono);font-size:10px;letter-spacing:.06em;color:var(--ink-faint);}
 .footer-disc{max-width:var(--maxw);margin:24px auto 0;padding:0 32px;}
 .footer-disc p{font-size:11px;line-height:1.7;color:var(--ink-faint);max-width:940px;}
@@ -1539,21 +1544,6 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
   </div>
 </section>
 
-<!-- ORACLE (separate creator project, deliberately low-key) -->
-<div class="oracle-cta-section oracle-side">
-  <div class="container">
-    <div class="oracle-cta oracle-note reveal">
-      <div class="eyebrow">Also by the creator · separate project</div>
-      <div class="on-mark" aria-label="ILT Oracle">ILT <span>ORACLE</span><sup>®</sup></div>
-      <p>A different tool, on its own website. It reads where gold, silver, oil, bitcoin, indices and rates lean over the next month, in plain words, recomputed after every close. Its daily forecasts are free to read.</p>
-      <div class="on-links">
-        <a href="https://www.iltoracle.com/markets" target="_blank" rel="noopener">See today's free forecasts ↗</a>
-        <a href="https://www.iltoracle.com/" target="_blank" rel="noopener">iltoracle.com ↗</a>
-      </div>
-    </div>
-  </div>
-</div>
-
 <!-- FOOTER -->
 <footer>
   <div class="footer-inner">
@@ -1567,14 +1557,19 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
       <a href="mailto:illumitrade.contact@gmail.com">Contact</a>
       <a href="https://billing.stripe.com/p/login/cNidR877L6G56CM85i0Ba00" target="_blank" rel="noopener">Manage subscription</a>
       <a href="https://x.com/illumi_trade" target="_blank" rel="noopener">X (Twitter)</a>
-      <a href="https://www.iltoracle.com/" target="_blank" rel="noopener" class="footer-oracle">ILT Oracle ↗</a>
     </div>
   </div>
   <div class="footer-inner" style="margin-top:16px;">
     <span class="footer-copy">© 2026 IllumiTrade® — All rights reserved.</span>
   </div>
-  <div class="footer-disc">
+  <div class="footer-disc footer-disc2">
+    <div class="fd-main">
     <p><strong>Risk disclaimer.</strong> The information provided by IllumiTrade® is for informational and educational purposes only and does not constitute investment advice, a recommendation, or a solicitation to buy or sell any financial instrument. Trading involves a risk of loss up to the full amount of capital invested. Past performance is not indicative of future results. Examples and signals shown are real, publicly published cases and imply no guarantee of results. Every investment decision is your sole responsibility.</p>
+    </div>
+    <div class="fd-side">
+      <span class="fd-k">Also by the creator · separate project</span>
+      <a href="https://www.iltoracle.com/markets" target="_blank" rel="noopener">ILT Oracle® — free daily forecasts ↗</a>
+    </div>
   </div>
 </footer>
 
