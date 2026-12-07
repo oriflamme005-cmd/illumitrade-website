@@ -397,6 +397,10 @@ nav.scrolled{background:rgba(5,5,6,.88);border-bottom:1px solid var(--line);}
   opacity:.85;transition:opacity .2s,border-color .2s;
 }
 .proof-card:hover .proof-zoom{opacity:1;border-color:var(--accent);}
+.feat-chart{padding:64px 0 8px;}
+.feat-chart .shead{margin-bottom:28px;}
+.feat-card img{height:auto;padding:6px;}
+@media (max-width:760px){.feat-chart{padding:44px 0 0;}.feat-card .proof-zoom{opacity:1;}}
 .proof-card-label{
   padding:12px 14px;border-top:1px solid var(--line);
   font-family:var(--font-mono);font-size:10.5px;letter-spacing:.04em;color:var(--ink-dim);
@@ -1036,7 +1040,7 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
 <header class="hero">
   <div class="container hero-grid">
     <div>
-      <div class="hero-badge"><span class="dia">◆</span> 430+ traders · 300+ public calls</div>
+      <div class="hero-badge"><span class="dia">◆</span> TradingView indicator · 430+ traders</div>
       <h1>
         <span class="dia-wrap" aria-hidden="true">
           <svg class="dia-mark" viewBox="12 20 76 72" width="40" height="38">
@@ -1052,9 +1056,9 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
         </span>You can anticipate
         <span class="turn" style="color:var(--ink-dim)">market moves.</span>
       </h1>
-      <p class="lede">When the Diamond prints, <b>a big move is loading</b>. 300+ calls posted live on X before the move — on Bitcoin, crypto, forex, stocks, gold &amp; oil. <b>Check every one.</b></p>
+      <p class="lede">When the Diamond prints, <b>a big move is loading</b>. Get alerted <b>before it happens</b> — Bitcoin, crypto, forex, stocks, gold &amp; oil.</p>
       <ul class="hero-checks">
-        <li>Dated &amp; verifiable calls</li>
+        <li>Alerts on your phone</li>
         <li>Every TradingView asset</li>
         <li>Setup in minutes</li>
         <li>No advanced charting skills needed</li>
@@ -1062,17 +1066,16 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
       </ul>
       <div class="hero-cta">
         <a href="https://buy.stripe.com/cNi28qeAd9She5e0CQ0Ba02" data-plan="m6" target="_blank" rel="noopener" class="btn">Get 6 Months · $360 <span class="arr">→</span></a>
-        <a href="#proof" class="btn-line">See verified calls <span class="arr">→</span></a>
+        <a href="#dashboard" class="btn-line">See it on your charts <span class="arr">→</span></a>
       </div>
       <p class="hero-micro">One-time payment · 14-day money-back guarantee · or <a href="https://buy.stripe.com/bJe7sK0Jnd4t4uEfxK0Ba0b" data-plan="monthly" target="_blank" rel="noopener">start 7 days free</a> ($0 today, card required) · <a href="#pricing">Compare all plans</a></p>
       <div class="hero-proof reveal" aria-label="Trader results">
-        <a href="#testimonials" class="hp-rating" style="text-decoration:none;color:inherit;"><span class="hp-stars">◆</span> 42 unedited member messages</a>
+        <a href="#testimonials" class="hp-rating" style="text-decoration:none;color:inherit;"><span class="hp-stars">◆</span> Testimonials</a>
         <span class="hp-pill">"Never seen such an accurate indicator"</span>
         <span class="hp-pill">"Best tool I've used"</span>
         <span class="hp-pill">"Paid for itself in minutes"</span>
       </div>
       <blockquote class="hero-quote reveal"><q>There is only one indicator worth using, works like a charm and predicted this dump in advance.</q><cite>Member's public reply on X</cite></blockquote>
-      <p class="hero-verify">Every result <b>dated &amp; publicly verifiable</b> on X</p>
     </div>
     <figure class="hv-proof">
       <div class="frame">
@@ -1111,16 +1114,26 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
   </div>
 </header>
 
-<!-- TRACK RECORD STRIP
-     ✏️ Once you've counted your calls on X, change the first stat, e.g.  <b>100+</b> / Public calls on X  -->
-<div class="track reveal" aria-label="Track record">
+<!-- KEY FACTS STRIP (benefits) -->
+<div class="track reveal" aria-label="Key facts">
   <div class="track-in">
-    <div class="track-i"><b>300+</b><span>Public calls live on X</span></div>
-    <div class="track-i"><b>200+</b><span>Markets called · crypto to stocks</span></div>
-    <div class="track-i"><b>27</b><span>Documented calls on this page</span></div>
-    <div class="track-i"><b>100%</b><span>Timestamped &amp; public on X</span></div>
+    <div class="track-i"><b>21</b><span>Timeframes, one screen</span></div>
+    <div class="track-i"><b>Any</b><span>Market · crypto, forex, stocks</span></div>
+    <div class="track-i"><b>5 min</b><span>Setup · no skills needed</span></div>
+    <div class="track-i"><b>430+</b><span>Traders on board</span></div>
   </div>
 </div>
+
+<!-- FEATURED CALL -->
+<section class="feat-chart">
+  <div class="container wide">
+    <div class="shead reveal">
+      <div class="eyebrow centered">BTC · Sep–Oct 2025 · posted live on X</div>
+      <p class="section-title">Posted at the low. <span class="q">Posted at the top.</span></p>
+    </div>
+    <div class="proof-card feat-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-btc-sep-oct-2025.webp" width="2200" height="1008" alt="BTC/USDT 5h chart with the ILT Add-on: a public post on X on Sep 28 2025 near the $109k low, then about +15% to the $126k high on Oct 6; a second post on Oct 6 near that high, then about -10% to $111k by Oct 11"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Sep 28 post near $109k → +15% · Oct 6 post near the high → −10% <span class="tag tag-conf">Confirmed</span></div></div>
+  </div>
+</section>
 
 <!-- VERIFIED PROOF -->
 <section id="proof">
@@ -1134,7 +1147,6 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
     <div class="proof-sub">Crypto</div>
     <div class="proof-grid" id="proof-crypto">
       <div class="proof-card reveal" data-x="https://x.com/illumi_trade/status/2119416125670801811" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-usdt-supply-top-2026-nov8.webp" width="1300" height="1300" alt="Public call on Oct 9 2026: ILT Diamond alerts on the GCL at the top of the USDT supply chart, followed by a drop from about $184.1B to $176.8B by Nov 8 as stablecoin liquidity left crypto"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label"><span>USDT SUPPLY — Top Flagged Oct 9, 2026 → <span style="white-space:nowrap">−$7.3B</span> Liquidity Out</span> <span class="proof-tags"><a class="proof-x" href="https://x.com/illumi_trade/status/2119416125670801811" target="_blank" rel="noopener" onclick="event.stopPropagation()">View on X ↗</a><span class="tag tag-pred">◆ Predicted</span></span></div></div>
-      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-btc-sep-oct-2025.webp" width="2200" height="1008" alt="BTC/USDT 5h chart with the ILT Add-on: a public post on X on Sep 28 2025 near the $109k low, then about +15% to the $126k high on Oct 6; a second post on Oct 6 near that high, then about -10% to $111k by Oct 11"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Sep 28 post near $109k → +15% · Oct 6 post near the high → −10% <span class="tag tag-conf">Confirmed</span></div></div>
       <div class="proof-card reveal" data-x="https://x.com/illumi_trade/status/2128426535342510443" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-btc-85k-to-54k-dec2026.webp" width="2400" height="1392" alt="ILT® Bear labels near the $86k Bitcoin top in early Oct 2026, an IllumiTrade post on Oct 21 near $85k, then BTC falling to about $54k by Dec 3 2026 (BTC/USD daily, TradingView)"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label"><span>BTC — $85k Top Flagged → $54k</span> <span class="proof-tags"><a class="proof-x" href="https://x.com/illumi_trade/status/2128426535342510443" target="_blank" rel="noopener" onclick="event.stopPropagation()">View on X ↗</a><span class="tag tag-conf">Confirmed</span></span></div></div>
       <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-btc-tops-sep-oct-2026.webp" width="2400" height="1192" alt="IllumiTrade flagged Bitcoin near $87k on Sep 21 2026 and again near $85k on Oct 21 2026; BTC was near $76k on Nov 6"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Two Tops Flagged ($87k, $85k) → $76k <span class="tag tag-pred">◆ Predicted</span></div></div>
       <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-btc-diamond.webp" width="1100" height="1100" alt="ILT Diamond on Bitcoin Feb 22 2026, followed by a drop from $68,200 to $64,400"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Diamond → −$3,800 in Hours <span class="tag tag-pred">◆ Predicted</span></div></div>

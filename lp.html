@@ -347,6 +347,10 @@ nav.scrolled{background:rgba(5,5,6,.88);border-bottom:1px solid var(--line);}
   opacity:.85;transition:opacity .2s,border-color .2s;
 }
 .proof-card:hover .proof-zoom{opacity:1;border-color:var(--accent);}
+.feat-chart{padding:64px 0 8px;}
+.feat-chart .shead{margin-bottom:28px;}
+.feat-card img{height:auto;padding:6px;}
+@media (max-width:760px){.feat-chart{padding:44px 0 0;}.feat-card .proof-zoom{opacity:1;}}
 .proof-card-label{
   padding:12px 14px;border-top:1px solid var(--line);
   font-family:var(--font-mono);font-size:10.5px;letter-spacing:.04em;color:var(--ink-dim);
@@ -1029,7 +1033,7 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
         </span>You can anticipate
         <span class="turn">market moves.</span>
       </h1>
-      <p class="lede">ILT® reads <b>21 timeframes at once</b> on your TradingView chart. When volatility coils to an extreme, a <b>Diamond prints and your phone pings</b>. <b>You make the call.</b></p>
+      <p class="lede">21 timeframes, <b>one dashboard</b>. When a big move is loading, a <b>Diamond prints and your phone pings</b>. <b>You make the call.</b></p>
       <ul class="hero-checks">
         <li>21 timeframes, one dashboard</li>
         <li>Diamond &amp; divergence alerts</li>
@@ -1106,6 +1110,17 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
   </div>
 </section>
 
+<!-- FEATURED CALL -->
+<section class="feat-chart">
+  <div class="container wide">
+    <div class="shead reveal">
+      <div class="eyebrow centered">Chart example · BTC · Sep–Oct 2025</div>
+      <p class="section-title">Dated posts. <span class="q">Right on your chart.</span></p>
+    </div>
+    <div class="proof-card feat-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-btc-sep-oct-2025.webp" width="2200" height="1008" alt="ILT® on TradingView — BTC — Sep–Oct 2025"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Sep–Oct 2025 <span class="tag tag-conf">Chart example</span></div></div>
+  </div>
+</section>
+
 <section id="testimonials">
   <div class="container">
     <div class="shead reveal">
@@ -1120,7 +1135,7 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
     </div>
     <div class="wall" id="wall">
       <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-legit.webp" width="760" height="466" alt="Member message: been using the indicator for the last week, from what I can tell testing and back testing, this is legit"></figure>
-      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-6-month-paid.webp" width="646" height="110" alt="Member message: 6 month sub already paid for in a matter of minutes"></figure>
+      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-improved-a-lot.webp" width="760" height="218" alt="Member message: I used your first version of the indicator a while ago and I must say you improved a lot my friend. Great work"></figure>
       <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-monster.webp" width="580" height="204" alt="Member message: no going to lie, that indicator you created is a monster. Absolute incredible job"></figure>
       <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-killing-it.webp" width="760" height="452" alt="Member message: Bro I'm killing it, I'm using your indicator with my strategy"></figure>
       <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-best-ever.webp" width="732" height="198" alt="Member message: Best indicator ever"></figure>
@@ -1178,7 +1193,6 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
     <div class="proof-sub">Crypto</div>
     <div class="proof-grid" id="proof-crypto">
       <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-usdt-supply-top-2026-nov8.webp" width="1300" height="1300" alt="ILT® on TradingView — USDT SUPPLY — Diamond marker · Oct–Nov 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">USDT SUPPLY — Diamond marker · Oct–Nov 2026 <span class="tag tag-conf">Chart example</span></div></div>
-      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-btc-sep-oct-2025.webp" width="2200" height="1008" alt="ILT® on TradingView — BTC — Sep–Oct 2025"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Sep–Oct 2025 <span class="tag tag-conf">Chart example</span></div></div>
       <div class="proof-card reveal" data-x="https://x.com/illumi_trade/status/2128426535342510443" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-btc-85k-to-54k-dec2026.webp" width="2400" height="1392" alt="ILT® Bear labels near the $86k Bitcoin top in early Oct 2026, an IllumiTrade post on Oct 21 near $85k, then BTC falling to about $54k by Dec 3 2026 (BTC/USD daily, TradingView)"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label"><span>BTC — $85k Top Flagged → $54k</span> <span class="proof-tags"><a class="proof-x" href="https://x.com/illumi_trade/status/2128426535342510443" target="_blank" rel="noopener" onclick="event.stopPropagation()">View on X ↗</a><span class="tag tag-conf">Confirmed</span></span></div></div>
       <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-btc-diamond.webp" width="1100" height="1100" alt="ILT® on TradingView — BTC — Diamond marker · Feb 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Diamond marker · Feb 2026 <span class="tag tag-conf">Chart example</span></div></div>
       <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-btc-three-tops-nov2025.webp" width="1471" height="791" alt="ILT® on TradingView — BTC — Oct–Nov 2025"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Oct–Nov 2025 <span class="tag tag-conf">Chart example</span></div></div>
@@ -1404,7 +1418,7 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
     <p>Seven days, the full suite, every market you trade. <b>$0 today.</b></p>
     <a href="https://buy.stripe.com/cNi28qeAd9She5e0CQ0Ba02" data-plan="m6" target="_blank" rel="noopener" class="btn">Get 6 Months · $360 <span class="arr">→</span></a>
     <p class="hero-micro">One-time payment · 14-day money-back guarantee · or <a href="https://buy.stripe.com/bJe7sK0Jnd4t4uEfxK0Ba0b" data-plan="monthly" target="_blank" rel="noopener" style="color:var(--ink-dim);">start 7 days free</a> · <a href="#pricing" style="color:var(--ink-dim);">Compare plans ↑</a></p>
-    <div class="near-proof"><q>Only used it on smaller time frames but it works wel, I'll send payment tmr once this trial expires.</q><span class="np-by">Trial member · unedited message · <a href="#testimonials">Read more member messages ↓</a></span></div>
+    <div class="near-proof"><q>Only used it on smaller time frames but it works wel, I'll send payment tmr once this trial expires.</q><span class="np-by">Trial member · unedited message · <a href="#testimonials">Read more testimonials ↓</a></span></div>
   </div>
 </section>
 
