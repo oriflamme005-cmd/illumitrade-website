@@ -862,6 +862,12 @@ html{scrollbar-color:#25282d var(--void);}
 .hv-proof{position:relative;overflow:visible;
   box-shadow:0 40px 90px rgba(0,0,0,.6);}
 .hv-proof .frame{overflow:hidden;border-radius:var(--r) var(--r) 0 0;}
+.hv-chart{position:relative;overflow:hidden;}
+.hv-ring{position:absolute;left:52.5%;top:9.33%;width:11%;aspect-ratio:1;margin:-5.5% 0 0 -5.5%;
+  border:2px solid rgba(95,202,189,.95);border-radius:50%;box-shadow:0 0 18px rgba(95,202,189,.6);
+  opacity:0;pointer-events:none;will-change:transform,opacity;animation:hvRing 12s linear .4s infinite backwards;}
+@keyframes hvRing{0%,19%{opacity:0;transform:scale(.45)}20%{opacity:.95;transform:scale(.5)}28%{opacity:0;transform:scale(1.9)}100%{opacity:0;transform:scale(1.9)}}
+@media (prefers-reduced-motion:reduce){.hv-ring{display:none;}}
 .hv-neon{display:none!important;}
 .hv-neon{position:absolute;inset:-1px;width:calc(100% + 2px);height:calc(100% + 2px);
   overflow:visible;pointer-events:none;z-index:3;will-change:transform;transform:translateZ(0);}
@@ -1124,7 +1130,10 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
     <figure class="hv-proof">
       <div class="frame">
         <span class="corner tl"></span><span class="corner br"></span>
+        <div class="hv-chart">
         <img src="/proof-oil-diamond.webp" width="1200" height="1200" fetchpriority="high" alt="The ILT Diamond flagged the OIL top on Apr 7 2026, followed by a ~17 point drop">
+        <span class="hv-ring" aria-hidden="true"></span>
+        </div>
       </div>
       <figcaption>
         <span class="badge-live"><span class="d"></span> Public call · Apr 8, 2026</span>
