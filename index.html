@@ -1033,6 +1033,11 @@ body.co-lock .chat-fab,body.co-lock .chat{opacity:0;pointer-events:none;}
 .co-promo-msg{margin-top:6px;min-height:1px;color:var(--ink-dim);}
 .co-promo-msg.ok{color:var(--accent);}
 .co-promo-msg.bad{color:var(--ember);}
+.co-proof{margin:12px 0 12px;padding:10px 12px;border-left:2px solid var(--accent);background:var(--surface);font-size:13px;line-height:1.5;color:var(--ink-2);}
+.co-proof q{quotes:none;font-weight:500;}
+.co-proof span{display:block;margin-top:3px;font-family:var(--font-mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);}
+.co-why{margin:12px 0 0;text-align:center;font-size:11.5px;line-height:1.6;color:var(--ink-dim);}
+.co-why[hidden]{display:none;}
 .co-trust{margin-top:16px;text-align:center;font-family:var(--font-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-faint);}
 .co-trust b{color:var(--ink-dim);font-weight:500;}
 body.co-lock{overflow:hidden;}
@@ -1417,7 +1422,7 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
         <div class="price-billing">7 days free, then $80/mo until you cancel</div>
         <div class="price-divider"></div>
         <div class="pay"><a href="https://buy.stripe.com/bJe7sK0Jnd4t4uEfxK0Ba0b" data-plan="monthly" target="_blank" rel="noopener" class="btn-plan">Start free week →</a></div>
-        <div class="near-trust">$0 today · card required<br><a href="https://billing.stripe.com/p/login/cNidR877L6G56CM85i0Ba00" target="_blank" rel="noopener">Cancel in 1 click</a> before day 7 and pay nothing</div>
+        <div class="near-trust">$0 today. Card required so your access starts instantly. Reminder email 2 days before day 7. <a href="https://billing.stripe.com/p/login/cNidR877L6G56CM85i0Ba00" target="_blank" rel="noopener">Cancel in 1 click</a>.</div>
       </div>
       <div class="price-card pc-m3 pc-extra">
         <span class="price-tag trial">◆ 14-day money-back</span>
@@ -1631,7 +1636,9 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
       </div>
       <div class="co-total"><span>Due today</span><b id="co-due">—</b></div>
       <div class="co-then" id="co-then"></div>
+      <p class="co-proof"><q>Paid for itself in minutes.</q><span>Member message</span></p>
       <button type="button" class="btn co-btn" id="co-pay" disabled>Start my free week <span class="arr">→</span></button>
+      <p class="co-why" id="co-why" hidden></p>
       <p class="co-err" id="co-err2" role="alert"></p>
     </div>
 
@@ -1975,7 +1982,7 @@ function openLatestCall(bar){
 (function(){
   var API='/api/checkout', STRIPE_JS='https://js.stripe.com/dahlia/stripe.js';
   var PLANS={
-    monthly:{name:'1 Month', sub:'7 days free · then $80/mo · cancel in 1 click', cta:'Start my free week', then:'Then $80/mo after your 7-day trial', trust:'$0 today · Reminder 2 days before it ends · Cancel in 1 click'},
+    monthly:{name:'1 Month', sub:'7 days free · then $80/mo · cancel in 1 click', cta:'Start my free week', then:'Then $80/mo after your 7-day trial', why:'$0 today. Card required so your access starts instantly. Reminder email 2 days before day 7. Cancel in 1 click.', trust:'$0 today · Cancel in 1 click'},
     m3:{name:'3 Months', sub:'One-time $210 · save $30 · no auto-renew', cta:'Pay & get access', then:'One-time payment · no auto-renew', trust:'One-time payment · 14-day money-back guarantee'},
     m6:{name:'6 Months', sub:'One-time $360 · save $120 · no auto-renew', cta:'Pay & get access', then:'One-time payment · no auto-renew', trust:'One-time payment · 14-day money-back guarantee'},
     y1:{name:'1 Year', sub:'One-time $699 · save $261 · no auto-renew', cta:'Pay & get access', then:'One-time payment · no auto-renew', trust:'One-time payment · 14-day money-back guarantee'},
@@ -2019,7 +2026,7 @@ function openLatestCall(bar){
     });
     return stripeP;
   }
-  function goFallback(){ if(fallbackUrl){ var u=fallbackUrl; close(); window.location.href=u; } }
+  function goFallback(){ try{ window.ILT&&ILT.track('checkout_fallback',{plan:plan}); }catch(e){} if(fallbackUrl){ var u=fallbackUrl; close(); window.location.href=u; } }
 
   document.addEventListener('click',function(e){
     var a=e.target.closest && e.target.closest('a[data-plan]');
@@ -2054,6 +2061,7 @@ function openLatestCall(bar){
     setTimeout(function(){ ($('co-email').value?$('co-user'):$('co-email')).focus(); }, 60);
   }
   function close(){
+    if(!co.hidden){ try{ window.ILT&&ILT.track('checkout_close',{plan:plan,step:$('co-step2').hidden?1:2}); }catch(e){} }
     co.classList.remove('open'); document.body.classList.remove('co-lock');
     setTimeout(function(){ co.hidden=true; resetPayment(); }, 260);
     if(lastFocus && lastFocus.focus) try{ lastFocus.focus({preventScroll:true}); }catch(e){}
@@ -2084,8 +2092,10 @@ function openLatestCall(bar){
     if(!EMAIL_RE.test(email)){ em.setAttribute('aria-invalid','true'); err.textContent='Please enter a valid email.'; em.focus(); return; }
     if(user && !USER_RE.test(user)){ us.setAttribute('aria-invalid','true'); err.textContent='This TradingView username looks wrong (letters, numbers, _ . - only). You can also leave it empty.'; us.focus(); return; }
     busy=true; var nb=$('co-next'); nb.disabled=true;
+    try{ window.ILT&&ILT.track('checkout_email_ok',{plan:plan,has_user:user?1:0}); }catch(e){}
     $('co-who-email').textContent=email; $('co-who-user').textContent=user?('@'+user):'TradingView username: later';
     $('co-then').textContent=PLANS[plan].then;
+    var cw=$('co-why'); if(cw){ if(PLANS[plan].why){ cw.textContent=PLANS[plan].why; cw.hidden=false; } else { cw.hidden=true; } }
     $('co-pay').innerHTML=PLANS[plan].cta+' <span class="arr">→</span>';
     promoReset(plan);
     step(2);
@@ -2136,19 +2146,21 @@ function openLatestCall(bar){
     }catch(e){ /* wallets optional */ }
     var pe=checkout.createPaymentElement({layout:'tabs'});
     pe.mount('#co-payment');
+    try{ pe.on('ready',function(){ try{ window.ILT&&ILT.track('checkout_card_shown',{plan:plan}); }catch(e){} }); }catch(e){}
     actionsP=checkout.loadActions();
     actionsP.then(function(r){ if(!r || r.type==='error') goFallback(); }).catch(goFallback);
   }
 
   function confirmWith(opts){
     var b=$('co-pay'), err=$('co-err2'); err.textContent=''; b.disabled=true;
+    try{ window.ILT&&ILT.track('checkout_pay_click',{plan:plan}); }catch(e){}
     var label=b.innerHTML; b.textContent='Processing…';
     (actionsP||Promise.reject()).then(function(r){
       if(!r || r.type==='error') throw new Error('load');
       return r.actions.confirm(opts||undefined);
     }).then(function(res){
       // success → Stripe redirects to /thankyou ; we only land here on an error
-      if(res && res.type==='error'){ err.textContent=res.error.message; }
+      if(res && res.type==='error'){ err.textContent=res.error.message; try{ window.ILT&&ILT.track('checkout_error',{plan:plan,msg:String(res.error.message||'').slice(0,60)}); }catch(e){} }
     }).catch(function(){ err.textContent='Something went wrong. Please try again.'; })
       .then(function(){ b.innerHTML=label; b.disabled=false; });
   }

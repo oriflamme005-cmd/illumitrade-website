@@ -623,21 +623,24 @@ footer{background:var(--void);border-top:1px solid var(--line);padding:48px 0 32
   .hiw-step:nth-child(2){border-right:0;}
   .hiw-step:nth-child(-n+2){border-bottom:1px solid var(--line);}
 }
+@media (max-width:939px){
+  .pricing-grid>.price-card.pc-m1{order:1;}.pricing-grid>.price-card.pc-m6{order:2;}.pricing-grid>.price-card.pc-y1{order:3;}
+}
 @media (max-width:640px){
   nav{padding:14px 20px;}
   .nav-links{display:none;}
   .container{padding:0 20px;}
   section{padding:84px 0;}
   .hero{padding:124px 0 70px;}
-  /* mobile hero order (paid X traffic): headline → the chart they saw in the ad → short checks → CTA → proof → full lede */
+  /* mobile hero order (paid X traffic): headline → short checks → CTA → the chart they saw in the ad → proof → full lede (CTA must sit in the first screen) */
   .hero .hero-grid{gap:0;}
   .hero .hero-copy{display:contents;}
   .hero-grid .hero-badge{order:1;justify-self:start;margin-bottom:22px;}
   .hero-grid h1{order:2;}
-  .hero-grid>.hv-proof{order:3;margin-top:26px;}
-  .hero-grid .hero-checks{order:4;margin-top:26px;}
-  .hero-grid .hero-cta{order:5;margin-top:26px;}
-  .hero-grid .hero-micro{order:6;}
+  .hero-grid .hero-checks{order:3;margin-top:20px;gap:6px 16px;}
+  .hero-grid .hero-cta{order:4;margin-top:22px;}
+  .hero-grid .hero-micro{order:5;margin-top:14px;}
+  .hero-grid>.hv-proof{order:6;margin-top:30px;}
   .hero-grid .hero-proof{order:7;}
   .hero-grid .hero-quote{order:7;}
   .hero-grid .hero-disc{order:8;}
@@ -789,6 +792,7 @@ html{scrollbar-color:#25282d var(--void);}
 .hv-proof{position:relative;overflow:visible;
   box-shadow:0 40px 90px rgba(0,0,0,.6);}
 .hv-proof .frame{overflow:hidden;border-radius:var(--r) var(--r) 0 0;}
+.hv-neon{display:none!important;}
 .hv-neon{position:absolute;inset:-1px;width:calc(100% + 2px);height:calc(100% + 2px);
   overflow:visible;pointer-events:none;z-index:3;will-change:transform;transform:translateZ(0);}
 .hv-neon rect{fill:none;vector-effect:non-scaling-stroke;}
@@ -922,6 +926,9 @@ body.co-lock .chat-fab,body.co-lock .chat{opacity:0;pointer-events:none;}
 .co-f small{display:block;margin-top:7px;font-size:12px;color:var(--ink-faint);line-height:1.5;}
 .co-note{margin:2px 0 14px;font-size:12px;line-height:1.5;color:var(--ink-faint);}
 .co-note[hidden]{display:none;}
+.co-f[hidden]{display:none;}
+.co-addu{display:block;width:100%;text-align:left;background:none;border:0;padding:2px 0 16px;margin:-4px 0 0;color:var(--accent);font-family:var(--font-mono);font-size:11px;letter-spacing:.06em;cursor:pointer;}
+.co-addu[hidden]{display:none;}
 .co-opt{font-style:normal;font-family:var(--font-mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);margin-left:6px;}
 .co-btn{width:100%;justify-content:center;margin-top:6px;padding:15px 20px;}
 .co-btn[disabled]{opacity:.55;cursor:not-allowed;transform:none!important;}
@@ -949,6 +956,11 @@ body.co-lock .chat-fab,body.co-lock .chat{opacity:0;pointer-events:none;}
 .co-promo-msg{margin-top:6px;min-height:1px;color:var(--ink-dim);}
 .co-promo-msg.ok{color:var(--accent);}
 .co-promo-msg.bad{color:var(--ember);}
+.co-proof{margin:12px 0 12px;padding:10px 12px;border-left:2px solid var(--accent);background:var(--surface);font-size:13px;line-height:1.5;color:var(--ink-2);}
+.co-proof q{quotes:none;font-weight:500;}
+.co-proof span{display:block;margin-top:3px;font-family:var(--font-mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);}
+.co-why{margin:12px 0 0;text-align:center;font-size:11.5px;line-height:1.6;color:var(--ink-dim);}
+.co-why[hidden]{display:none;}
 .co-trust{margin-top:16px;text-align:center;font-family:var(--font-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-faint);}
 .co-trust b{color:var(--ink-dim);font-weight:500;}
 body.co-lock{overflow:hidden;}
@@ -1330,8 +1342,8 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
       </ul>
     </div>
     <div class="pricing-grid reveal">
-      <div class="price-card featured pc-m6">
-        <span class="price-tag trial">◆ Recommended</span>
+      <div class="price-card pc-m6">
+        <span class="price-tag trial">◆ Prepay &amp; save</span>
         <div class="price-period">6 Months <span class="best">· Save 25%</span></div>
         <div class="price-amount"><sup>$</sup>60<span class="mo">/mo</span></div>
         <div class="price-billing"><s>$480</s> <span class="now">$360 one-time</span> · <span class="save">save $120</span> · no auto-renew</div>
@@ -1348,14 +1360,14 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
         <div class="pay"><a href="https://buy.stripe.com/8x214m63H5C1e5egBO0Ba03" data-plan="y1" target="_blank" rel="noopener" class="btn-plan">Get 1 year →</a></div>
         <div class="near-trust">Or pay in 2 installments of $349.50: <a href="https://buy.stripe.com/6oUcN49fT9Sh8KU4T60Ba0h" target="_blank" rel="noopener">split payment</a></div>
       </div>
-      <div class="price-card pc-m1">
+      <div class="price-card featured pc-m1">
         <span class="price-tag trial">◆ First week free</span>
         <div class="price-period">1 Month</div>
         <div class="price-amount"><sup>$</sup>80<span class="mo">/mo</span></div>
         <div class="price-billing">7 days free, then $80/mo until you cancel</div>
         <div class="price-divider"></div>
         <div class="pay"><a href="https://buy.stripe.com/bJe7sK0Jnd4t4uEfxK0Ba0b" data-plan="monthly" target="_blank" rel="noopener" class="btn-plan">Start free week →</a></div>
-        <div class="near-trust">$0 today · card required<br><a href="https://billing.stripe.com/p/login/cNidR877L6G56CM85i0Ba00" target="_blank" rel="noopener">Cancel in 1 click</a> before day 7 and pay nothing</div>
+        <div class="near-trust">$0 today. Card required so your access starts instantly. Reminder email 2 days before day 7. <a href="https://billing.stripe.com/p/login/cNidR877L6G56CM85i0Ba00" target="_blank" rel="noopener">Cancel in 1 click</a>.</div>
       </div>
       <div class="price-card pc-m3 pc-extra">
         <span class="price-tag trial">◆ 14-day money-back</span>
@@ -1531,7 +1543,8 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
     <form id="co-step1" novalidate>
       <label class="co-f"><span>Email</span>
         <input id="co-email" type="email" inputmode="email" autocomplete="email" placeholder="you@email.com" required></label>
-      <label class="co-f"><span>TradingView username <em class="co-opt">optional</em></span>
+      <button type="button" class="co-addu" id="co-addu">+ Add my TradingView username <em class="co-opt">optional</em></button>
+      <label class="co-f" id="co-ufield" hidden><span>TradingView username <em class="co-opt">optional</em></span>
         <input id="co-user" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="e.g. trader_123">
         <small>We grant your invite-only access to this username. <b>A free TradingView account works</b>, no paid plan needed. Find it top-right in TradingView, under your profile. <b>Not sure? Leave it empty</b> and just reply to your welcome email with it.</small></label>
       <p class="co-note" id="co-note" hidden></p>
@@ -1554,7 +1567,9 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
       </div>
       <div class="co-total"><span>Due today</span><b id="co-due">—</b></div>
       <div class="co-then" id="co-then"></div>
+      <p class="co-proof"><q>Paid for itself in minutes.</q><span>Member message</span></p>
       <button type="button" class="btn co-btn" id="co-pay" disabled>Start my free trial <span class="arr">→</span></button>
+      <p class="co-why" id="co-why" hidden></p>
       <p class="co-err" id="co-err2" role="alert"></p>
     </div>
 
@@ -1704,7 +1719,7 @@ window.addEventListener('scroll', () => {
   var hero=document.querySelector('.hero-cta')||document.querySelector('.hero'), stops=[document.getElementById('pricing'),document.querySelector('.final-cta')];
   function inView(el){ if(!el) return false; var r=el.getBoundingClientRect(); return r.top<window.innerHeight && r.bottom>0; }
   function upd(){
-    var past = hero ? hero.getBoundingClientRect().bottom < 0 : window.scrollY>600;
+    var past = hero ? hero.getBoundingClientRect().bottom < 80 : window.scrollY>600;
     var on = past && !stops.some(inView) && !document.getElementById('lightbox').classList.contains('open');
     bar.classList.toggle('show', on); bar.setAttribute('aria-hidden', on?'false':'true');
     bar.querySelector('a').tabIndex = on?0:-1;
@@ -1889,7 +1904,7 @@ window.addEventListener('scroll', () => {
 (function(){
   var API='/api/checkout', STRIPE_JS='https://js.stripe.com/dahlia/stripe.js';
   var PLANS={
-    monthly:{name:'1 Month', sub:'7 days free · then $80/mo · cancel in 1 click', cta:'Start my free trial', then:'Then $80/mo after your 7-day trial', trust:'$0 today · Reminder 2 days before it ends · Cancel in 1 click'},
+    monthly:{name:'1 Month', sub:'7 days free · then $80/mo · cancel in 1 click', cta:'Start my free trial', then:'Then $80/mo after your 7-day trial', why:'$0 today. Card required so your access starts instantly. Reminder email 2 days before day 7. Cancel in 1 click.', trust:'$0 today · Cancel in 1 click'},
     m3:{name:'3 Months', sub:'One-time $210 · save $30 · no auto-renew', cta:'Pay & get access', then:'One-time payment · no auto-renew', trust:'One-time payment · 14-day money-back guarantee'},
     m6:{name:'6 Months', sub:'One-time $360 · save $120 · no auto-renew', cta:'Pay & get access', then:'One-time payment · no auto-renew', trust:'One-time payment · 14-day money-back guarantee'},
     y1:{name:'1 Year', sub:'One-time $699 · save $261 · no auto-renew', cta:'Pay & get access', then:'One-time payment · no auto-renew', trust:'One-time payment · 14-day money-back guarantee'},
@@ -1933,7 +1948,7 @@ window.addEventListener('scroll', () => {
     });
     return stripeP;
   }
-  function goFallback(){ if(fallbackUrl){ var u=fallbackUrl; close(); window.location.href=u; } }
+  function goFallback(){ try{ window.ILT&&ILT.track('checkout_fallback',{plan:plan}); }catch(e){} if(fallbackUrl){ var u=fallbackUrl; close(); window.location.href=u; } }
 
   document.addEventListener('click',function(e){
     var a=e.target.closest && e.target.closest('a[data-plan]');
@@ -1961,13 +1976,15 @@ window.addEventListener('scroll', () => {
     $('co-trust').innerHTML='🔒 Secured by <b>Stripe</b> · '+c.trust;
     $('co-err1').textContent=''; $('co-err2').textContent='';
     var nt=$('co-note'); nt.textContent=NOTE_MONTHLY; nt.hidden=(p!=='monthly');
+    var uf=$('co-ufield'), ua=$('co-addu'); if(uf&&ua){ var hv=!!$('co-user').value; uf.hidden=!hv; ua.hidden=hv; }
     step(1); loadStripe().catch(function(){});
     window.ILT&&ILT.track('checkout_open',{plan:p},'checkout',{});
     co.hidden=false; document.body.classList.add('co-lock');
     requestAnimationFrame(function(){ co.classList.add('open'); });
-    setTimeout(function(){ ($('co-email').value?$('co-user'):$('co-email')).focus(); }, 60);
+    setTimeout(function(){ ($('co-email').value&&!$('co-ufield').hidden?$('co-user'):$('co-email')).focus(); }, 60);
   }
   function close(){
+    if(!co.hidden){ try{ window.ILT&&ILT.track('checkout_close',{plan:plan,step:$('co-step2').hidden?1:2}); }catch(e){} }
     co.classList.remove('open'); document.body.classList.remove('co-lock');
     setTimeout(function(){ co.hidden=true; resetPayment(); }, 260);
     if(lastFocus && lastFocus.focus) try{ lastFocus.focus({preventScroll:true}); }catch(e){}
@@ -1986,7 +2003,8 @@ window.addEventListener('scroll', () => {
     }
   });
   document.addEventListener('keydown',function(e){ if(e.key==='Escape' && !co.hidden) close(); });
-  $('co-edit').addEventListener('click',function(){ resetPayment(); step(1); $('co-user').focus(); });
+  $('co-edit').addEventListener('click',function(){ resetPayment(); step(1); ($('co-ufield').hidden?$('co-email'):$('co-user')).focus(); });
+  $('co-addu').addEventListener('click',function(){ $('co-addu').hidden=true; $('co-ufield').hidden=false; $('co-user').focus(); });
 
   // step 1 → create the Checkout Session, then mount Stripe Elements
   var EMAIL_RE=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/, USER_RE=/^@?[A-Za-z0-9_.\-]{2,40}$/;
@@ -1998,8 +2016,10 @@ window.addEventListener('scroll', () => {
     if(!EMAIL_RE.test(email)){ em.setAttribute('aria-invalid','true'); err.textContent='Please enter a valid email.'; em.focus(); return; }
     if(user && !USER_RE.test(user)){ us.setAttribute('aria-invalid','true'); err.textContent='This TradingView username looks wrong (letters, numbers, _ . - only). You can also leave it empty.'; us.focus(); return; }
     busy=true; var nb=$('co-next'); nb.disabled=true;
+    try{ window.ILT&&ILT.track('checkout_email_ok',{plan:plan,has_user:user?1:0}); }catch(e){}
     $('co-who-email').textContent=email; $('co-who-user').textContent=user?('@'+user):'TradingView username: later';
     $('co-then').textContent=PLANS[plan].then;
+    var cw=$('co-why'); if(cw){ if(PLANS[plan].why){ cw.textContent=PLANS[plan].why; cw.hidden=false; } else { cw.hidden=true; } }
     $('co-pay').innerHTML=PLANS[plan].cta+' <span class="arr">→</span>';
     promoReset(plan);
     step(2);
@@ -2050,19 +2070,21 @@ window.addEventListener('scroll', () => {
     }catch(e){ /* wallets optional */ }
     var pe=checkout.createPaymentElement({layout:'tabs'});
     pe.mount('#co-payment');
+    try{ pe.on('ready',function(){ try{ window.ILT&&ILT.track('checkout_card_shown',{plan:plan}); }catch(e){} }); }catch(e){}
     actionsP=checkout.loadActions();
     actionsP.then(function(r){ if(!r || r.type==='error') goFallback(); }).catch(goFallback);
   }
 
   function confirmWith(opts){
     var b=$('co-pay'), err=$('co-err2'); err.textContent=''; b.disabled=true;
+    try{ window.ILT&&ILT.track('checkout_pay_click',{plan:plan}); }catch(e){}
     var label=b.innerHTML; b.textContent='Processing…';
     (actionsP||Promise.reject()).then(function(r){
       if(!r || r.type==='error') throw new Error('load');
       return r.actions.confirm(opts||undefined);
     }).then(function(res){
       // success → Stripe redirects to /thankyou ; we only land here on an error
-      if(res && res.type==='error'){ err.textContent=res.error.message; }
+      if(res && res.type==='error'){ err.textContent=res.error.message; try{ window.ILT&&ILT.track('checkout_error',{plan:plan,msg:String(res.error.message||'').slice(0,60)}); }catch(e){} }
     }).catch(function(){ err.textContent='Something went wrong. Please try again.'; })
       .then(function(){ b.innerHTML=label; b.disabled=false; });
   }
@@ -2127,6 +2149,7 @@ window.addEventListener('scroll', () => {
     function set(a,plan,href,html){ a.setAttribute('data-plan',plan); a.setAttribute('href',href); a.innerHTML=html; }
     var mi=document.querySelector('.hero-micro');
     if(mi) mi.innerHTML='Free week: $0 today · card required · reminder 2 days before it ends · cancel in 1 click · <a href="#pricing">See plans</a>';
+    var hb=document.querySelector('.hero-cta a.btn'); if(hb) set(hb,'monthly',tr,'Start free week <span class="arr">→</span>');
     var nv=document.querySelector('.nav-cta');
     if(nv && nv.getAttribute('data-plan')==='m6'){ set(nv,'monthly',tr,'Start free week'); }
     var all=document.querySelectorAll('a.btn[data-plan="m6"]');
