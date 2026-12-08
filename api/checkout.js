@@ -207,6 +207,9 @@ module.exports = async (req, res) => {
   try {
     const p = await resolvePlan(plan);
     const meta = { ...(username ? { tradingview_username: username } : {}), plan, source: 'site_checkout', ...attribution(req) };
+    // Visitor's country (Vercel header): the abandoned-checkout reminder is never sent to the EU / UK / Switzerland (see the webhook).
+    const country = String(req.headers['x-vercel-ip-country'] || '').toUpperCase();
+    if (/^[A-Z]{2}$/.test(country)) meta.country = country;
     if (bf) { meta.promo = BF.promo; meta.bonus_months = '3'; }
     const label = 'TradingView: ' + (username || '(username not given yet)') + (bf ? ' · 15 months (Black Friday)' : '');
 
@@ -218,6 +221,8 @@ module.exports = async (req, res) => {
       return_url: origin + '/thankyou?session_id={CHECKOUT_SESSION_ID}',
       metadata: meta,
       allow_promotion_codes: p.promo ? 'true' : undefined,
+      // The session closes after 1 hour: Stripe then sends checkout.session.expired, which triggers the single reminder e-mail.
+      expires_at: Math.floor(Date.now() / 1000) + 3600,
     };
     if (p.mode === 'subscription') {
       params.subscription_data = { metadata: meta, description: label };

@@ -9,6 +9,7 @@
 // Stripe → Developers → Webhooks → endpoint  https://www.illumitrade.com/api/stripe-webhook
 // Prepaid sale while a monthly free trial is open on the same email → that trial is closed automatically (no $80 charge).
 // Events to send:  checkout.session.completed · invoice.paid · invoice.payment_failed · customer.subscription.deleted
+//                  · checkout.session.expired (abandoned checkout → ONE reminder e-mail; RECOVERY_EMAIL_OFF=1 pauses it)
 //
 // Vercel Environment Variables needed:
 //   STRIPE_SECRET_KEY      sk_live_…   (already set for the on-site checkout)
@@ -786,6 +787,113 @@ async function lifecycle(event, res) {
   return res.status(200).json({ ok: true, alert: type });
 }
 
+// ---------- abandoned checkout: ONE reminder e-mail ----------
+// The on-site checkout opens a Stripe session as soon as the visitor has typed an e-mail (api/checkout.js, valid 1 hour).
+// When it expires without a payment Stripe sends checkout.session.expired → one friendly e-mail with a one-click link
+// (the plan's Payment Link, e-mail pre-filled, ad source kept). Safeguards:
+//   · never to the EU / EEA / UK / Switzerland, nor when the country is unknown
+//   · never twice to the same e-mail (a small "reminder sent" record is kept as a Stripe customer, metadata.recovery_sent)
+//   · never if that e-mail already started a trial or bought
+//   · only for the LAST attempt of a visitor who tried several times
+//   · RECOVERY_EMAIL_OFF=1 pauses it
+const RECOVERY_NO_COUNTRIES = new Set('AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE IS LI NO GB CH'.split(' '));
+const PLAN_LINK = Object.fromEntries(Object.entries(PLAN_BY_LINK).map(([u, p]) => [p, u]));
+const GUARANTEE_PLANS = new Set(['m3', 'm6', 'y1']);
+
+function recoveryRef(m) {
+  const safe = (v) => String(v || '').replace(/[^A-Za-z0-9\-]/g, '-').slice(0, 40);
+  const parts = [['s', m.utm_source], ['m', m.utm_medium], ['c', m.utm_campaign], ['n', m.utm_content], ['f', m.first_source], ['d', m.first_visit]]
+    .filter(([, v]) => v).map(([k, v]) => k + '-' + safe(v));
+  return parts.length ? ['ilt1', ...parts].join('__') : '';
+}
+function recoveryLink(plan, email, meta) {
+  const base = PLAN_LINK[plan];
+  if (!base) return '';
+  const ref = recoveryRef(meta || {});
+  return base + '?prefilled_email=' + encodeURIComponent(email) + (ref ? '&client_reference_id=' + encodeURIComponent(ref) : '');
+}
+function recoveryEmail({ plan, link }) {
+  const trial = plan === 'monthly';
+  const label = PLAN_LABEL[plan] || '';
+  const subject = trial ? 'Your free week is ready' : `Your IllumiTrade® ${label} plan is one click away`;
+  const intro = trial
+    ? ["You started your 7-day free trial of IllumiTrade® a little while ago but didn't finish, so I'm holding it for you.",
+      "It's still $0 today. The card is only there so your access starts instantly. I send you a reminder email 2 days before day 7, and you can cancel in 1 click."]
+    : [`You started your IllumiTrade® ${label} plan a little while ago but didn't finish.`,
+      GUARANTEE_PLANS.has(plan) ? "It's one click away, and it comes with a 14-day money-back guarantee." : "It's one click away."];
+  const cta = trial ? 'Start my free week:' : 'Finish in 1 click:';
+  const help = "If something got in the way (a question, a card issue, or you don't know your TradingView username yet), just reply to this email. You don't need your username to start: you can send it afterwards.";
+  const ps = 'P.S. This is the only reminder I will send. Reply "stop" if you would rather not hear from me.';
+  const text = ['Hi,', '', ...intro.flatMap((x) => [x, '']), cta, link, '', help, '', 'ILT 💎', LINKS.site, '', ps].join('\n');
+  const esc = (x) => String(x).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const html = `<div style="font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.55;color:#222;max-width:560px">
+<p>Hi,</p>
+${intro.map((x) => `<p>${esc(x)}</p>`).join('\n')}
+<p style="margin:22px 0"><a href="${esc(link)}" style="display:inline-block;background:#0b7f75;color:#fff;text-decoration:none;font-weight:bold;padding:13px 22px;border-radius:4px">${esc(cta.replace(/:$/, ''))} →</a></p>
+<p>${esc(help)}</p>
+<p>ILT 💎<br><a href="${LINKS.site}">www.illumitrade.com</a></p>
+<p style="font-size:13px;color:#666">${esc(ps)}</p>
+</div>`;
+  return { subject, text, html };
+}
+
+// → '' when the reminder may be sent, otherwise the reason it must not be
+async function recoveryVerdict(s, email) {
+  const lc = email.toLowerCase();
+  const since = Math.floor(Date.now() / 1000) - 3 * 86400;
+  const all = [];
+  let after = '';
+  for (let page = 0; page < 3; page++) {
+    const r = await stripe('/checkout/sessions?limit=100&created%5Bgte%5D=' + since + (after ? '&starting_after=' + after : ''));
+    all.push(...(r.data || []));
+    if (!r.has_more || !(r.data || []).length) break;
+    after = r.data[r.data.length - 1].id;
+  }
+  const same = all.filter((x) => x.id !== s.id &&
+    [x.customer_email, x.customer_details && x.customer_details.email].some((v) => String(v || '').toLowerCase() === lc));
+  if (same.some((x) => x.status === 'complete' || x.payment_status === 'paid')) return 'already signed up or bought';
+  if (same.some((x) => x.created > s.created)) return 'a later attempt exists (that one decides)';
+  const custs = await stripe('/customers?limit=20&email=' + encodeURIComponent(email));
+  for (const c of custs.data || []) {
+    if (c.metadata && c.metadata.recovery_sent) return 'already reminded';
+    for (const st of ['trialing', 'active', 'past_due']) {
+      const subs = await stripe('/subscriptions?limit=1&status=' + st + '&customer=' + c.id);
+      if ((subs.data || []).length) return 'already a customer';
+    }
+    const done = await stripe('/checkout/sessions?limit=1&status=complete&customer=' + c.id);
+    if ((done.data || []).length) return 'already a customer';
+  }
+  return '';
+}
+
+async function recovery(event, res) {
+  const s = event.data.object;
+  const m = s.metadata || {};
+  const skip = (why) => res.status(200).json({ ignored: event.type, why });
+  if (m.source !== 'site_checkout') return skip('not the on-site checkout');
+  if (process.env.RECOVERY_EMAIL_OFF === '1') return skip('paused (RECOVERY_EMAIL_OFF=1)');
+  const email = String(s.customer_email || (s.customer_details && s.customer_details.email) || '').trim();
+  if (!EMAIL_OK.test(email)) return skip('no valid e-mail');
+  if (email.toLowerCase() === String(process.env.GMAIL_USER || '').toLowerCase()) return skip('own address');
+  const country = String(m.country || '').toUpperCase();
+  if (!/^[A-Z]{2}$/.test(country)) return skip('country unknown');
+  if (RECOVERY_NO_COUNTRIES.has(country)) return skip('country not contacted: ' + country);
+  if (!PLAN_LABEL[m.plan] || !PLAN_LINK[m.plan]) return skip('unknown plan');
+  try {
+    const why = await recoveryVerdict(s, email);
+    if (why) return skip(why);
+  } catch (e) { console.error('[webhook] recovery check', e.message); return res.status(500).send('Stripe lookup failed'); }   // Stripe retries
+  const mail = recoveryEmail({ plan: m.plan, link: recoveryLink(m.plan, email, m) });
+  try {
+    await mailer().sendMail({ from: `"ILT 💎 IllumiTrade" <${process.env.GMAIL_USER}>`, to: email, replyTo: process.env.GMAIL_USER, subject: mail.subject, text: mail.text, html: mail.html });
+  } catch (e) { console.error('[webhook] recovery email', e.message); return res.status(500).send('Email failed'); }
+  try {   // the "already reminded" record
+    await stripePost('/customers', { email, description: 'Abandoned checkout, reminder sent (not a customer)', 'metadata[recovery_sent]': new Date().toISOString().slice(0, 10), 'metadata[recovery_plan]': m.plan });
+  } catch (e) { console.error('[webhook] recovery record', e.message); }
+  try { await ga4('recovery_email_sent', { ilt_plan: m.plan }, m, s.id); } catch (e) {}
+  return res.status(200).json({ ok: true, recovery: 'sent' });
+}
+
 // ---------- handler ----------
 async function handler(req, res) {
   if (req.method !== 'POST') { res.setHeader('Allow', 'POST'); return res.status(405).send('Method not allowed'); }
@@ -796,6 +904,7 @@ async function handler(req, res) {
   let event;
   try { event = JSON.parse(raw.toString('utf8')); } catch (e) { return res.status(400).send('Bad JSON'); }
   if (LIFECYCLE[event.type]) return lifecycle(event, res);
+  if (event.type === 'checkout.session.expired') return recovery(event, res);
   if (event.type !== 'checkout.session.completed') return res.status(200).json({ ignored: event.type });
 
   const s = event.data.object;
@@ -869,4 +978,4 @@ async function handler(req, res) {
 module.exports = handler;
 module.exports.config = { api: { bodyParser: false } };
 // exported for tests
-module.exports._t = { parseRef, mergeAttribution, sessionAttribution, verify, tradingViewUsername, usernameWarning, usernameNote, firstName, welcomeEmail, alertEmail, illumiPlan, trialOutcome, scoreboardText, sourceDetail, lifecycleEmail, invoiceSubId, closeOpenTrials, ga4, ga4Params, ga4Lifecycle, xIdentifiers, xConversionBody, xConversion, sessionValue };
+module.exports._t = { parseRef, mergeAttribution, sessionAttribution, verify, tradingViewUsername, usernameWarning, usernameNote, firstName, welcomeEmail, alertEmail, illumiPlan, trialOutcome, scoreboardText, sourceDetail, lifecycleEmail, invoiceSubId, closeOpenTrials, ga4, ga4Params, ga4Lifecycle, xIdentifiers, xConversionBody, xConversion, sessionValue, recovery, recoveryVerdict, recoveryEmail, recoveryLink, recoveryRef, RECOVERY_NO_COUNTRIES };
