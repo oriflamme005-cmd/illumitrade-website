@@ -200,7 +200,7 @@ nav.scrolled{background:rgba(5,5,6,.88);border-bottom:1px solid var(--line);}
 
 /* ── HERO ── */
 .hero{padding:164px 0 96px;}
-.hero-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:54px;align-items:center;}
+.hero-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:46px;align-items:center;}
 .hero-badge{
   display:inline-flex;align-items:center;gap:9px;
   font-family:var(--font-mono);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-dim);
@@ -275,6 +275,8 @@ nav.scrolled{background:rgba(5,5,6,.88);border-bottom:1px solid var(--line);}
   letter-spacing:.08em;text-transform:uppercase;color:var(--accent);text-decoration:none;
   border-bottom:1px solid transparent;transition:border-color .2s;}
 .hv-proof a:hover{border-color:var(--accent);}
+.hv-proof figcaption.slim{padding:12px 20px;}
+.hv-proof figcaption .cap-fine{font-size:11.5px;line-height:1.5;color:var(--ink-faint);}
 /* hero chart: TradingView-style replay from the Twitter call — the real screenshot, candles revealed one by one */
 .hv-chart{position:relative;overflow:hidden;}
 .hv-proof .corner{z-index:3;}
@@ -1086,7 +1088,7 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
       <div class="hero-cta">
         <a href="#pricing" class="btn">Start now · pick your plan <span class="arr">→</span></a>
       </div>
-      <p class="hero-micro">One-time payment · no auto-renew · 14-day money-back guarantee · free week: $0 today, card required · <a href="#pricing">See plans</a></p>
+      <p class="hero-micro">Free week: $0 today · card required · cancel in 1 click · <a href="#pricing">See plans</a></p>
       <div class="hero-proof" aria-label="What members say">
         <span class="hp-rating">430+ traders since 2022 · members say</span>
         <a class="hp-pill" href="#testimonials">"A monster"</a>
@@ -1103,10 +1105,8 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
         <span class="hv-ring" aria-hidden="true"></span>
       </div>
       </div>
-      <figcaption>
-        <span class="badge-live"><span class="d"></span> Chart example · OIL · Apr 2026</span>
-        <div class="cap-txt">How ILT® displays on a TradingView chart.</div>
-        <div class="cap-txt" style="margin-top:6px;font-size:11.5px;color:var(--ink-faint);">Selected historical example. Not a trading result and not indicative of future performance.</div>
+      <figcaption class="slim">
+        <div class="cap-fine">Chart example · OIL · Apr 2026. Selected historical example. Not a trading result and not indicative of future performance.</div>
       </figcaption>
       <svg class="hv-neon" aria-hidden="true" focusable="false">
         <defs>
@@ -2133,7 +2133,7 @@ window.addEventListener('scroll', () => {
     var tr='https://buy.stripe.com/bJe7sK0Jnd4t4uEfxK0Ba0b';
     function set(a,plan,href,html){ a.setAttribute('data-plan',plan); a.setAttribute('href',href); a.innerHTML=html; }
     var mi=document.querySelector('.hero-micro');
-    if(mi) mi.innerHTML='Free week: $0 today · card required · reminder 2 days before it ends · cancel in 1 click · <a href="#pricing">See plans</a>';
+    if(mi) mi.innerHTML='Free week: $0 today · card required · cancel in 1 click · <a href="#pricing">See plans</a>';
     var hb=document.querySelector('.hero-cta a.btn'); if(hb) set(hb,'monthly',tr,'Start free week <span class="arr">→</span>');
     var nv=document.querySelector('.nav-cta');
     if(nv && nv.getAttribute('data-plan')==='m6'){ set(nv,'monthly',tr,'Start free week'); }
