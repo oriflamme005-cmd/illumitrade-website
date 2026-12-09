@@ -1058,6 +1058,40 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
   .co-panel{max-width:none;max-height:94vh;border-radius:12px 12px 0 0;padding:24px 20px calc(18px + env(safe-area-inset-bottom));transform:translateY(40px);}
 }
 @media (prefers-reduced-motion:reduce){.co-panel,.co-bg{transition:none;}.co-sk{animation:none;}}
+
+/* ── Premium pass: product-window chrome, spec numerals, calmer hero ── */
+body{counter-reset:sec}
+.shead .eyebrow.centered{counter-increment:sec}
+.shead .eyebrow.centered::before{content:counter(sec,decimal-leading-zero) " /";width:auto;height:auto;background:none;color:var(--accent);letter-spacing:.2em;white-space:nowrap}
+.hero-cta{margin-top:34px}
+.hero-quote{margin-top:28px;max-width:470px;padding:2px 0 2px 16px;background:transparent;border:0;border-left:1px solid var(--line-strong);border-radius:0}
+.hero-quote q{font-size:14.5px;font-weight:400;color:var(--ink-2)}
+.hv-proof{border-color:rgba(255,255,255,.10);box-shadow:0 0 0 1px rgba(95,202,189,.06),0 40px 90px rgba(0,0,0,.6),0 0 140px rgba(95,202,189,.07)}
+.hv-bar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:14px;height:38px;padding:0 16px;background:linear-gradient(180deg,#0e1014,#0a0b0e);border-bottom:1px solid var(--line);font-family:var(--font-mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-dim)}
+.hv-dots{display:flex;gap:6px}
+.hv-dots i{width:8px;height:8px;border-radius:50%;border:1px solid var(--line-strong)}
+.hv-t{color:var(--ink-2);white-space:nowrap}
+.hv-st{justify-self:end;display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.hv-st::before{content:'';width:6px;height:6px;background:var(--accent);transform:rotate(45deg)}
+.track-in{grid-template-columns:repeat(6,1fr);counter-reset:ti}
+.track-i{position:relative;padding:26px 20px}
+.track-i::before{counter-increment:ti;content:counter(ti,decimal-leading-zero);position:absolute;top:12px;right:14px;font-family:var(--font-mono);font-size:9px;letter-spacing:.14em;color:var(--ink-faint)}
+.track-i b{font-size:clamp(22px,2.4vw,30px)}
+@media (max-width:1000px){
+  .track-in{grid-template-columns:repeat(3,1fr)}
+  .track-i{border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .track-i:nth-child(3n){border-right:0}
+  .track-i:nth-child(n+4){border-bottom:0}
+}
+@media (max-width:760px){
+  .track-in{grid-template-columns:1fr 1fr}
+  .track-i{padding:20px 18px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .track-i:nth-child(even){border-right:0}
+  .track-i:nth-child(n+5){border-bottom:0}
+  .hv-bar{grid-template-columns:auto 1fr;padding:0 12px}
+  .hv-t{display:none}
+  .hv-st{justify-self:end}
+}
 </style>
 </head>
 <body>
@@ -1113,25 +1147,13 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
         <span class="kw"> with this TradingView indicator</span>
       </h1>
       <p class="lede">When the Diamond prints, <b>a big move is loading</b>. Get alerted <b>before it happens</b> — Bitcoin, crypto, forex, stocks, gold &amp; oil.</p>
-      <ul class="hero-checks">
-        <li>Alerts on your phone</li>
-        <li>Every TradingView asset</li>
-        <li>Setup in minutes</li>
-        <li>No advanced charting skills needed</li>
-        <li>Works on the free TradingView plan</li>
-      </ul>
       <div class="hero-cta">
         <a href="#pricing" class="btn">Start now · pick your plan <span class="arr">→</span></a>
       </div>
-      <div class="hero-proof reveal" aria-label="Trader results">
-        <a href="#testimonials" class="hp-rating" style="text-decoration:none;color:inherit;"><span class="hp-stars">◆</span> Testimonials</a>
-        <span class="hp-pill">"Never seen such an accurate indicator"</span>
-        <span class="hp-pill">"Best tool I've used"</span>
-        <span class="hp-pill">"Paid for itself in minutes"</span>
-      </div>
-      <blockquote class="hero-quote reveal"><q>There is only one indicator worth using, works like a charm and predicted this dump in advance.</q><cite>Member's public reply on X</cite></blockquote>
+      <blockquote class="hero-quote reveal"><q>There is only one indicator worth using, works like a charm and predicted this dump in advance.</q><cite>Member's public reply on X · <a href="#testimonials">More member messages ↓</a></cite></blockquote>
     </div>
     <figure class="hv-proof">
+      <div class="hv-bar" aria-hidden="true"><span class="hv-dots"><i></i><i></i><i></i></span><span class="hv-t">ILT® on TradingView</span><span class="hv-st">OIL · Apr 2026</span></div>
       <div class="frame">
         <span class="corner tl"></span><span class="corner br"></span>
         <div class="hv-chart">
@@ -1176,6 +1198,8 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
     <div class="track-i"><b>Any</b><span>Market · crypto, forex, stocks</span></div>
     <div class="track-i"><b>5 min</b><span>Setup · no skills needed</span></div>
     <div class="track-i"><b>430+</b><span>Traders on board</span></div>
+    <div class="track-i"><b>Phone</b><span>Alerts on your phone</span></div>
+    <div class="track-i"><b>Free</b><span>Works on free TradingView</span></div>
   </div>
 </div>
 
