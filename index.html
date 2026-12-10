@@ -553,6 +553,15 @@ nav.scrolled{background:rgba(5,5,6,.88);border-bottom:1px solid var(--line);}
 .hiw-step p b{color:var(--ink-2);font-weight:600;}
 .hiw-note{text-align:center;font-family:var(--font-mono);font-size:11px;letter-spacing:.04em;color:var(--ink-dim);margin-top:26px;}
 .hiw-note b{color:var(--accent);font-weight:400;}
+#how-it-works{padding:76px 0 84px;}
+#how-it-works .shead{margin-bottom:34px;}
+#how-it-works .hiw-step{padding:22px 22px 24px;background:transparent;}
+#how-it-works .hiw-step:hover{background:transparent;}
+#how-it-works .hiw-step::before{left:22px;}
+#how-it-works .hiw-step h3{font-size:15px;margin:10px 0 6px;}
+#how-it-works .hiw-step p{font-size:13px;line-height:1.6;}
+#how-it-works .hiw-note{margin-top:20px;}
+@media (max-width:640px){#how-it-works{padding:56px 0 60px;}}
 
 /* ── FAQ ── */
 #faq{border-top:1px solid var(--line-soft);background:linear-gradient(180deg,var(--void),var(--bg));}
@@ -1305,37 +1314,6 @@ body{counter-reset:sec}
   </div>
 </section>
 
-<section id="how-it-works">
-  <div class="container">
-    <div class="shead reveal">
-      <div class="eyebrow centered">Getting Started</div>
-      <h2 class="section-title">From checkout to first signal <span class="q">in hours.</span></h2>
-    </div>
-    <div class="hiw-grid reveal">
-      <div class="hiw-step">
-        <span class="hiw-num">01</span>
-        <h3>Pick your plan</h3>
-        <p>Start with the <b>7-day free trial</b> on monthly, or lock in a prepaid plan and save up to 27%. Checkout takes under a minute.</p>
-      </div>
-      <div class="hiw-step">
-        <span class="hiw-num">02</span>
-        <h3>Share your TradingView username</h3>
-        <p>Add it at checkout, or just reply to your welcome email. That's all we need. <b>No downloads, no installs</b> — the indicator lives inside TradingView.</p>
-      </div>
-      <div class="hiw-step">
-        <span class="hiw-num">03</span>
-        <h3>Access appears in your account</h3>
-        <p>We grant you invite-only access, usually <b>within a few hours</b>. Open any chart, add ILT® from your Invite-only scripts.</p>
-      </div>
-      <div class="hiw-step">
-        <span class="hiw-num">04</span>
-        <h3>Set your alerts &amp; trade</h3>
-        <p>Turn on Diamond &amp; divergence alerts once and <b>let the indicator watch the market for you</b> — on any asset, any timeframe.</p>
-      </div>
-    </div>
-    <p class="hiw-note reveal">Works with the <b>free TradingView plan</b> — no paid TradingView subscription required.</p>
-  </div>
-</section>
 
 <!-- WHY ILT -->
 <section id="why">
@@ -1411,6 +1389,39 @@ body{counter-reset:sec}
     </div>
     <button class="wall-more wall-toggle" type="button" onclick="var w=document.getElementById('wall');w.classList.add('wall-open');this.remove();">Show all 39 messages ↓</button>
     <p class="disclaimer-fine">Genuine results shared by IllumiTrade® members. Individual results vary and are not representative, typical, or guaranteed. Trading involves risk of loss.</p>
+  </div>
+</section>
+
+<!-- HOW IT WORKS (compact, right before pricing) -->
+<section id="how-it-works">
+  <div class="container">
+    <div class="shead reveal">
+      <div class="eyebrow centered">Getting Started</div>
+      <h2 class="section-title">From checkout to first signal <span class="q">in hours.</span></h2>
+    </div>
+    <div class="hiw-grid reveal">
+      <div class="hiw-step">
+        <span class="hiw-num">01</span>
+        <h3>Pick your plan</h3>
+        <p>Start with the <b>7-day free trial</b>, or prepay and save up to 27%.</p>
+      </div>
+      <div class="hiw-step">
+        <span class="hiw-num">02</span>
+        <h3>Share your TradingView username</h3>
+        <p>Add it at checkout or reply to your welcome email. <b>No downloads</b>: it lives inside TradingView.</p>
+      </div>
+      <div class="hiw-step">
+        <span class="hiw-num">03</span>
+        <h3>Access appears in your account</h3>
+        <p>Invite-only access, usually <b>within a few hours</b>. Add ILT® from your Invite-only scripts.</p>
+      </div>
+      <div class="hiw-step">
+        <span class="hiw-num">04</span>
+        <h3>Set your alerts &amp; trade</h3>
+        <p>Turn on Diamond &amp; divergence alerts once and <b>let it watch the market for you</b>, on any asset.</p>
+      </div>
+    </div>
+    <p class="hiw-note reveal">Works with the <b>free TradingView plan</b> — no paid TradingView subscription required.</p>
   </div>
 </section>
 

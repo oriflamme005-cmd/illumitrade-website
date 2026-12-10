@@ -994,6 +994,24 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
 .ft-card p{font-size:13.5px;color:var(--ink-dim);line-height:1.7;}
 .ft-card p b{color:var(--ink-2);font-weight:600;}
 .ft-note{text-align:center;font-family:var(--font-mono);font-size:11px;letter-spacing:.04em;color:var(--ink-faint);margin-top:26px;}
+#features{border-top:1px solid var(--line-soft);padding:88px 0;}
+#features .shead{margin-bottom:40px;}
+.inc{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;max-width:960px;margin:0 auto;align-items:start;}
+.inc-list{list-style:none;margin:0;padding:0;}
+.inc-list li{padding:17px 0;border-bottom:1px solid var(--line);}
+.inc-list li:first-child{padding-top:2px;}
+.inc-list li:last-child{border-bottom:0;}
+.inc-list h3{font-size:15.5px;font-weight:700;letter-spacing:-.01em;margin:0 0 5px;display:flex;align-items:center;gap:10px;}
+.inc-list h3::before{content:'';width:6px;height:6px;flex-shrink:0;background:var(--accent);transform:rotate(45deg);}
+.inc-list p{font-size:13px;color:var(--ink-dim);line-height:1.6;padding-left:16px;}
+.inc-list p b,.inc-steps b{color:var(--ink-2);font-weight:600;}
+.inc-steps{border:1px solid var(--line);border-radius:var(--r);background:var(--surface);padding:22px 22px 10px;}
+.inc-h{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:6px;}
+.inc-steps .st{display:grid;grid-template-columns:30px 1fr;gap:6px;padding:13px 0;border-top:1px solid var(--line);font-size:13px;color:var(--ink-dim);line-height:1.6;}
+.inc-steps .st:first-of-type{margin-top:10px;}
+.inc-steps .st span{font-family:var(--font-mono);font-size:11px;letter-spacing:.1em;color:var(--accent);padding-top:2px;}
+@media (max-width:820px){.inc{grid-template-columns:1fr;gap:28px;}}
+@media (max-width:640px){#features{padding:60px 0;}}
 
 @media (max-width:640px){.ft-grid{grid-template-columns:1fr;}}
 /* ════ CONVERSION LAYER (Nov 2026) — persuasive, still ad-policy safe ════ */
@@ -1221,65 +1239,6 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
   </div>
 </section>
 
-<!-- FEATURES -->
-<section id="features">
-  <div class="container">
-    <div class="shead reveal">
-      <div class="eyebrow centered">What's Included</div>
-      <h2 class="section-title">Everything on one chart. <span class="q">Nothing to draw.</span></h2>
-    </div>
-    <div class="ft-grid">
-      <div class="ft-card reveal">
-        <span class="ft-k">01 · Volatility</span>
-        <h3>Compression, measured</h3>
-        <p>The GCL measures how tight volatility is on every timeframe. At an extreme, a <b>Diamond</b> prints.</p>
-      </div>
-      <div class="ft-card reveal">
-        <span class="ft-k">02 · Momentum</span>
-        <h3>Divergences, labeled</h3>
-        <p><b>Bull, Bear and hidden</b> divergences, labeled automatically.</p>
-      </div>
-      <div class="ft-card reveal">
-        <span class="ft-k">03 · Structure</span>
-        <h3>Levels &amp; trendlines, drawn for you</h3>
-        <p>Support &amp; resistance <b>channels, zones and multi-timeframe trendlines</b>, updated every bar.</p>
-      </div>
-      <div class="ft-card reveal">
-        <span class="ft-k">04 · Workflow</span>
-        <h3>Alerts that watch for you</h3>
-        <p>Native <b>TradingView alerts</b>. Close the laptop, your phone pings.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- HOW IT WORKS -->
-<section id="how-it-works">
-  <div class="container">
-    <div class="shead reveal">
-      <div class="eyebrow centered">Getting Started</div>
-      <h2 class="section-title">From checkout to your charts <span class="q">in hours.</span></h2>
-    </div>
-    <div class="hiw-grid reveal">
-      <div class="hiw-step">
-        <span class="hiw-num">01</span>
-        <h3>Share your TradingView username</h3>
-        <p>At checkout, or by replying to your welcome email. <b>No downloads</b>: it lives inside TradingView.</p>
-      </div>
-      <div class="hiw-step">
-        <span class="hiw-num">02</span>
-        <h3>Access appears in your account</h3>
-        <p>Invite-only access, usually <b>within a few hours</b>.</p>
-      </div>
-      <div class="hiw-step">
-        <span class="hiw-num">03</span>
-        <h3>Set up your alerts</h3>
-        <p>Pick your conditions on <b>any asset and timeframe</b>. Your call.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- TESTIMONIALS (right before pricing) -->
 <section id="testimonials">
   <div class="container">
@@ -1308,7 +1267,30 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
   </div>
 </section>
 
-<!-- WHY ILT -->
+<!-- WHAT'S INCLUDED + GETTING STARTED (compact, right before pricing) -->
+<section id="features">
+  <div class="container">
+    <div class="shead reveal">
+      <div class="eyebrow centered">What's Included</div>
+      <h2 class="section-title">Everything on one chart. <span class="q">Nothing to draw.</span></h2>
+    </div>
+    <div class="inc reveal">
+      <ul class="inc-list">
+        <li><h3>Compression, measured</h3><p>The GCL shows how tight volatility is on every timeframe. At an extreme, a <b>Diamond</b> prints.</p></li>
+        <li><h3>Divergences, labeled</h3><p><b>Bull, Bear and hidden</b>, labeled automatically.</p></li>
+        <li><h3>Levels &amp; trendlines, drawn for you</h3><p><b>Channels, zones and multi-timeframe trendlines</b>, updated every bar.</p></li>
+        <li><h3>Alerts that watch for you</h3><p>Native <b>TradingView alerts</b>. Close the laptop, your phone pings.</p></li>
+      </ul>
+      <div class="inc-steps">
+        <div class="inc-h">From checkout to your charts in hours</div>
+        <div class="st"><span>01</span><div><b>Share your TradingView username</b> at checkout or by email. No downloads: it lives inside TradingView.</div></div>
+        <div class="st"><span>02</span><div><b>Access appears in your account</b>, usually within a few hours.</div></div>
+        <div class="st"><span>03</span><div><b>Set up your alerts</b> on any asset and timeframe. Your call.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- PRICING -->
 <section id="pricing">
   <div class="container">
