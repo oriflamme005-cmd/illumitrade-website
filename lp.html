@@ -617,6 +617,36 @@ footer{background:var(--void);border-top:1px solid var(--line);padding:48px 0 32
 .hero-micro,.hero-proof,.hero-verify{animation:fadeUp .8s .5s ease both;}
 .hv-proof{animation:fadeUp .9s .3s ease both;}
 
+
+/* ── CONVERSION v10: one clear offer ── */
+.btn-go{position:relative;padding:17px 34px;font-weight:600;box-shadow:0 0 0 1px rgba(95,202,189,.35),0 10px 34px rgba(95,202,189,.16);}
+.btn-go::after{content:'';position:absolute;inset:-5px;border-radius:calc(var(--r) + 4px);border:1px solid rgba(95,202,189,.35);opacity:0;animation:goPulse 3.2s ease-out 1.8s infinite;pointer-events:none;}
+@keyframes goPulse{0%{opacity:.7;transform:scale(1)}70%,100%{opacity:0;transform:scale(1.07,1.22)}}
+@media (prefers-reduced-motion:reduce){.btn-go::after{animation:none}}
+.offer-chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px 18px;margin:20px 0 0;padding:0;}
+.offer-chips li{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-dim);display:inline-flex;align-items:center;gap:7px;}
+.offer-chips li::before{content:'';width:5px;height:5px;background:var(--accent);transform:rotate(45deg);flex-shrink:0;}
+.offer-alt{margin:14px 0 0;font-size:13px;color:var(--ink-dim);line-height:1.6;}
+.offer-alt a{color:var(--ink-2);text-decoration:none;border-bottom:1px solid rgba(95,202,189,.45);}
+.offer-alt a:hover{color:var(--ink);border-bottom-color:var(--accent);}
+.start{max-width:980px;margin:0 auto 38px;display:grid;grid-template-columns:1.35fr .9fr;gap:34px;align-items:center;
+  padding:34px 36px;border:1px solid rgba(95,202,189,.32);border-radius:var(--r);
+  background:linear-gradient(135deg,rgba(95,202,189,.07),rgba(95,202,189,.015) 55%,transparent),var(--surface);box-shadow:0 24px 70px rgba(0,0,0,.35);}
+.start-k{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:12px;}
+.start-k .dia{margin-right:6px}
+.start h3{font-size:clamp(21px,2.4vw,28px);font-weight:700;letter-spacing:-.02em;line-height:1.15;margin:0 0 18px;}
+.start-list{list-style:none;margin:0;padding:0;display:grid;gap:10px;}
+.start-list li{position:relative;padding-left:22px;font-size:14px;line-height:1.55;color:var(--ink-2);}
+.start-list li::before{content:'';position:absolute;left:3px;top:.62em;width:6px;height:6px;background:var(--accent);transform:rotate(45deg);}
+.start-list b{color:var(--ink);font-weight:600;}
+.start-r{text-align:center;display:flex;flex-direction:column;align-items:stretch;gap:12px;}
+.start-r .btn{justify-content:center;}
+.start-sub{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-dim);}
+.start-alt{font-size:12.5px;line-height:1.7;color:var(--ink-dim);padding-top:14px;border-top:1px solid var(--line);}
+.start-alt a{color:var(--ink-2);text-decoration:none;border-bottom:1px solid rgba(95,202,189,.45);}
+.start-alt .ng{color:var(--accent);font-family:var(--font-mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase;}
+@media (max-width:820px){.start{grid-template-columns:1fr;gap:24px;padding:26px 20px;}}
+@media (max-width:900px){.hero-cta .btn-go{width:100%;justify-content:center;}.hero-cta .btn-line{width:100%;justify-content:center;}}
 /* ── RESPONSIVE ── */
 @media (max-width:900px){
   .hero-grid{grid-template-columns:1fr;gap:40px;}
@@ -1073,7 +1103,7 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
     <img src="/logo.png" width="500" height="500" alt="IllumiTrade®">
     <span class="wm">Illumi<span>Trade®</span></span>
   </a>
-  <a href="https://buy.stripe.com/cNi28qeAd9She5e0CQ0Ba02" data-plan="m6" target="_blank" rel="noopener" class="nav-cta">Get 6 Months</a>
+  <a href="https://buy.stripe.com/bJe7sK0Jnd4t4uEfxK0Ba0b" data-plan="monthly" target="_blank" rel="noopener" class="nav-cta">Start free</a>
 </nav>
 
 <!-- HERO -->
@@ -1093,10 +1123,10 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
               <line x1="50" y1="22" x2="50" y2="90" stroke-width="1"/>
             </g>
           </svg>
-        </span>You can anticipate
-        <span class="turn">market moves.</span>
+        </span>21 timeframes.
+        <span class="turn">One dashboard.</span>
       </h1>
-      <p class="lede">21 timeframes, <b>one dashboard</b>. When a big move is loading, a <b>Diamond prints and your phone pings</b>. <b>You make the call.</b></p>
+      <p class="lede">ILT® maps <b>volatility compression, divergences and support/resistance</b> on any TradingView chart. When a setup forms, a <b>Diamond prints and your phone pings</b>. <b>You make the call.</b></p>
       <ul class="hero-checks">
         <li>21 timeframes, one dashboard</li>
         <li>Diamond &amp; divergence alerts</li>
@@ -1104,9 +1134,13 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
         <li>Works on the free TradingView plan</li>
       </ul>
       <div class="hero-cta">
-        <a href="#pricing" class="btn">Start now · pick your plan <span class="arr">→</span></a>
+        <a href="https://buy.stripe.com/bJe7sK0Jnd4t4uEfxK0Ba0b" data-plan="monthly" target="_blank" rel="noopener" class="btn btn-go">Start 7 days free <span class="arr">→</span></a>
+        <a href="#proof" class="btn-line">See chart examples</a>
       </div>
-      <p class="hero-micro">Free week: $0 today · card required · cancel in 1 click · <a href="#pricing">See plans</a></p>
+      <ul class="offer-chips" aria-label="What the free trial means">
+        <li>$0 today</li><li>Cancel in 1 click</li><li>Reminder email before it ends</li><li>5-minute setup</li>
+      </ul>
+      <p class="offer-alt">Rather pay once? <a href="https://buy.stripe.com/cNi28qeAd9She5e0CQ0Ba02" data-plan="m6" target="_blank" rel="noopener">6 months · $360 · save 25%</a> · 14-day money-back guarantee</p>
       <div class="hero-proof" aria-label="What members say">
         <span class="hp-rating">430+ traders since 2022 · members say</span>
         <a class="hp-pill" href="#testimonials">"A monster"</a>
@@ -1274,6 +1308,7 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
       <div class="eyebrow centered">What's Included</div>
       <h2 class="section-title">Everything on one chart. <span class="q">Nothing to draw.</span></h2>
     </div>
+    <figure class="feat reveal" style="max-width:1100px;margin:0 auto 32px"><figcaption class="feat-k"><span class="feat-d"></span>ILT® V1 on a real chart · the key elements labelled</figcaption><a href="/ilt-v1-annotated-hd.webp" target="_blank" rel="noopener" aria-label="Open the full-size chart"><img loading="lazy" decoding="async" src="/ilt-v1-annotated-hd.webp" width="3152" height="1843" alt="ILT® V1 on a TradingView chart with labels: Gradient Colored Line, Fuchsia and Aqua Diamonds and the multi-timeframe dashboard"></a></figure>
     <div class="inc reveal">
       <ul class="inc-list">
         <li><h3>Compression, measured</h3><p>The GCL shows how tight volatility is on every timeframe. At an extreme, a <b>Diamond</b> prints.</p></li>
@@ -1297,6 +1332,23 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
     <div class="shead reveal">
       <div class="eyebrow centered">Pricing</div>
       <h2 class="section-title">The ILT<sup>®</sup> Trader Kit. <span class="q">One price, everything inside.</span></h2>
+    </div>
+    <div class="start reveal" id="start-free">
+      <div class="start-l">
+        <div class="start-k"><span class="dia">◆</span> Start here · no risk</div>
+        <h3>7 days free. Try the full suite on your own charts.</h3>
+        <ul class="start-list">
+          <li><b>The full kit from day one:</b> 4 indicators, 21-timeframe dashboards and Diamond &amp; divergence alerts on desktop &amp; phone</li>
+          <li><b>$0 today.</b> $80/month starts only after day 7, and only if you stay</li>
+          <li><b>Cancel in 1 click</b>, with a reminder email 2 days before the trial ends</li>
+          <li><b>Access within hours</b> (24h max) · works on a free TradingView account</li>
+        </ul>
+      </div>
+      <div class="start-r">
+        <a href="https://buy.stripe.com/bJe7sK0Jnd4t4uEfxK0Ba0b" data-plan="monthly" target="_blank" rel="noopener" class="btn btn-go">Start 7 days free <span class="arr">→</span></a>
+        <div class="start-sub">$0 today · then $80/mo until you cancel</div>
+        <div class="start-alt">Prefer to pay once and save? <a href="https://buy.stripe.com/cNi28qeAd9She5e0CQ0Ba02" data-plan="m6" target="_blank" rel="noopener">6 months · $360</a><br><span class="ng">◆ 14-day money-back guarantee on every prepaid plan</span></div>
+      </div>
     </div>
     <div class="kit reveal">
       <div class="kit-h"><span class="dia">◆</span> Every plan includes the full ILT® Trader Kit</div>
@@ -1437,10 +1489,10 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
 <section class="final-cta">
   <div class="container reveal">
     <div class="eyebrow centered" style="margin-bottom:22px;">Try It</div>
-    <h2>Close the laptop. <span class="q">Let the Diamond call you.</span></h2>
+    <h2>Close the laptop. <span class="q">Let the Diamond ping you.</span></h2>
     <p>Seven days, the full suite, every market you trade. <b>$0 today.</b></p>
-    <a href="https://buy.stripe.com/cNi28qeAd9She5e0CQ0Ba02" data-plan="m6" target="_blank" rel="noopener" class="btn">Get 6 Months · $360 <span class="arr">→</span></a>
-    <p class="hero-micro">One-time payment · 14-day money-back guarantee · or <a href="https://buy.stripe.com/bJe7sK0Jnd4t4uEfxK0Ba0b" data-plan="monthly" target="_blank" rel="noopener" style="color:var(--ink-dim);">start 7 days free</a> · <a href="#pricing" style="color:var(--ink-dim);">Compare plans ↑</a></p>
+    <a href="https://buy.stripe.com/bJe7sK0Jnd4t4uEfxK0Ba0b" data-plan="monthly" target="_blank" rel="noopener" class="btn btn-go">Start 7 days free <span class="arr">→</span></a>
+    <p class="hero-micro">$0 today · cancel in 1 click · or <a href="https://buy.stripe.com/cNi28qeAd9She5e0CQ0Ba02" data-plan="m6" target="_blank" rel="noopener" style="color:var(--ink-dim);">get 6 months · $360</a> with a 14-day money-back guarantee · <a href="#pricing" style="color:var(--ink-dim);">Compare plans ↑</a></p>
     <div class="near-proof"><q>Only used it on smaller time frames but it works wel, I'll send payment tmr once this trial expires.</q><span class="np-by">Trial member · unedited message · <a href="#testimonials">Read more testimonials ↓</a></span></div>
   </div>
 </section>
@@ -1469,8 +1521,8 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
 <!-- LIGHTBOX -->
 <!-- STICKY MOBILE CTA -->
 <div class="m-cta" id="m-cta" aria-hidden="true">
-  <a href="https://buy.stripe.com/cNi28qeAd9She5e0CQ0Ba02" data-plan="m6" target="_blank" rel="noopener" class="btn" tabindex="-1">Get 6 Months · $360 <span class="arr">→</span></a>
-  <span class="m-cta-sub">14-day money-back guarantee</span>
+  <a href="https://buy.stripe.com/bJe7sK0Jnd4t4uEfxK0Ba0b" data-plan="monthly" target="_blank" rel="noopener" class="btn btn-go" tabindex="-1">Start 7 days free <span class="arr">→</span></a>
+  <span class="m-cta-sub">$0 today · cancel in 1 click</span>
 </div>
 
 <!-- CHAT QUICK CONTACT (looks like a chat, arrives in Gmail via /api/contact) -->
