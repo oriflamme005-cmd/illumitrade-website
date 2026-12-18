@@ -45,8 +45,8 @@ const PLAN_LABEL = {
 };
 
 const LINKS = {
-  quick: 'https://www.illumitrade.com/guides/ILT-Guide-2026-Quick-Start.pdf',
-  full: 'https://www.illumitrade.com/guides/ILT-Guide-2026-Full-Edition.pdf',
+  quick: 'https://www.illumitrade.com/guides/ILT-Guide-2026-Quick-Start.pdf?v=3',
+  full: 'https://www.illumitrade.com/guides/ILT-Guide-2026-Full-Edition.pdf?v=3',
   telegram: 'https://t.me/+F0JSzA8w7rIzOTFk',
   portal: 'https://billing.stripe.com/p/login/cNidR877L6G56CM85i0Ba00',
   site: 'https://www.illumitrade.com',
@@ -488,7 +488,7 @@ function lifecycleEmail({ type, sub, inv, plan, username, email, board, xcapi })
       top = 'This paying subscription has ended.';
     }
     if (why) head.push(`Reason given:          ${why}`);
-    action = [`→ Remove access on TradingView: Manage access → "${username || '?'}"`];
+    action = [`→ Remove access on TradingView: Manage access → "${username || '?'}"`, `  on each script: ILT Add-on · ILT V1 · ILT 2.0 · ILT 2+ · GCL Scanner (D/W/M) · GCL Scanner Intraday`];
   }
   const lines = [top, '', ...head, '', ...action, '', `Stripe: ${dash}`];
   if (board) lines.push('', '— — —', board);
@@ -544,6 +544,12 @@ function welcomeEmail({ first, trialEnd, planLabel, username, bfUntil }) {
   const step3Title = 'STEP 3 · Find a market where a setup is loading (1 min)';
   const step3 = 'Open your favourite chart and look at the V1 dashboard on the right: one column per timeframe. A setup loading on several timeframes at once is the strongest one. Trade in the direction of the higher-timeframe trend.';
   const step3Patience = 'Important: a clean setup does not appear every day. On a single market, a clean multi-timeframe setup can take several weeks to form, and that is exactly what makes it worth waiting for. If your market shows nothing clean today, don\'t force a trade: check other tickers (BTC, ETH, gold, silver, oil, indices, major stocks…) until you find one where the setup is loading.';
+  const bonusTitle = 'BONUS · Find every diamond in one click';
+  const bonus = [
+    'Your access also includes the ILT® GCL Scanners. They scan your whole watchlist in TradingView\'s Pine Screener and show you instantly which markets have a 💎 Diamond: no more checking charts one by one.',
+    'Indicators (fx) → Invite-only scripts → click the ⭐ on "ILT GCL Scanner 2026 - Pine Screener" (D/W/M) and/or the Intraday one (15m to 4H). Then Products → Screeners → Pine → choose your watchlist and the scanner, timeframe 1D (15m for Intraday), set "New Daily Diamond" to True and click Scan.',
+    'Higher the timeframe, bigger the move. The full how-to is on the last pages of both guides.',
+  ];
   const phoneTip = 'On your phone? If the dashboard covers your chart: open the indicator\'s Settings → Dashboard Settings → Layout → Vertical (1 column), then Text size → Tiny, and save your chart layout. The Quick Start Guide shows it step by step, right after the setup page.';
   const guideLine = 'When you have 15 more minutes: the Quick Start Guide walks you through a full trade, step by step. 79%+ of members who took the time to understand these conditions stayed with ILT®.';
 
@@ -554,6 +560,7 @@ function welcomeEmail({ first, trialEnd, planLabel, username, bfUntil }) {
     'What it looks like on a real chart: ' + LINKS.chart, '',
     step3Title, step3, '',
     step3Patience, '',
+    bonusTitle, ...bonus, '',
     phoneTip, '',
     guideLine, '',
     'Quick Start Guide:', LINKS.quick, '',
@@ -585,6 +592,10 @@ ${rules.map(([k, v]) => `<li style="margin:0 0 6px"><b>${esc(k)}:</b> ${esc(v)}<
 ${h(step3Title)}
 <p style="margin:0 0 10px">${esc(step3)}</p>
 <p style="margin:0;padding:10px 12px;background:#eef8f7;border-left:3px solid #0b7f75">${esc(step3Patience)}</p>
+${h(bonusTitle)}
+<p style="margin:0 0 6px">${esc(bonus[0])}</p>
+<p style="margin:0 0 6px">${esc(bonus[1])}</p>
+<p style="margin:0"><b>${esc(bonus[2])}</b></p>
 <p style="margin:14px 0 0;padding:10px 12px;background:#eef8f7;border-left:3px solid #0b7f75">${esc(phoneTip)}</p>
 <p style="margin:22px 0 14px">${esc(guideLine)}</p>
 ${block('Quick Start Guide:', LINKS.quick)}
@@ -616,7 +627,8 @@ function alertEmail({ s, email, name, username, warn, d, planLabel, welcome, boa
     `Welcome email:         ${welcome}`,
     ...(xcapi ? [`X Ads (server):        ${xcapi}`] : []), '',
     ...(trialNote ? [`Open monthly trial:    ${trialNote}`, ''] : []),
-    `→ Grant access on TradingView: Manage access → add "${username || '?'}"${bfUntil ? ' · expires ' + bfUntil : ''}`, '',
+    `→ Grant access on TradingView: Manage access → add "${username || '?'}"${bfUntil ? ' · expires ' + bfUntil : ''}`,
+    `  on each script: ILT Add-on · ILT V1 · ILT 2.0 · ILT 2+ · GCL Scanner (D/W/M) · GCL Scanner Intraday`, '',
     `Stripe: https://dashboard.stripe.com/${s.livemode ? '' : 'test/'}customers/${s.customer || ''}`,
   ];
   if (board) lines.push('', '— — —', board);

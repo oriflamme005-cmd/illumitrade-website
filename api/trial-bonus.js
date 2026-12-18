@@ -37,8 +37,8 @@ const DEFAULT_MONTHLY_PRICE = 'price_1SdQjvBt72v6u5uxukHaTtTh';
 const HOUR = 3600;
 
 const LINKS = {
-  quick: 'https://www.illumitrade.com/guides/ILT-Guide-2026-Quick-Start.pdf',
-  full: 'https://www.illumitrade.com/guides/ILT-Guide-2026-Full-Edition.pdf',
+  quick: 'https://www.illumitrade.com/guides/ILT-Guide-2026-Quick-Start.pdf?v=3',
+  full: 'https://www.illumitrade.com/guides/ILT-Guide-2026-Full-Edition.pdf?v=3',
   telegram: 'https://t.me/+F0JSzA8w7rIzOTFk',
   portal: 'https://billing.stripe.com/p/login/cNidR877L6G56CM85i0Ba00',
   site: 'https://www.illumitrade.com',
@@ -159,7 +159,8 @@ function bonusEmail({ first, newEnd, days }) {
     how,
     '1. Quick Start Guide (5 min read): ' + LINKS.quick,
     '2. Full Edition Guide, for the details: ' + LINKS.full,
-    '3. Stuck on the setup? Reply to this email, or ask in the private Telegram: ' + LINKS.telegram, '',
+    '3. Save time with the ILT® GCL Scanners: they scan your whole watchlist in TradingView\'s Pine Screener and show every market with a 💎 Diamond (how-to on the last pages of the guides).',
+    '4. Stuck on the setup? Reply to this email, or ask in the private Telegram: ' + LINKS.telegram, '',
     prepaid + ' ' + LINKS.prepaid, '',
     'Manage or cancel your subscription: ' + LINKS.portal, '',
     'Best regards,', '', 'ILT 💎', 'www.illumitrade.com', LINKS.x,
@@ -175,6 +176,7 @@ function bonusEmail({ first, newEnd, days }) {
 <ol style="margin:0 0 14px;padding-left:20px">
 <li>Quick Start Guide (5 min read): ${a(LINKS.quick)}</li>
 <li>Full Edition Guide, for the details: ${a(LINKS.full)}</li>
+<li>Save time with the ILT® GCL Scanners: they scan your whole watchlist in TradingView's Pine Screener and show every market with a 💎 Diamond (how-to on the last pages of the guides).</li>
 <li>Stuck on the setup? Reply to this email, or ask in the private Telegram: ${a(LINKS.telegram)}</li>
 </ol>
 <p>${esc(prepaid)} <a href="${LINKS.prepaid}">See the prepaid plans</a></p>
