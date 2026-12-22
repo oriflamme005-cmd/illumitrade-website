@@ -1,0 +1,2335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<!-- X (Twitter) Pixel omn00 -->
+<script>
+!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
+twq('config','omn00');
+</script>
+<script src="/ilt-track.js" defer></script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#050506">
+<title>Anticipate Market Moves — ILT® Indicator Suite for TradingView · 7-Day Free Trial</title>
+<meta name="description" content="Anticipate market moves with ILT®, a technical analysis indicator suite for TradingView: volatility compression, divergences, support/resistance channels and trendlines. 7-day free trial. Educational tool, not financial advice.">
+<meta name="robots" content="noindex, follow">
+<meta name="author" content="IllumiTrade">
+<link rel="canonical" href="https://www.illumitrade.com/lp2">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/favicon-180x180.png">
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.illumitrade.com/lp2">
+<meta property="og:title" content="IllumiTrade® — Anticipate market moves · Indicator Suite for TradingView">
+<meta property="og:description" content="Volatility compression, divergences, channels, trendlines and alerts on any TradingView chart. 7-day free trial. Not financial advice.">
+<meta property="og:image" content="https://www.illumitrade.com/logo.png">
+<meta property="og:image:alt" content="IllumiTrade® logo">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="IllumiTrade">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@illumi_trade">
+<meta name="twitter:creator" content="@illumi_trade">
+<meta name="twitter:title" content="IllumiTrade® — Anticipate market moves · Indicator Suite for TradingView">
+<meta name="twitter:description" content="Volatility compression, divergences, channels, trendlines and alerts on any TradingView chart. 7-day free trial. Not financial advice.">
+<meta name="twitter:image" content="https://www.illumitrade.com/logo.png">
+
+<!-- Structured Data: Product + FAQ -->
+
+<style>@font-face{font-family:'Archivo';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/archivo-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Archivo';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/archivo-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'Archivo';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/archivo-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Archivo';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/archivo-latin-700-normal.woff2) format('woff2')}@font-face{font-family:'Archivo';font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/archivo-latin-800-normal.woff2) format('woff2')}@font-face{font-family:'Archivo';font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/archivo-latin-900-normal.woff2) format('woff2')}@font-face{font-family:'Hanken Grotesk';font-style:normal;font-weight:300;font-display:swap;src:url(/fonts/hanken-grotesk-latin-300-normal.woff2) format('woff2')}@font-face{font-family:'Hanken Grotesk';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/hanken-grotesk-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Hanken Grotesk';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/hanken-grotesk-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'Hanken Grotesk';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/hanken-grotesk-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Hanken Grotesk';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/hanken-grotesk-latin-700-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-600-normal.woff2) format('woff2')}</style>
+
+<style>
+/* =====================================================================
+   IllumiTrade® — Institutional Restraint design system
+   Monochrome-first. One cold accent (ice-teal). Fuchsia = rare warm tick.
+   Type: Archivo (display) · Hanken Grotesk (body) · IBM Plex Mono (data)
+   ===================================================================== */
+:root{
+  --void:#050506;
+  --bg:#08090b;
+  --surface:#0c0d10;
+  --surface-2:#101216;
+  --surface-3:#15181d;
+
+  --line:rgba(255,255,255,0.08);
+  --line-soft:rgba(255,255,255,0.05);
+  --line-strong:rgba(255,255,255,0.16);
+
+  --ink:#f3f5f7;            /* cold off-white */
+  --ink-2:#c7ccd2;
+  --ink-dim:#a0a7b0;        /* cool grey (readable) */
+  --ink-faint:#818891;
+
+  /* the single cold thread */
+  --frost:#bfe9e2;          /* pale ice — whispers only */
+  --accent:#5fcabd;         /* desaturated ice-teal — hover / ticks */
+  --accent-deep:#2f9387;
+  --accent-dim:rgba(95,202,189,0.10);
+
+  /* the one warm punctuation, used almost never */
+  --ember:#d96a93;
+
+  --font-display:'Archivo',sans-serif;
+  --font-body:'Hanken Grotesk',sans-serif;
+  --font-mono:'IBM Plex Mono',monospace;
+
+  --r:4px;                  /* sharp, institutional radii */
+  --maxw:1180px;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  background:var(--void);
+  color:var(--ink);
+  font-family:var(--font-body);
+  font-weight:400;
+  line-height:1.65;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+img{max-width:100%;height:auto;}
+a{color:inherit;}
+
+/* ── Architectural background: column hairlines (the logo motif) ── */
+.arch{position:fixed;inset:0;z-index:0;pointer-events:none;}
+.arch::before{
+  content:'';position:absolute;inset:0;
+  background-image:repeating-linear-gradient(90deg,
+    transparent 0, transparent 159px,
+    rgba(255,255,255,0.022) 159px, rgba(255,255,255,0.022) 160px);
+  -webkit-mask-image:linear-gradient(180deg,transparent,#000 14%,#000 86%,transparent);
+          mask-image:linear-gradient(180deg,transparent,#000 14%,#000 86%,transparent);
+}
+.arch::after{
+  /* two stronger 'columns' framing the centre */
+  content:'';position:absolute;top:0;bottom:0;left:50%;width:760px;transform:translateX(-50%);
+  background:
+    linear-gradient(90deg, var(--line-soft), transparent 1px) left/1px 100% no-repeat,
+    linear-gradient(90deg, transparent calc(100% - 1px), var(--line-soft)) right/1px 100% no-repeat;
+  -webkit-mask-image:linear-gradient(180deg,transparent,#000 20%,#000 80%,transparent);
+          mask-image:linear-gradient(180deg,transparent,#000 20%,#000 80%,transparent);
+  opacity:.7;
+}
+/* grain: plain alpha blend (an 'overlay' blend on a fixed full-screen layer forced a re-blend of the whole viewport every animated frame — visually identical on this dark background) */
+.grain{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.04;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E");}
+
+nav,section,header,footer,.urgency-bar,.oracle-cta-section{position:relative;z-index:2;}
+
+/* ── Shared typography helpers ── */
+.eyebrow{
+  display:inline-flex;align-items:center;gap:11px;
+  font-family:var(--font-mono);font-size:10.5px;font-weight:500;
+  letter-spacing:.28em;text-transform:uppercase;color:var(--ink-dim);
+}
+.eyebrow::before{content:'';width:26px;height:1px;background:var(--accent);}
+.eyebrow.centered{justify-content:center;}
+.eyebrow.centered::after{content:'';width:26px;height:1px;background:var(--accent);}
+
+h1,h2,h3{font-family:var(--font-display);font-weight:700;letter-spacing:-.022em;line-height:1.06;color:var(--ink);}
+.section-title{font-size:clamp(28px,4vw,46px);font-weight:700;letter-spacing:-.03em;line-height:1.05;}
+.section-title .q{color:var(--ink-faint);font-weight:600;}
+.section-title .ac{color:var(--ink);position:relative;}
+.lede{color:var(--ink-2);font-size:16px;line-height:1.7;font-weight:400;}
+
+.container{max-width:var(--maxw);margin:0 auto;padding:0 32px;}
+.container.wide{max-width:1500px;}
+section{padding:120px 0;}
+
+/* ── URGENCY / STATUS BAR ── */
+.urgency-bar{
+  display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;
+  padding:11px 24px;background:var(--void);border-bottom:1px solid var(--line);
+  font-family:var(--font-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--ink-dim);
+}
+.urgency-bar .dot{width:6px;height:6px;border-radius:50%;background:var(--ember);
+  box-shadow:0 0 0 0 rgba(217,106,147,.5);animation:beacon 2.4s infinite;}
+@keyframes beacon{0%{box-shadow:0 0 0 0 rgba(217,106,147,.45)}70%{box-shadow:0 0 0 7px rgba(217,106,147,0)}100%{box-shadow:0 0 0 0 rgba(217,106,147,0)}}
+
+/* ── NAV ── */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:18px 32px;background:rgba(5,5,6,.55);
+  -webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);
+  border-bottom:1px solid transparent;transition:background .3s,border-color .3s;
+}
+nav.scrolled{background:rgba(5,5,6,.88);border-bottom:1px solid var(--line);}
+.nav-logo{display:inline-flex;align-items:center;gap:12px;text-decoration:none;}
+.nav-logo img{height:30px;width:30px;object-fit:contain;}
+.nav-logo .wm{font-family:var(--font-display);font-weight:700;font-size:15px;letter-spacing:.06em;
+  text-transform:uppercase;color:var(--ink);}
+.nav-logo .wm span{color:var(--ink-faint);font-weight:500;}
+.nav-links{display:flex;gap:30px;}
+.nav-links a{font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--ink-dim);text-decoration:none;transition:color .2s;}
+.nav-links a:hover{color:var(--ink);}
+.nav-cta{font-family:var(--font-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+  text-decoration:none;color:var(--void);background:var(--ink);padding:10px 20px;border-radius:var(--r);
+  transition:background .2s,transform .2s;}
+.nav-cta:hover{background:#fff;transform:translateY(-1px);}
+
+/* ── BUTTONS ── */
+.btn{
+  display:inline-flex;align-items:center;gap:10px;
+  font-family:var(--font-mono);font-size:12.5px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;
+  padding:15px 30px;border-radius:var(--r);text-decoration:none;cursor:pointer;border:1px solid var(--ink);
+  background:var(--ink);color:var(--void);transition:background .2s,transform .2s,box-shadow .2s;
+}
+.btn:hover{background:#fff;transform:translateY(-2px);box-shadow:0 14px 40px rgba(0,0,0,.5);}
+.btn-line{
+  display:inline-flex;align-items:center;gap:9px;
+  font-family:var(--font-mono);font-size:12.5px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;
+  padding:15px 26px;border-radius:var(--r);text-decoration:none;cursor:pointer;
+  background:transparent;color:var(--ink-2);border:1px solid var(--line-strong);
+  transition:border-color .2s,color .2s;
+}
+.btn-line:hover{border-color:var(--accent);color:var(--ink);}
+.btn .arr,.btn-line .arr{transition:transform .25s;}
+.btn:hover .arr,.btn-line:hover .arr{transform:translateX(3px);}
+
+/* ── HERO ── */
+.hero{padding:164px 0 96px;}
+.hero-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:46px;align-items:center;}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:9px;
+  font-family:var(--font-mono);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-dim);
+  border:1px solid var(--line);padding:7px 14px;border-radius:30px;margin-bottom:30px;
+}
+.hero-badge .dia{color:var(--frost);font-size:9px;}
+.hero h1{font-size:clamp(40px,4.6vw,60px);font-weight:800;letter-spacing:-.035em;line-height:1.02;}
+.hero h1 .turn{display:block;color:var(--ink-faint);font-weight:600;}
+.hero .lede{max-width:500px;margin:26px 0 0;}
+.hero .lede b{color:var(--ink);font-weight:600;}
+.hero-checks{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px;margin:30px 0 0;}
+.hero-checks li{font-family:var(--font-mono);font-size:11px;letter-spacing:.04em;color:var(--ink-dim);
+  display:inline-flex;align-items:center;gap:8px;}
+.hero-checks li::before{content:'';width:5px;height:5px;background:var(--accent);transform:rotate(45deg);}
+.hero-cta{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:38px;}
+.hero-micro{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.08em;color:var(--ink-faint);margin-top:20px;text-transform:uppercase;}
+.hero-rating{margin-top:10px;font-family:var(--font-mono);font-size:11px;color:var(--ink-dim);}
+.hero-rating .stars{color:var(--ink);letter-spacing:3px;}
+/* social proof strip directly under the CTA */
+.hero-proof{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-top:20px;}
+.hero-proof .hp-rating{display:inline-flex;align-items:center;gap:7px;font-family:var(--font-mono);font-size:12px;letter-spacing:.04em;color:var(--ink-2);}
+.hero-proof .hp-stars{color:var(--accent);letter-spacing:2px;}
+.hero-proof .hp-pill{font-family:var(--font-mono);font-size:11px;letter-spacing:.02em;color:var(--ink-dim);
+  border:1px solid var(--line);border-radius:var(--r);padding:5px 11px;background:var(--surface);white-space:nowrap;
+  transition:border-color .25s,color .25s;}
+.hero-proof .hp-pill:hover{border-color:var(--line-strong);color:var(--ink-2);}
+.hero-verify{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.06em;color:var(--ink-faint);margin-top:13px;text-transform:uppercase;}
+.hero-verify b{color:var(--accent);font-weight:400;}
+.hero-quote{margin:18px 0 0;padding:12px 14px;border:1px solid var(--line);border-left:2px solid var(--accent);border-radius:var(--r);background:rgba(95,202,189,.04);max-width:560px;}
+.hero-quote q{display:block;quotes:none;font-size:15px;line-height:1.5;color:var(--ink);font-weight:500;}
+.hero-quote cite{display:block;margin-top:7px;font-style:normal;font-family:var(--font-mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-faint);}
+.hero-quote cite a{color:var(--accent);text-decoration:none;}
+.pq{max-width:900px;margin:0 auto 26px;}
+.pq-h{text-align:center;margin-bottom:12px;font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);}
+.pq-h .dia{color:var(--accent);}
+.pq-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+.pq-card{margin:0;padding:18px 18px 15px;border:1px solid var(--line);border-top:2px solid var(--accent);border-radius:var(--r);background:var(--surface);display:flex;flex-direction:column;gap:12px;}
+.pq-card q{quotes:none;font-size:15.5px;line-height:1.5;color:var(--ink);font-weight:500;}
+.pq-card figcaption{margin-top:auto;font-family:var(--font-mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-faint);}
+.pq-foot{text-align:center;margin-top:12px;font-family:var(--font-mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-faint);}
+.pq-foot a{color:var(--accent);text-decoration:none;}
+@media (max-width:700px){.pq-grid{grid-template-columns:1fr;}}
+.price-plus{font-size:13.5px;color:var(--ink-2);display:flex;align-items:center;gap:10px;margin-bottom:26px;}
+.price-plus::before{content:'';width:5px;height:5px;background:var(--accent);transform:rotate(45deg);flex-shrink:0;}
+.price-plus.ghost{visibility:hidden;}
+.price-card .price-divider{margin:20px 0;}
+.price-bookend .pb-sub a{color:var(--accent);text-decoration:none;}
+@media (max-width:700px){.price-tag.ghost{display:none;}.price-card .guar[aria-hidden="true"]{display:none;}}
+.near-trust a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(95,202,189,.4);}
+
+/* engraved diamond mark */
+.dia-wrap{display:inline-block;vertical-align:-2px;margin-right:16px;perspective:520px;}
+.dia-mark{display:block;overflow:visible;transform-style:preserve-3d;}
+.dia-g{transform-box:fill-box;transform-origin:50% 50%;transform:rotateY(var(--dia-spin,0deg));transition:transform .1s linear;}
+
+/* hero proof figure */
+.hv-proof{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;
+  box-shadow:0 40px 90px rgba(0,0,0,.6);
+}
+.hv-proof .frame{position:relative;background:#000;}
+.hv-proof img{width:100%;display:block;}
+.hv-proof .corner{position:absolute;width:16px;height:16px;border:1px solid var(--line-strong);}
+.hv-proof .corner.tl{top:12px;left:12px;border-right:0;border-bottom:0;}
+.hv-proof .corner.br{bottom:12px;right:12px;border-left:0;border-top:0;}
+.hv-proof figcaption{padding:18px 20px;border-top:1px solid var(--line);}
+.hv-proof .badge-live{display:inline-flex;align-items:center;gap:8px;font-family:var(--font-mono);
+  font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-dim);margin-bottom:9px;}
+.hv-proof .badge-live .d{width:6px;height:6px;border-radius:50%;background:var(--ember);}
+.hv-proof .cap-txt{font-size:13.5px;color:var(--ink-2);line-height:1.55;}
+.hv-proof a{display:inline-block;margin-top:9px;font-family:var(--font-mono);font-size:11px;
+  letter-spacing:.08em;text-transform:uppercase;color:var(--accent);text-decoration:none;
+  border-bottom:1px solid transparent;transition:border-color .2s;}
+.hv-proof a:hover{border-color:var(--accent);}
+.hv-proof figcaption.slim{padding:12px 20px;}
+.hv-proof figcaption .cap-fine{font-size:11.5px;line-height:1.5;color:var(--ink-faint);}
+/* hero chart: TradingView-style replay from the Twitter call — the real screenshot, candles revealed one by one */
+.hv-chart{position:relative;overflow:hidden;}
+.hv-proof .corner{z-index:3;}
+.hv-veil{position:absolute;left:35.3%;top:0;width:59.2%;height:97.8%;background:#000;transform-origin:100% 50%;
+  pointer-events:none;will-change:transform,opacity;animation:hvReplay 12s linear .4s infinite backwards;}
+.hv-proof .hv-card{position:absolute;left:0;top:0;width:100%;height:100%;clip-path:inset(1.4% 52.2% 82.6% 21.8%);pointer-events:none;}
+.hv-ring{position:absolute;left:52.5%;top:9.33%;width:11%;aspect-ratio:1;margin:-5.5% 0 0 -5.5%;
+  border:2px solid rgba(95,202,189,.95);border-radius:50%;box-shadow:0 0 18px rgba(95,202,189,.6);
+  opacity:0;pointer-events:none;will-change:transform,opacity;animation:hvRing 12s linear .4s infinite backwards;}
+.hv-tag{position:absolute;left:12px;bottom:46px;z-index:2;font-family:var(--font-mono);font-size:10px;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--ink-2);background:rgba(0,0,0,.72);border:1px solid var(--line-strong);padding:5px 9px;border-radius:2px;pointer-events:none;}
+.hv-tag b{color:var(--accent);font-weight:400;}
+@keyframes hvReplay{
+  0%{transform:scaleX(1);opacity:1;animation-timing-function:linear}
+  8%{transform:scaleX(1);opacity:1;animation-timing-function:steps(98,end)}
+  50%{transform:scaleX(0);opacity:1;animation-timing-function:linear}
+  91%{transform:scaleX(0);opacity:1}
+  91.01%{transform:scaleX(1);opacity:0;animation-timing-function:ease-in}
+  100%{transform:scaleX(1);opacity:1}}
+@keyframes hvRing{0%,19%{opacity:0;transform:scale(.45)}20%{opacity:.95;transform:scale(.5)}28%{opacity:0;transform:scale(1.9)}100%{opacity:0;transform:scale(1.9)}}
+@media (prefers-reduced-motion:reduce){.hv-veil,.hv-ring,.hv-card,.hv-tag{display:none;}}
+
+/* ── SECTION HEAD ── */
+.shead{text-align:center;margin-bottom:60px;}
+.shead .eyebrow{margin-bottom:18px;}
+
+/* ── PROOF ── */
+#proof{border-top:1px solid var(--line-soft);}
+.proof-tabs{display:flex;justify-content:center;gap:8px;margin-bottom:42px;flex-wrap:wrap;}
+.proof-tab{
+  font-family:var(--font-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;
+  background:transparent;border:1px solid var(--line);color:var(--ink-dim);
+  padding:9px 20px;border-radius:30px;cursor:pointer;transition:all .2s;user-select:none;
+}
+.proof-tab.active,.proof-tab:hover{border-color:var(--accent);color:var(--ink);}
+.proof-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;}
+/* la 1re preuve de chaque onglet passe pleine largeur */
+.proof-grid > .proof-card:first-child{grid-column:1 / -1;}
+/* dernière carte seule sur sa ligne : centrée, même largeur que les autres */
+.proof-grid > .proof-card:nth-child(even):last-child,
+.proof-grid > .proof-card:nth-child(even):has(+ .proof-more){grid-column:1 / -1;justify-self:center;width:calc(50% - 11px);}
+@media(max-width:1000px){
+  .proof-grid > .proof-card:nth-child(even):last-child,
+  .proof-grid > .proof-card:nth-child(even):has(+ .proof-more){width:100%;}
+}
+.proof-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;
+  cursor:pointer;transition:border-color .25s,transform .25s;position:relative;
+}
+.proof-card:hover{border-color:var(--accent);transform:translateY(-3px);}
+.proof-card .imgwrap{position:relative;background:#000;}
+.proof-card img{width:100%;height:clamp(330px,30vw,470px);display:block;object-fit:contain;padding:6px;background:#000;}
+.proof-grid > .proof-card:first-child img{height:clamp(400px,50vw,760px);}
+/* tablette : 1 colonne, graphique entier bien plus grand */
+@media(max-width:1000px){
+  .proof-grid{grid-template-columns:1fr;gap:16px;}
+  .proof-card img,.proof-grid > .proof-card:first-child img{height:auto;max-height:none;min-height:190px;padding:4px;}
+}
+/* mobile : bord a bord pour gagner chaque pixel */
+@media(max-width:640px){
+  #proof .container{padding:0 10px;}
+  .proof-card{border-radius:4px;}
+  .proof-tabs{margin-bottom:28px;}
+}
+.proof-zoom{
+  position:absolute;bottom:10px;right:10px;display:inline-flex;align-items:center;gap:6px;
+  font-family:var(--font-mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ink);background:rgba(5,5,6,.72);border:1px solid var(--line-strong);
+  padding:5px 10px;border-radius:3px;pointer-events:none;backdrop-filter:blur(4px);
+  opacity:.85;transition:opacity .2s,border-color .2s;
+}
+.proof-card:hover .proof-zoom{opacity:1;border-color:var(--accent);}
+.feat-chart{padding:64px 0 8px;}
+.feat-chart .shead{margin-bottom:28px;}
+.feat-car{position:relative;}
+.feat-track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;}
+.feat-track::-webkit-scrollbar{display:none;}
+.feat-track>.proof-card{flex:0 0 100%;scroll-snap-align:center;}
+.feat-card img{width:100%;height:auto;aspect-ratio:2200/1008;object-fit:contain;padding:6px;background:#000;}
+.fc-nav{position:absolute;top:calc(50% - 40px);z-index:3;width:44px;height:44px;border-radius:50%;border:1px solid var(--line-strong);
+  background:rgba(10,10,14,.82);color:var(--ink);font-size:24px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;
+  backdrop-filter:blur(6px);transition:border-color .2s,opacity .2s;}
+.fc-nav:hover{border-color:var(--accent);}
+.fc-nav[disabled]{opacity:.25;cursor:default;}
+.fc-prev{left:14px;}.fc-next{right:14px;}
+.fc-dots{display:flex;justify-content:center;gap:10px;margin-top:16px;}
+.fc-dots button{width:8px;height:8px;padding:0;border-radius:50%;border:1px solid var(--line-strong);background:transparent;cursor:pointer;}
+.fc-dots button.on{background:var(--accent);border-color:var(--accent);}
+@media (max-width:760px){.fc-nav{width:38px;height:38px;font-size:20px;top:calc(50% - 36px);}.fc-prev{left:8px;}.fc-next{right:8px;}}
+@media (max-width:760px){.feat-chart{padding:44px 0 0;}.feat-card .proof-zoom{opacity:1;}}
+.proof-card-label{
+  padding:12px 14px;border-top:1px solid var(--line);
+  font-family:var(--font-mono);font-size:10.5px;letter-spacing:.04em;color:var(--ink-dim);
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+}
+.tag{font-family:var(--font-mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;
+  padding:3px 8px;border-radius:2px;border:1px solid var(--line);white-space:nowrap;}
+.tag-pred{color:var(--frost);border-color:rgba(191,233,226,.28);}
+.tag-conf{color:var(--ink);border-color:var(--line-strong);}
+.tag-major{color:var(--ink-faint);}
+
+/* ── TESTIMONIALS ── */
+#testimonials{border-top:1px solid var(--line-soft);background:linear-gradient(180deg,var(--void),var(--bg));}
+.testi-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px;}
+.testi-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:30px 28px;
+  transition:border-color .25s,transform .25s;position:relative;
+}
+.testi-card:hover{border-color:var(--line-strong);transform:translateY(-2px);}
+.testi-card::before{content:'';position:absolute;top:0;left:28px;width:30px;height:1px;background:var(--accent);}
+.testi-text{font-size:14.5px;color:var(--ink-2);line-height:1.7;margin-top:8px;}
+.testi-text strong{color:var(--ink);font-weight:600;}
+.testi-meta{margin-top:20px;display:flex;align-items:center;gap:12px;}
+.testi-code{width:34px;height:34px;border-radius:50%;border:1px solid var(--line-strong);
+  display:flex;align-items:center;justify-content:center;font-family:var(--font-mono);
+  font-size:10px;letter-spacing:.06em;color:var(--ink-2);}
+.testi-source{font-family:var(--font-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);}
+.testi-disc{max-width:720px;margin:22px auto 0;padding:14px 18px;border:1px solid var(--line);border-radius:var(--r);background:rgba(255,255,255,.02);text-align:center;font-size:12.5px;line-height:1.65;color:var(--ink-dim);}
+.testi-disc strong{color:var(--ink-2);font-weight:600;}
+.disclaimer-fine{text-align:center;font-family:var(--font-mono);font-size:10.5px;color:var(--ink-faint);
+  max-width:620px;margin:40px auto 0;line-height:1.7;letter-spacing:.02em;}
+
+/* ── PRICING ── */
+#pricing{border-top:1px solid var(--line-soft);}
+.trial-banner{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:18px;
+  max-width:760px;margin:0 auto 36px;padding:18px 24px;background:var(--surface);
+  border:1px solid var(--line);border-radius:var(--r);text-align:center;}
+.trial-banner span{color:var(--ink-2);font-size:14px;}
+.trial-banner strong{color:var(--ink);font-weight:600;}
+.pricing-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;max-width:1000px;margin:0 auto;}
+.price-card{
+  flex:1 1 290px;max-width:320px;display:flex;flex-direction:column;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--r);
+  padding:32px 26px;position:relative;transition:border-color .25s,transform .25s;
+}
+.price-card:hover{border-color:var(--line-strong);transform:translateY(-3px);}
+.price-card.featured{background:var(--surface-2);border-color:var(--line-strong);}
+.price-card.featured::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:var(--accent);}
+.price-tag{font-family:var(--font-mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--void);background:var(--ink);padding:4px 10px;border-radius:2px;
+  align-self:flex-start;margin-bottom:16px;}
+.price-tag.ghost{visibility:hidden;}
+.price-tag.trial{background:transparent;border:1px solid var(--accent);color:var(--accent);}
+.price-period{font-family:var(--font-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-dim);margin-bottom:12px;}
+.price-period .best{color:var(--accent);}
+.price-amount{font-family:var(--font-display);font-size:46px;font-weight:700;letter-spacing:-.04em;color:var(--ink);line-height:1;}
+.price-amount sup{font-size:22px;vertical-align:super;color:var(--ink-dim);}
+.price-amount .mo{font-family:var(--font-mono);font-size:13px;color:var(--ink-faint);letter-spacing:0;font-weight:400;}
+.price-billing{font-family:var(--font-mono);font-size:11px;color:var(--ink-faint);margin-top:8px;letter-spacing:.02em;}
+.price-billing s,.pb-sub s{color:var(--ink-faint);text-decoration-color:rgba(217,106,147,.75);text-decoration-thickness:1px;}
+.price-billing .now,.pb-sub .now{color:var(--ink-2);}
+.price-billing .save,.pb-sub .save{color:var(--accent);font-weight:500;}
+.price-divider{height:1px;background:var(--line);margin:24px 0;}
+.price-features{list-style:none;margin-bottom:26px;}
+.price-features li{font-size:13.5px;color:var(--ink-2);padding:6px 0;display:flex;align-items:center;gap:10px;}
+.price-features li::before{content:'';width:5px;height:5px;background:var(--accent);transform:rotate(45deg);flex-shrink:0;}
+.price-card .pay{margin-top:auto;}
+.btn-plan{display:block;text-align:center;font-family:var(--font-mono);font-size:11.5px;letter-spacing:.08em;
+  text-transform:uppercase;padding:13px;border-radius:var(--r);text-decoration:none;
+  border:1px solid var(--line-strong);color:var(--ink-2);transition:all .2s;}
+.btn-plan:hover{border-color:var(--accent);color:var(--ink);}
+.price-card.featured .btn-plan{background:var(--ink);color:var(--void);border-color:var(--ink);}
+.price-card.featured .btn-plan:hover{background:#fff;}
+
+@media (min-width:940px){
+  @supports (grid-template-rows:subgrid){
+    .pricing-grid{display:grid;grid-template-columns:repeat(3,minmax(0,320px));justify-content:center;column-gap:14px;row-gap:0;}
+    .pricing-grid>.price-card{display:grid;grid-template-rows:subgrid;grid-row:span 7;flex:none;max-width:none;align-content:start;}
+    .pricing-grid>.price-card>.price-tag,.pricing-grid>.price-card>.guar{align-self:start;justify-self:start;}
+    .pricing-grid>.price-card>.guar{justify-self:stretch;}
+    .pricing-grid>.price-card>.pay{align-self:end;}
+    .pricing-grid>.price-card>.near-trust{align-self:start;}
+  }
+}
+.price-card .near-trust .ng{color:var(--accent);}
+.pricing-grid>.price-card.pc-extra{display:none;}
+@media (min-width:1200px){
+  .pricing-grid>.price-card.pc-extra{display:flex;}
+  .more-plans{display:none;}
+  @supports (grid-template-rows:subgrid){
+    .pricing-grid{grid-template-columns:repeat(5,minmax(0,1fr));max-width:none;column-gap:12px;}
+    .pricing-grid>.price-card.pc-extra{display:grid;}
+    .pricing-grid>.price-card{padding:28px 18px;}
+    .pricing-grid>.pc-m1{order:1;}.pricing-grid>.pc-m3{order:2;}.pricing-grid>.pc-m6{order:3;}.pricing-grid>.pc-y1{order:4;}.pricing-grid>.pc-life{order:5;}
+    .pricing-grid>.price-card>.price-amount{font-size:40px;}
+    .pricing-grid>.price-card>.price-amount .mo{font-size:12px;}
+    .pricing-grid>.price-card>.price-billing,.pricing-grid>.price-card>.near-trust{font-size:10.5px;}
+    .pricing-grid>.price-card .btn-plan{font-size:11px;letter-spacing:.05em;padding:13px 6px;}
+    .pricing-grid>.price-card>.guar{font-size:9.5px;letter-spacing:.05em;padding:8px 8px;}
+  }
+}
+.more-plans{max-width:760px;margin:22px auto 0;text-align:center;}
+.more-plans summary{display:inline-block;cursor:pointer;font-family:var(--font-mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);list-style:none;border-bottom:1px solid var(--line-strong);padding-bottom:2px;}
+.more-plans summary::-webkit-details-marker{display:none;}
+.more-plans summary:hover{color:var(--accent);}
+.price-bookends{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;max-width:760px;margin:18px auto 0;}
+.price-bookend{flex:1;min-width:300px;display:flex;align-items:center;gap:16px;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:18px 22px;transition:border-color .25s;}
+.price-bookend:hover{border-color:var(--line-strong);}
+.price-bookend .pb-name{font-family:var(--font-mono);font-size:12px;letter-spacing:.04em;color:var(--ink);}
+.price-bookend .pb-sub{font-family:var(--font-mono);font-size:10px;letter-spacing:.04em;color:var(--ink-faint);margin-top:4px;}
+.price-bookend .pb-price{font-family:var(--font-display);font-weight:700;font-size:18px;color:var(--ink);white-space:nowrap;margin-left:auto;}
+.price-bookend .pb-price .mo{font-family:var(--font-mono);font-size:11px;color:var(--ink-faint);font-weight:400;}
+.price-bookend a.pb-link{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--ink-2);text-decoration:none;border:1px solid var(--line-strong);border-radius:var(--r);
+  padding:9px 15px;transition:all .2s;white-space:nowrap;}
+.price-bookend a.pb-link:hover{border-color:var(--accent);color:var(--ink);}
+.checkout-reassure{text-align:center;margin-top:38px;}
+.checkout-reassure p{font-family:var(--font-mono);font-size:11px;letter-spacing:.04em;color:var(--ink-dim);}
+.checkout-reassure .alt{color:var(--ink-faint);margin-top:10px;}
+.checkout-reassure a{color:var(--accent);text-decoration:none;}
+
+/* ── HOW IT WORKS ── */
+#how-it-works{border-top:1px solid var(--line-soft);}
+.hiw-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;}
+.hiw-step{padding:34px 28px 38px;background:var(--surface);border-right:1px solid var(--line);position:relative;transition:background .25s;}
+.hiw-step:last-child{border-right:0;}
+.hiw-step:hover{background:var(--surface-2);}
+.hiw-step::before{content:'';position:absolute;top:0;left:28px;width:30px;height:1px;background:var(--accent);}
+.hiw-num{font-family:var(--font-mono);font-size:11px;letter-spacing:.2em;color:var(--ink-faint);}
+.hiw-step h3{font-size:16.5px;font-weight:700;letter-spacing:-.01em;margin:14px 0 10px;}
+.hiw-step p{font-size:13.5px;color:var(--ink-dim);line-height:1.7;}
+.hiw-step p b{color:var(--ink-2);font-weight:600;}
+.hiw-note{text-align:center;font-family:var(--font-mono);font-size:11px;letter-spacing:.04em;color:var(--ink-dim);margin-top:26px;}
+.hiw-note b{color:var(--accent);font-weight:400;}
+
+/* ── FAQ ── */
+#faq{border-top:1px solid var(--line-soft);background:linear-gradient(180deg,var(--void),var(--bg));}
+.faq-list{max-width:1040px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start;}
+.faq-col{display:flex;flex-direction:column;gap:10px;min-width:0;}
+@media(max-width:820px){.faq-list{grid-template-columns:1fr;}}
+.faq-item{border:1px solid var(--line);border-radius:var(--r);background:var(--surface);margin-bottom:0;transition:border-color .25s;}
+.faq-item:hover,.faq-item[open]{border-color:var(--line-strong);}
+.faq-item summary{
+  list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:20px 24px;font-family:var(--font-display);font-size:15.5px;font-weight:600;letter-spacing:-.01em;color:var(--ink);
+}
+.faq-item summary::-webkit-details-marker{display:none;}
+.faq-item summary::after{content:'+';font-family:var(--font-mono);font-size:16px;color:var(--ink-faint);transition:transform .25s,color .25s;flex-shrink:0;}
+.faq-item[open] summary::after{transform:rotate(45deg);color:var(--accent);}
+.faq-item .faq-a{padding:0 24px 22px;font-size:14px;color:var(--ink-dim);line-height:1.75;}
+.faq-item .faq-a b{color:var(--ink-2);font-weight:600;}
+.faq-item .faq-a a{color:var(--accent);text-decoration:none;}
+.faq-item .faq-a a:hover{text-decoration:underline;}
+/* ── FIT CHECK ── */
+
+
+/* USDT accordion in checkout reassure */
+.pay-alt{max-width:560px;margin:14px auto 0;border:1px solid rgba(95,202,189,.30);border-radius:var(--r);background:linear-gradient(180deg,rgba(95,202,189,.07),rgba(95,202,189,.02));text-align:left;transition:border-color .2s,background .2s;}
+.pay-alt:hover,.pay-alt[open]{border-color:rgba(95,202,189,.55);}
+.pay-alt summary{list-style:none;cursor:pointer;padding:13px 18px;font-family:var(--font-mono);font-size:11px;
+  letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);display:flex;justify-content:space-between;align-items:center;gap:12px;}
+.pay-alt summary::before{content:'';flex:0 0 auto;width:20px;height:20px;margin-right:2px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235fcabd' stroke-width='1.8' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='10.2'/%3E%3Cpath d='M7.5 8h9M12 8v9'/%3E%3Cellipse cx='12' cy='12.2' rx='4.3' ry='1.5' stroke-width='1.4'/%3E%3C/svg%3E") center/contain no-repeat;}
+.pay-alt summary{justify-content:flex-start;}
+.pay-alt summary::after{margin-left:auto;}
+.pay-alt summary::-webkit-details-marker{display:none;}
+.pay-alt summary::after{content:'+';font-size:16px;line-height:1;color:var(--accent);}
+.pay-alt[open] summary::after{content:'−';color:var(--accent);}
+.pay-alt .pa-body{padding:0 18px 16px;font-size:13px;color:var(--ink-dim);line-height:1.7;}
+.pay-alt .pa-body a{color:var(--accent);text-decoration:none;}
+.pa-amounts{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.03em;color:var(--ink-faint);margin-bottom:12px;}
+.pa-address{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  background:var(--void);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;}
+.pa-address .pa-net{display:block;font-family:var(--font-mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:5px;}
+.pa-address code{font-family:var(--font-mono);font-size:11.5px;color:var(--frost);word-break:break-all;}
+.pa-copy{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;
+  background:var(--ink);color:var(--void);border:1px solid var(--ink);border-radius:var(--r);padding:8px 16px;
+  transition:background .2s;flex-shrink:0;}
+.pa-copy:hover{background:#fff;}
+.pa-copy.done{background:transparent;color:var(--accent);border-color:var(--accent);}
+.pa-warn{font-family:var(--font-mono);font-size:10.5px;color:var(--ember);margin-top:10px;letter-spacing:.02em;}
+
+/* ── FINAL CTA ── */
+.final-cta{border-top:1px solid var(--line);text-align:center;padding:110px 0;}
+.final-cta h2{font-size:clamp(28px,4vw,44px);font-weight:800;letter-spacing:-.03em;line-height:1.05;}
+.final-cta h2 .q{color:var(--ink-faint);font-weight:600;}
+.final-cta p{font-size:15px;color:var(--ink-2);max-width:520px;margin:20px auto 34px;line-height:1.7;}
+.final-cta p.hero-micro{font-size:10.5px;line-height:1.7;max-width:none;margin:18px auto 0;color:var(--ink-faint);}
+
+/* ── ORACLE CTA ── */
+.oracle-cta-section{border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  background:var(--bg);padding:108px 0;}
+.oracle-cta{max-width:720px;margin:0 auto;text-align:center;}
+.oracle-cta .eyebrow{margin-bottom:22px;}
+.oracle-cta h2{font-size:clamp(26px,3.6vw,38px);font-weight:700;letter-spacing:-.03em;line-height:1.12;margin-bottom:22px;}
+.oracle-cta h2 .ac{color:var(--ink-2);}
+.oracle-stats{display:flex;justify-content:center;gap:0;margin:0 auto 32px;max-width:560px;
+  border:1px solid var(--line);border-radius:var(--r);}
+.oracle-stat{flex:1;padding:22px 12px;border-right:1px solid var(--line);}
+.oracle-stat:last-child{border-right:0;}
+.oracle-stat .num{font-family:var(--font-display);font-size:26px;font-weight:700;letter-spacing:-.02em;color:var(--ink);}
+.oracle-stat .label{font-family:var(--font-mono);font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-faint);margin-top:6px;}
+.oracle-cta p{font-size:14.5px;color:var(--ink-2);margin-bottom:30px;line-height:1.75;max-width:600px;margin-left:auto;margin-right:auto;}
+
+/* ── FOOTER ── */
+footer{background:var(--void);border-top:1px solid var(--line);padding:48px 0 32px;}
+.footer-inner{max-width:var(--maxw);margin:0 auto;padding:0 32px;
+  display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:18px;}
+.footer-logo{font-family:var(--font-display);font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);text-decoration:none;}
+.footer-logo span{color:var(--ink-faint);font-weight:500;}
+.footer-links{display:flex;gap:14px 24px;flex-wrap:wrap;}
+.footer-links a{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);text-decoration:none;transition:color .2s;}
+.footer-links a:hover{color:var(--ink);}
+.footer-copy{font-family:var(--font-mono);font-size:10px;letter-spacing:.06em;color:var(--ink-faint);}
+.footer-disc{max-width:var(--maxw);margin:24px auto 0;padding:0 32px;}
+.footer-disc p{font-size:11px;line-height:1.7;color:var(--ink-faint);max-width:940px;}
+.footer-disc strong{color:var(--ink-dim);}
+
+/* ── LIGHTBOX ── */
+.lightbox{display:none;position:fixed;inset:0;z-index:1000;background:rgba(5,5,6,.94);
+  align-items:center;justify-content:center;flex-direction:column;gap:14px;padding:24px;cursor:pointer;}
+.lightbox.open{display:flex;}
+.lightbox img{max-width:96vw;max-height:88vh;object-fit:contain;border:1px solid var(--line);border-radius:var(--r);cursor:default;}
+.lightbox-close{position:absolute;top:22px;right:28px;font-size:22px;color:var(--ink-2);cursor:pointer;z-index:2;
+  font-family:var(--font-mono);}
+.lightbox-cap{font-family:var(--font-mono);font-size:12px;letter-spacing:.05em;color:var(--ink-2);
+  text-align:center;max-width:90vw;cursor:default;}
+.lightbox-count{font-family:var(--font-mono);font-size:10px;letter-spacing:.12em;color:var(--ink-faint);}
+.lightbox-nav{position:absolute;top:50%;transform:translateY(-50%);z-index:2;
+  font-family:var(--font-mono);font-size:26px;line-height:1;color:var(--ink-2);cursor:pointer;
+  background:rgba(5,5,6,.6);border:1px solid var(--line);border-radius:4px;padding:14px 16px;user-select:none;
+  transition:border-color .2s,color .2s;}
+.lightbox-nav:hover{border-color:var(--accent);color:var(--ink);}
+.lightbox-nav.prev{left:18px;}
+.lightbox-nav.next{right:18px;}
+@media(max-width:640px){.lightbox-nav{padding:10px 12px;font-size:20px;}.lightbox-nav.prev{left:8px;}.lightbox-nav.next{right:8px;}}
+
+/* ── REVEAL ── */
+.reveal{opacity:1;transform:none;transition:opacity .7s ease,transform .7s ease;}
+.reveal.hidden{opacity:0;transform:translateY(22px);}
+.reveal.visible{opacity:1;transform:translateY(0);}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:translateY(0)}}
+.hero .hero-badge{animation:fadeDown .7s ease both;}
+.hero h1{animation:fadeUp .8s .08s ease both;}
+.hero .lede{animation:fadeUp .8s .2s ease both;}
+.hero-checks{animation:fadeUp .8s .32s ease both;}
+.hero-cta{animation:fadeUp .8s .42s ease both;}
+.hero-micro,.hero-proof,.hero-verify{animation:fadeUp .8s .5s ease both;}
+.hv-proof{animation:fadeUp .9s .3s ease both;}
+
+
+/* ── CONVERSION v10: one clear offer ── */
+.btn-go{position:relative;padding:17px 34px;font-weight:600;box-shadow:0 0 0 1px rgba(95,202,189,.35),0 10px 34px rgba(95,202,189,.16);}
+.btn-go::after{content:'';position:absolute;inset:-5px;border-radius:calc(var(--r) + 4px);border:1px solid rgba(95,202,189,.35);opacity:0;animation:goPulse 3.2s ease-out 1.8s infinite;pointer-events:none;}
+@keyframes goPulse{0%{opacity:.7;transform:scale(1)}70%,100%{opacity:0;transform:scale(1.07,1.22)}}
+@media (prefers-reduced-motion:reduce){.btn-go::after{animation:none}}
+.offer-chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px 18px;margin:20px 0 0;padding:0;}
+.offer-chips li{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-dim);display:inline-flex;align-items:center;gap:7px;}
+.offer-chips li::before{content:'';width:5px;height:5px;background:var(--accent);transform:rotate(45deg);flex-shrink:0;}
+.offer-alt{margin:14px 0 0;font-size:13px;color:var(--ink-dim);line-height:1.6;}
+.offer-alt a{color:var(--ink-2);text-decoration:none;border-bottom:1px solid rgba(95,202,189,.45);}
+.offer-alt a:hover{color:var(--ink);border-bottom-color:var(--accent);}
+.start{max-width:980px;margin:0 auto 38px;display:grid;grid-template-columns:1.35fr .9fr;gap:34px;align-items:center;
+  padding:34px 36px;border:1px solid rgba(95,202,189,.32);border-radius:var(--r);
+  background:linear-gradient(135deg,rgba(95,202,189,.07),rgba(95,202,189,.015) 55%,transparent),var(--surface);box-shadow:0 24px 70px rgba(0,0,0,.35);}
+.start-k{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:12px;}
+.start-k .dia{margin-right:6px}
+.start h3{font-size:clamp(21px,2.4vw,28px);font-weight:700;letter-spacing:-.02em;line-height:1.15;margin:0 0 18px;}
+.start-list{list-style:none;margin:0;padding:0;display:grid;gap:10px;}
+.start-list li{position:relative;padding-left:22px;font-size:14px;line-height:1.55;color:var(--ink-2);}
+.start-list li::before{content:'';position:absolute;left:3px;top:.62em;width:6px;height:6px;background:var(--accent);transform:rotate(45deg);}
+.start-list b{color:var(--ink);font-weight:600;}
+.start-r{text-align:center;display:flex;flex-direction:column;align-items:stretch;gap:12px;}
+.start-r .btn{justify-content:center;}
+.start-sub{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-dim);}
+.start-alt{font-size:12.5px;line-height:1.7;color:var(--ink-dim);padding-top:14px;border-top:1px solid var(--line);}
+.start-alt a{color:var(--ink-2);text-decoration:none;border-bottom:1px solid rgba(95,202,189,.45);}
+.start-alt .ng{color:var(--accent);font-family:var(--font-mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase;}
+@media (max-width:820px){.start{grid-template-columns:1fr;gap:24px;padding:26px 20px;}}
+@media (max-width:900px){.hero-cta .btn-go{width:100%;justify-content:center;}.hero-cta .btn-line{width:100%;justify-content:center;}}
+/* ── RESPONSIVE ── */
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:40px;}
+  .arch::after{display:none;}
+  .hiw-grid{grid-template-columns:repeat(3,1fr);}
+  .hiw-step:nth-child(2){border-right:0;}
+  .hiw-step:nth-child(-n+2){border-bottom:1px solid var(--line);}
+}
+@media (max-width:939px){
+  .pricing-grid>.price-card.pc-m1{order:1;}.pricing-grid>.price-card.pc-m6{order:2;}.pricing-grid>.price-card.pc-y1{order:3;}
+}
+@media (max-width:640px){
+  nav{padding:14px 20px;}
+  .nav-links{display:none;}
+  .container{padding:0 20px;}
+  section{padding:84px 0;}
+  .hero{padding:124px 0 70px;}
+  /* mobile hero order (paid X traffic): headline → short checks → CTA → the chart they saw in the ad → proof → full lede (CTA must sit in the first screen) */
+  .hero .hero-grid{gap:0;}
+  .hero .hero-copy{display:contents;}
+  .hero-grid .hero-badge{order:1;justify-self:start;margin-bottom:22px;}
+  .hero-grid h1{order:2;}
+  .hero-grid .hero-checks{order:3;margin-top:20px;gap:6px 16px;}
+  .hero-grid .hero-cta{order:4;margin-top:22px;}
+  .hero-grid .hero-micro{order:5;margin-top:14px;}
+  .hero-grid>.hv-proof{order:6;margin-top:30px;}
+  .hero-grid .hero-proof{order:7;}
+  .hero-grid .hero-quote{order:7;}
+  .hero-grid .hero-disc{order:8;}
+  .hero-grid .lede{order:9;margin-top:24px;}
+  .price-bookend{min-width:100%;}
+  .hiw-grid{grid-template-columns:1fr;}
+  .hiw-step{border-right:0;border-bottom:1px solid var(--line);}
+  .hiw-step:last-child{border-bottom:0;}
+  .oracle-stats{flex-wrap:wrap;}
+  .oracle-stat{flex:1 1 33%;border-bottom:1px solid var(--line);}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;}
+  .dia-g{transition:none;}
+  .urgency-bar .dot{animation:none;}
+}
+
+/* ── LATEST-CALL STATUS BAR (sits above the nav, scrolls away) ── */
+:root{--bar-h:38px;}
+.urgency-bar{position:absolute;top:0;left:0;right:0;z-index:101;height:var(--bar-h);padding:0 20px;
+  flex-wrap:nowrap;white-space:nowrap;overflow:hidden;text-decoration:none;
+  background:linear-gradient(90deg,var(--void) 0%,rgba(95,202,189,.07) 50%,var(--void) 100%),var(--void);}
+.urgency-bar .ub-k{color:var(--ink-faint);}
+.urgency-bar b{color:var(--ink);font-weight:500;}
+.urgency-bar em{font-style:normal;color:var(--accent);}
+.urgency-bar .ub-go{color:var(--ink-2);border-bottom:1px solid var(--line-strong);padding-bottom:1px;transition:color .2s,border-color .2s;}
+.urgency-bar:hover .ub-go{color:var(--accent);border-color:var(--accent);}
+nav{top:var(--bar-h);transition:background .3s,border-color .3s,top .3s;}
+nav.scrolled{top:0;}
+@media (max-width:640px){
+  :root{--bar-h:34px;}
+  .urgency-bar{font-size:10px;letter-spacing:.08em;gap:8px;padding:0 14px;}
+  .urgency-bar .ub-k{display:none;}
+}
+@media (max-width:370px){.urgency-bar .ub-go{display:none;}}
+
+/* ── TRACK RECORD STRIP ── */
+.track{position:relative;z-index:2;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--surface);}
+.track-in{max-width:var(--maxw);margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);}
+.track-i{padding:26px 28px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:6px;}
+.track-i:last-child{border-right:0;}
+.track-i b{font-family:var(--font-display);font-size:clamp(26px,3vw,36px);font-weight:700;letter-spacing:-.03em;color:var(--ink);line-height:1;font-variant-numeric:tabular-nums;}
+.track-i span{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-dim);}
+.track-i:first-child b{color:var(--accent);}
+@media (max-width:760px){.track-in{grid-template-columns:1fr 1fr;}.track-i{padding:20px;}.track-i:nth-child(2){border-right:0;}.track-i:nth-child(-n+2){border-bottom:1px solid var(--line);}}
+
+/* ── WHY ILT COMPARISON ── */
+#why{border-top:1px solid var(--line-soft);}
+.cmp{max-width:980px;margin:0 auto;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--surface);}
+.cmp-row{display:grid;grid-template-columns:170px 1fr 1.25fr;border-bottom:1px solid var(--line);}
+.cmp-row:last-child{border-bottom:0;}
+.cmp-row>div{padding:18px 22px;font-size:14px;line-height:1.55;color:var(--ink-dim);}
+.cmp-row>div:first-child{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-faint);display:flex;align-items:center;}
+.cmp-row>div.cmp-ilt{color:var(--ink-2);background:rgba(95,202,189,.045);border-left:1px solid rgba(95,202,189,.22);}
+.cmp-ilt b{color:var(--ink);font-weight:600;}
+.cmp-head>div{font-family:var(--font-mono)!important;font-size:10.5px!important;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-faint);padding-top:16px;padding-bottom:16px;}
+.cmp-head>div.cmp-ilt{color:var(--accent)!important;}
+.cmp-row:not(.cmp-head)>div:nth-child(2)::before{content:'— ';color:var(--ink-faint);}
+.cmp-row:not(.cmp-head)>div.cmp-ilt::before{content:'◆ ';color:var(--accent);font-size:11px;}
+@media (max-width:640px){
+  .cmp-row{grid-template-columns:1fr 1fr;}
+  .cmp-row>div:first-child{grid-column:1 / -1;padding:14px 16px 0;}
+  .cmp-row>div{padding:8px 16px 14px;font-size:13px;}
+  .cmp-head>div:first-child{display:none;}
+}
+
+/* ── TESTIMONIAL WALL (real screenshots) ── */
+.shead-sub{margin-top:14px;color:var(--ink-dim);font-size:14.5px;}
+.wall{columns:3 300px;column-gap:14px;}
+.wall-tile{break-inside:avoid;margin:0 0 14px;background:#000;border:1px solid var(--line);border-radius:var(--r);padding:10px;transition:border-color .25s,transform .25s;}
+.wall-tile:hover{border-color:var(--line-strong);transform:translateY(-2px);}
+.wall-tile img{width:100%;height:auto;display:block;border-radius:2px;}
+/* featured results: the 3 biggest claims, each backed by its real screenshot */
+.feat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:14px;align-items:start;}
+.feat{margin:0;background:#000;border:1px solid var(--line-strong);border-radius:var(--r);overflow:hidden;position:relative;transition:border-color .25s,transform .25s;}
+.feat::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--accent),transparent);}
+.feat:hover{border-color:rgba(95,202,189,.45);transform:translateY(-2px);}
+.feat-k{display:flex;align-items:center;gap:9px;padding:14px 16px;border-bottom:1px solid var(--line);background:var(--surface);
+  font-family:var(--font-display);font-size:16px;font-weight:700;letter-spacing:-.01em;color:var(--ink);}
+.feat-d{width:6px;height:6px;flex-shrink:0;background:var(--accent);transform:rotate(45deg);}
+.feat img{display:block;width:100%;height:auto;padding:10px;}
+@media (max-width:900px){.feat-grid{grid-template-columns:1fr;max-width:560px;margin-left:auto;margin-right:auto;}}
+.testi-solo{max-width:560px;margin:0 auto 14px;}
+/* wall: every testimonial is visible, no click needed */
+/* cascade: tiles open one after another as they scroll into view (opacity + transform only, GPU-friendly) */
+/* proof: half visible, rest behind button */
+#proof-crypto:not(.open) > .proof-card:nth-child(n+8){display:none;}
+#proof-stocks:not(.open) > .proof-card:nth-child(n+10){display:none;}
+.proof-grid.open > .proof-more{display:none;}
+.proof-more{grid-column:1 / -1;margin-top:4px;}
+.proof-sub{font-family:var(--font-mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-2);margin:0 0 16px;display:flex;align-items:center;gap:12px;}
+.proof-sub::after{content:"";flex:1;height:1px;background:var(--line);}
+#proof-stocks{margin-top:46px;}
+.wall-tile.wt-hide,.proof-card.wt-hide{opacity:0;transform:translateY(20px) scale(.985);border-color:var(--accent);}
+.wall-tile.wt-go,.proof-card.wt-go{transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1),border-color .9s ease;}
+@media (prefers-reduced-motion:reduce){.wall-tile.wt-hide,.proof-card.wt-hide{opacity:1;transform:none;border-color:var(--line);}}
+.wall-more{display:block;margin:6px auto 0;font-family:var(--font-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--ink-2);background:transparent;border:1px solid var(--line-strong);border-radius:var(--r);padding:13px 22px;cursor:pointer;transition:border-color .2s,color .2s;}
+.wall-more:hover{border-color:var(--accent);color:var(--ink);}
+
+/* ── STICKY MOBILE CTA ── */
+.m-cta{display:none;}
+@media (max-width:768px){
+  .m-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:150;flex-direction:column;align-items:stretch;gap:6px;
+    padding:12px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(5,5,6,.92);
+    -webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border-top:1px solid var(--line);
+    transform:translateY(110%);transition:transform .35s cubic-bezier(.2,.7,.2,1);}
+  .m-cta.show{transform:translateY(0);}
+  .m-cta .btn{justify-content:center;padding:14px 18px;}
+  .m-cta-sub{text-align:center;font-family:var(--font-mono);font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-faint);}
+  footer{padding-bottom:110px;}
+}
+
+/* ── PREMIUM POLISH (minor) ── */
+::selection{background:rgba(95,202,189,.28);color:#fff;}
+html{scrollbar-color:#25282d var(--void);}
+:focus-visible{outline:1px solid var(--accent);outline-offset:3px;}
+.price-amount,.pb-price{font-variant-numeric:tabular-nums;}
+.hero-micro a{color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--line-strong);transition:color .2s,border-color .2s;}
+.hero-micro a:hover{color:var(--accent);border-color:var(--accent);}
+/* primary buttons: subtle teal light sweep on hover */
+.btn,.nav-cta,.price-card.featured .btn-plan{position:relative;overflow:hidden;}
+.btn::after,.nav-cta::after,.price-card.featured .btn-plan::after{content:'';position:absolute;top:0;left:-70%;width:45%;height:100%;
+  background:linear-gradient(100deg,transparent,rgba(95,202,189,.38),transparent);transform:skewX(-20deg);
+  transition:left .7s cubic-bezier(.2,.7,.2,1);pointer-events:none;}
+.btn:hover::after,.nav-cta:hover::after,.price-card.featured .btn-plan:hover::after{left:125%;}
+/* featured plan: glowing edge instead of a flat line */
+.price-card.featured{box-shadow:0 0 0 1px rgba(95,202,189,.16),0 34px 90px -36px rgba(95,202,189,.32);}
+.price-card.featured::before{height:2px;background:linear-gradient(90deg,transparent,var(--accent) 30%,var(--accent) 70%,transparent);}
+@media (prefers-reduced-motion:reduce){.btn::after,.nav-cta::after,.price-card.featured .btn-plan::after{display:none;}}
+
+/* ════ HIGH-TECH FX LAYER (subtle) ════ */
+@property --ang{syntax:'<angle>';inherits:false;initial-value:0deg;}
+/* 1 · aurora behind the hero */
+.hero{isolation:isolate;}
+.hero::before{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(38% 46% at 72% 38%,rgba(95,202,189,.10),transparent 70%),
+    radial-gradient(30% 40% at 18% 70%,rgba(217,106,147,.06),transparent 70%);
+  animation:aurora 22s ease-in-out infinite alternate;will-change:transform;}
+@keyframes aurora{0%{transform:translate3d(0,0,0) scale(1);}50%{transform:translate3d(-3%,2%,0) scale(1.06);}100%{transform:translate3d(2%,-2%,0) scale(1.02);}}
+/* 2 · cursor spotlight in the hero (desktop) */
+.hero::after{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:0;transition:opacity .5s;
+  background:radial-gradient(620px circle at var(--hx,50%) var(--hy,40%),rgba(95,202,189,.10),transparent 60%);}
+.hero.lit::after{opacity:1;}
+/* 3 · neon beam travelling around the hero chart frame
+   SVG stroke = constant speed on every edge, own GPU layer (no repaint of the chart).
+   Colour is fixed in space: theme ice-teal at the bottom → theme ember at the top. */
+.hv-proof{position:relative;overflow:visible;
+  box-shadow:0 40px 90px rgba(0,0,0,.6);}
+.hv-proof .frame{overflow:hidden;border-radius:var(--r) var(--r) 0 0;}
+.hv-neon{display:none!important;}
+.hv-neon{position:absolute;inset:-1px;width:calc(100% + 2px);height:calc(100% + 2px);
+  overflow:visible;pointer-events:none;z-index:3;will-change:transform;transform:translateZ(0);}
+.hv-neon rect{fill:none;vector-effect:non-scaling-stroke;}
+.hv-neon .n-base{display:none;}
+.hv-neon .n-glow{stroke:url(#neonGrad);stroke-width:22;opacity:.13;stroke-linecap:round;}
+.hv-neon .n-glow2{stroke:url(#neonGrad);stroke-width:9;opacity:.34;stroke-linecap:round;}
+.hv-neon .n-tail{stroke:url(#neonGrad);stroke-width:2;opacity:.7;stroke-linecap:round;}
+.hv-neon .n-head{stroke:url(#neonGrad);stroke-width:3;opacity:1;stroke-linecap:round;}
+.hv-neon .n-core{stroke:url(#neonHot);stroke-width:1.4;opacity:1;stroke-linecap:round;}
+.hv-neon:not(.ready) .n-glow,.hv-neon:not(.ready) .n-glow2,.hv-neon:not(.ready) .n-tail,.hv-neon:not(.ready) .n-head,.hv-neon:not(.ready) .n-core{opacity:0;}
+/* 4 · edge light that follows the cursor on cards */
+.fx{position:relative;}
+.fx::after{content:'';position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;z-index:2;opacity:0;transition:opacity .35s;
+  background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(95,202,189,.75),rgba(95,202,189,.12) 45%,transparent 70%);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;
+          mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);}
+.fx.on::after{opacity:1;}
+.fx.on{background-image:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(95,202,189,.055),transparent 60%);}
+/* 6 · scan line on the track strip + lit nav edge */
+.track{overflow:hidden;}
+.track::after{content:'';position:absolute;top:-1px;left:0;height:1px;width:28%;pointer-events:none;
+  background:linear-gradient(90deg,transparent,rgba(95,202,189,.9),transparent);animation:scan 6.5s cubic-bezier(.45,0,.2,1) infinite;}
+@keyframes scan{0%{transform:translateX(-110%);}60%,100%{transform:translateX(420%);}}
+nav::after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:1px;pointer-events:none;opacity:0;transition:opacity .4s;
+  background:linear-gradient(90deg,transparent,rgba(95,202,189,.45) 50%,transparent);}
+nav.scrolled::after{opacity:1;}
+@media (hover:none){.hero::after,.fx::after{display:none;}.fx.on{background-image:none;}}
+@media (prefers-reduced-motion:reduce){.hero::before,.track::after{animation:none!important;}.hv-neon .n-base{display:inline;stroke:url(#neonGrad);stroke-width:1.2;opacity:.8;}}
+
+
+
+/* link from a proof to its post on X */
+.proof-tags{display:inline-flex;align-items:center;gap:10px;flex-shrink:0;}
+.proof-x{font-family:var(--font-mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);text-decoration:none;
+  border-bottom:1px solid rgba(95,202,189,.35);white-space:nowrap;}
+.proof-x:hover{border-color:var(--accent);}
+.lightbox-x{display:inline-block;margin-top:8px;font-family:var(--font-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--accent);text-decoration:none;border:1px solid rgba(95,202,189,.4);border-radius:3px;padding:6px 12px;}
+.lightbox-x:hover{border-color:var(--accent);color:var(--ink);}
+/* ── Chat quick contact (looks like a chat, arrives as an email) ── */
+.faq-more{text-align:center;margin-top:26px;font-size:14px;color:var(--ink-dim);}
+.faq-more a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(95,202,189,.35);}
+.faq-more a:hover{border-color:var(--accent);}
+.chat-fab{position:fixed;right:22px;bottom:22px;z-index:140;display:inline-flex;align-items:center;gap:9px;cursor:pointer;
+  padding:11px 16px 11px 13px;border-radius:30px;text-decoration:none;
+  background:rgba(12,13,16,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+  border:1px solid var(--line-strong);color:var(--ink-2);font-family:var(--font-mono);font-size:11px;letter-spacing:.06em;
+  box-shadow:0 14px 40px rgba(0,0,0,.5);opacity:0;transform:translateY(12px);pointer-events:none;
+  transition:opacity .3s,transform .3s,border-color .2s,color .2s;}
+.chat-fab svg{color:var(--accent);flex-shrink:0;}
+.chat-fab b{color:var(--ink);font-weight:500;}
+.chat-fab.show{opacity:1;transform:none;pointer-events:auto;}
+.chat-fab:hover,.chat-fab[aria-expanded="true"]{border-color:var(--accent);color:var(--ink);}
+body.co-lock .chat-fab,body.co-lock .chat{opacity:0;pointer-events:none;}
+.chat{position:fixed;right:22px;bottom:80px;z-index:1100;width:340px;max-width:calc(100vw - 28px);
+  background:var(--surface);border:1px solid var(--line-strong);border-radius:10px;overflow:hidden;
+  box-shadow:0 30px 90px rgba(0,0,0,.65),0 0 0 1px rgba(95,202,189,.06);
+  opacity:0;transform:translateY(12px) scale(.98);transform-origin:bottom right;transition:opacity .22s ease,transform .22s cubic-bezier(.2,.7,.2,1);}
+.chat[hidden]{display:none;}
+.chat.open{opacity:1;transform:none;}
+.chat::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--accent),transparent);}
+.chat-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 14px 12px 16px;border-bottom:1px solid var(--line);}
+.chat-id{display:flex;align-items:center;gap:11px;}
+.chat-av{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--accent);
+  background:rgba(95,202,189,.08);border:1px solid rgba(95,202,189,.35);}
+.chat-id b{display:block;color:var(--ink);font-size:14px;font-weight:700;}
+.chat-id small{display:flex;align-items:center;gap:6px;margin-top:2px;font-family:var(--font-mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-dim);}
+.chat-dot{width:6px;height:6px;border-radius:50%;background:var(--accent);box-shadow:0 0 8px var(--accent);}
+.chat-x{width:30px;height:30px;border:1px solid var(--line);border-radius:var(--r);background:transparent;color:var(--ink-dim);font-size:13px;cursor:pointer;}
+.chat-x:hover{color:var(--ink);border-color:var(--line-strong);}
+.chat-body{padding:16px 16px 4px;display:flex;flex-direction:column;gap:10px;max-height:240px;overflow:auto;}
+.chat-msg{align-self:flex-start;max-width:88%;padding:10px 13px;border-radius:12px 12px 12px 3px;background:var(--surface-3);
+  border:1px solid var(--line);color:var(--ink-2);font-size:13.5px;line-height:1.5;}
+.chat-msg.me{align-self:flex-end;border-radius:12px 12px 3px 12px;background:rgba(95,202,189,.1);border-color:rgba(95,202,189,.3);color:var(--ink);white-space:pre-wrap;word-break:break-word;}
+.chat-msg b{color:var(--ink);}
+.chat-msg a{color:var(--accent);}
+.chat-form{padding:10px 16px 16px;display:flex;flex-direction:column;gap:8px;}
+.chat-form[hidden]{display:none;}
+.chat-form textarea,.chat-form input{width:100%;background:var(--surface-2);border:1px solid var(--line-strong);border-radius:var(--r);
+  color:var(--ink);font:inherit;font-size:14px;padding:10px 12px;resize:none;outline:none;transition:border-color .2s;}
+.chat-form textarea:focus,.chat-form input:focus{border-color:var(--accent);}
+.chat-form [aria-invalid="true"]{border-color:#d96a93;}
+.chat-hp{position:absolute!important;left:-9999px!important;width:1px!important;height:1px!important;opacity:0!important;}
+.chat-err{min-height:0;font-size:12.5px;color:#d96a93;line-height:1.45;}
+.chat-err:empty{display:none;}
+.chat-err a{color:var(--accent);}
+.chat-send{margin-top:2px;padding:11px 14px;border:0;border-radius:var(--r);background:var(--ink);color:var(--void,#050506);cursor:pointer;
+  font-family:var(--font-mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:500;transition:opacity .2s;}
+.chat-send:disabled{opacity:.55;cursor:default;}
+.chat-note{font-family:var(--font-mono);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-faint);text-align:center;}
+@media (max-width:768px){
+  .chat-fab{right:14px;bottom:calc(98px + env(safe-area-inset-bottom));padding:12px;border-radius:50%;}
+  .chat-fab span{display:none;}
+  .chat-fab svg{width:19px;height:19px;}
+  .chat{left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));width:auto;max-width:none;}
+  .chat-form textarea,.chat-form input{font-size:16px;}
+}
+@media (prefers-reduced-motion:reduce){.chat-fab,.chat{transition:none;}}
+/* ════ ON-SITE CHECKOUT (Stripe Elements, same design, no redirect) ════ */
+.co{position:fixed;inset:0;z-index:1200;display:flex;align-items:center;justify-content:center;padding:24px;}
+.co[hidden]{display:none;}
+.co-bg{position:absolute;inset:0;background:rgba(5,5,6,.82);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);opacity:0;transition:opacity .25s;}
+.co.open .co-bg{opacity:1;}
+.co-panel{position:relative;width:100%;max-width:460px;max-height:calc(100vh - 48px);overflow:auto;overscroll-behavior:contain;
+  background:var(--surface);border:1px solid var(--line-strong);border-radius:6px;padding:28px 28px 22px;
+  box-shadow:0 40px 120px rgba(0,0,0,.7),0 0 0 1px rgba(95,202,189,.06);
+  opacity:0;transform:translateY(14px) scale(.985);transition:opacity .28s ease,transform .28s cubic-bezier(.2,.7,.2,1);}
+.co.open .co-panel{opacity:1;transform:none;}
+.co-panel::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--accent),transparent);}
+.co-x{position:absolute;top:14px;right:14px;width:34px;height:34px;border:1px solid var(--line);border-radius:var(--r);background:transparent;
+  color:var(--ink-dim);font-size:15px;cursor:pointer;transition:color .2s,border-color .2s;}
+.co-x:hover{color:var(--ink);border-color:var(--line-strong);}
+.co-k{font-family:var(--font-mono);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-faint);display:flex;align-items:center;gap:8px;}
+.co-k::before{content:'';width:6px;height:6px;background:var(--accent);transform:rotate(45deg);}
+.co-plan{margin:14px 0 4px;display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;}
+.co-plan b{font-family:var(--font-display);font-size:22px;font-weight:700;letter-spacing:-.02em;color:var(--ink);}
+.co-change{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-dim);text-decoration:none;border-bottom:1px solid var(--line-strong);}
+.co-change:hover{color:var(--accent);border-color:var(--accent);}
+.co-sub{font-size:13.5px;color:var(--ink-2);}
+.co-steps{display:flex;gap:18px;margin:20px 0 18px;padding-bottom:14px;border-bottom:1px solid var(--line);font-family:var(--font-mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-faint);}
+.co-steps span{display:inline-flex;align-items:center;gap:7px;}
+.co-steps i{font-style:normal;width:18px;height:18px;border-radius:50%;border:1px solid var(--line-strong);display:inline-flex;align-items:center;justify-content:center;font-size:9.5px;letter-spacing:0;}
+.co-steps .on{color:var(--ink);} .co-steps .on i{background:var(--accent);border-color:var(--accent);color:var(--void);}
+.co-steps .done i{border-color:var(--accent);color:var(--accent);}
+.co-f{display:block;margin-bottom:14px;}
+.co-f span{display:block;font-family:var(--font-mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-dim);margin-bottom:7px;}
+.co-f input{width:100%;font-family:var(--font-body);font-size:15px;color:var(--ink);background:var(--bg);border:1px solid rgba(255,255,255,.12);
+  border-radius:var(--r);padding:12px 13px;outline:none;transition:border-color .2s,box-shadow .2s;}
+.co-f input:focus{border-color:var(--accent);box-shadow:0 0 0 1px rgba(95,202,189,.35);}
+.co-f input[aria-invalid="true"]{border-color:var(--ember);}
+.co-f small{display:block;margin-top:7px;font-size:12px;color:var(--ink-faint);line-height:1.5;}
+.co-note{margin:2px 0 14px;font-size:12px;line-height:1.5;color:var(--ink-faint);}
+.co-fine{margin:10px 0 0;text-align:center;font-size:11px;line-height:1.4;color:var(--ink-faint);}
+.co-note[hidden]{display:none;}
+.co-f[hidden]{display:none;}
+.co-addu{display:block;width:100%;text-align:left;background:none;border:0;padding:2px 0 16px;margin:-4px 0 0;color:var(--accent);font-family:var(--font-mono);font-size:11px;letter-spacing:.06em;cursor:pointer;}
+.co-addu[hidden]{display:none;}
+.co-opt{font-style:normal;font-family:var(--font-mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);margin-left:6px;}
+.co-btn{width:100%;justify-content:center;margin-top:6px;padding:15px 20px;}
+.co-btn[disabled]{opacity:.55;cursor:not-allowed;transform:none!important;}
+.co-who{display:flex;align-items:center;justify-content:space-between;gap:10px;font-family:var(--font-mono);font-size:11px;color:var(--ink-dim);
+  border:1px solid var(--line);border-radius:var(--r);padding:10px 12px;margin-bottom:16px;}
+.co-who b{color:var(--ink-2);font-weight:500;}
+.co-who button{background:none;border:0;color:var(--accent);font-family:var(--font-mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;}
+.co-or{display:flex;align-items:center;gap:12px;margin:14px 0;font-family:var(--font-mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-faint);}
+.co-or::before,.co-or::after{content:'';flex:1;height:1px;background:var(--line);}
+.co-or[hidden]{display:none;}
+.co-sk{height:46px;border-radius:var(--r);background:linear-gradient(90deg,var(--surface-2),var(--surface-3),var(--surface-2));background-size:200% 100%;animation:cosk 1.2s linear infinite;margin-bottom:10px;}
+@keyframes cosk{to{background-position:-200% 0;}}
+.co-total{display:flex;justify-content:space-between;align-items:baseline;margin:18px 0 4px;padding-top:14px;border-top:1px solid var(--line);
+  font-family:var(--font-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-dim);}
+.co-total b{font-family:var(--font-display);font-size:20px;letter-spacing:-.02em;color:var(--ink);text-transform:none;}
+.co-then{font-size:12px;color:var(--ink-faint);text-align:right;margin-bottom:6px;}
+.co-err{color:var(--ember);font-size:13px;margin-top:10px;min-height:1px;}
+.co-promo{margin:12px 0 0;font-size:12px;}
+.co-promo[hidden],.co-promo-form[hidden],.co-promo-toggle[hidden]{display:none;}
+.co-promo-toggle{background:none;border:0;padding:0;color:var(--ink-faint);font:inherit;text-decoration:underline;cursor:pointer;}
+.co-promo-toggle:hover{color:var(--ink-2);}
+.co-promo-form{display:flex;gap:8px;margin-top:8px;}
+.co-promo-form input{flex:1;min-width:0;padding:10px 12px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);color:var(--ink);font-family:var(--font-mono);font-size:16px;letter-spacing:.06em;text-transform:uppercase;}
+.co-promo-form button{padding:10px 14px;background:none;border:1px solid var(--line);border-radius:var(--r);color:var(--ink-2);font-family:var(--font-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;}
+.co-promo-msg{margin-top:6px;min-height:1px;color:var(--ink-dim);}
+.co-promo-msg.ok{color:var(--accent);}
+.co-promo-msg.bad{color:var(--ember);}
+.co-proof{margin:12px 0 12px;padding:10px 12px;border-left:2px solid var(--accent);background:var(--surface);font-size:13px;line-height:1.5;color:var(--ink-2);}
+.co-proof q{quotes:none;font-weight:500;}
+.co-proof span{display:block;margin-top:3px;font-family:var(--font-mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);}
+.co-why{margin:12px 0 0;text-align:center;font-size:11.5px;line-height:1.6;color:var(--ink-dim);}
+.co-why[hidden]{display:none;}
+.co-trust{margin-top:16px;text-align:center;font-family:var(--font-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-faint);}
+.co-trust b{color:var(--ink-dim);font-weight:500;}
+body.co-lock{overflow:hidden;}
+body.co-lock .m-cta{transform:translateY(110%)!important;}
+@media (max-width:640px){
+  .co{padding:0;align-items:flex-end;}
+  .co-panel{max-width:none;max-height:94vh;border-radius:12px 12px 0 0;padding:24px 20px calc(18px + env(safe-area-inset-bottom));transform:translateY(40px);}
+}
+@media (prefers-reduced-motion:reduce){.co-panel,.co-bg{transition:none;}.co-sk{animation:none;}}
+/* ════ COMPLIANCE LAYER (ad landing page) ════ */
+/* top disclaimer bar (replaces the "latest call" bar) */
+.urgency-bar.disc-bar{cursor:default;}
+.urgency-bar.disc-bar .dot{background:var(--accent);animation:none;box-shadow:none;}
+@media (max-width:640px){.urgency-bar.disc-bar .ub-mid{display:none;}.urgency-bar.disc-bar{letter-spacing:.05em;}}
+/* disclaimer box — hero + pricing + final CTA */
+.risk-note{margin-top:22px;max-width:520px;border:1px solid var(--line-strong);border-left:2px solid var(--accent);
+  background:var(--surface);border-radius:var(--r);padding:13px 16px;font-size:12.5px;line-height:1.6;color:var(--ink-2);}
+.risk-note b{color:var(--ink);font-weight:600;}
+.risk-note.center{margin:30px auto 0;max-width:720px;text-align:left;}
+/* features grid (replaces the public-call gallery) */
+#features{border-top:1px solid var(--line-soft);}
+.ft-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:900px;margin:0 auto;}
+.ft-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:30px 28px 32px;position:relative;transition:border-color .25s,transform .25s;}
+.ft-card:hover{border-color:var(--line-strong);transform:translateY(-2px);}
+.ft-card::before{content:'';position:absolute;top:0;left:28px;width:30px;height:1px;background:var(--accent);}
+.ft-k{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-faint);}
+.ft-card h3{font-size:17px;font-weight:700;letter-spacing:-.01em;margin:12px 0 10px;}
+.ft-card p{font-size:13.5px;color:var(--ink-dim);line-height:1.7;}
+.ft-card p b{color:var(--ink-2);font-weight:600;}
+.ft-note{text-align:center;font-family:var(--font-mono);font-size:11px;letter-spacing:.04em;color:var(--ink-faint);margin-top:26px;}
+#features{border-top:1px solid var(--line-soft);padding:88px 0;}
+#features .shead{margin-bottom:40px;}
+.inc{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;max-width:960px;margin:0 auto;align-items:start;}
+.inc-list{list-style:none;margin:0;padding:0;}
+.inc-list li{padding:17px 0;border-bottom:1px solid var(--line);}
+.inc-list li:first-child{padding-top:2px;}
+.inc-list li:last-child{border-bottom:0;}
+.inc-list h3{font-size:15.5px;font-weight:700;letter-spacing:-.01em;margin:0 0 5px;display:flex;align-items:center;gap:10px;}
+.inc-list h3::before{content:'';width:6px;height:6px;flex-shrink:0;background:var(--accent);transform:rotate(45deg);}
+.inc-list p{font-size:13px;color:var(--ink-dim);line-height:1.6;padding-left:16px;}
+.inc-list p b,.inc-steps b{color:var(--ink-2);font-weight:600;}
+.inc-steps{border:1px solid var(--line);border-radius:var(--r);background:var(--surface);padding:22px 22px 10px;}
+.inc-h{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:6px;}
+.inc-steps .st{display:grid;grid-template-columns:30px 1fr;gap:6px;padding:13px 0;border-top:1px solid var(--line);font-size:13px;color:var(--ink-dim);line-height:1.6;}
+.inc-steps .st:first-of-type{margin-top:10px;}
+.inc-steps .st span{font-family:var(--font-mono);font-size:11px;letter-spacing:.1em;color:var(--accent);padding-top:2px;}
+@media (max-width:820px){.inc{grid-template-columns:1fr;gap:28px;}}
+@media (max-width:640px){#features{padding:60px 0;}}
+
+@media (max-width:640px){.ft-grid{grid-template-columns:1fr;}}
+/* ════ CONVERSION LAYER (Nov 2026) — persuasive, still ad-policy safe ════ */
+.hero-disc{margin-top:14px;font-size:11.5px;line-height:1.55;color:var(--ink-faint);max-width:520px;}
+.hero-disc.center{margin:18px auto 0;text-align:center;}
+#dashboard{border-top:1px solid var(--line-soft);}
+.dash-shots{max-width:1100px;margin:0 auto;display:flex;flex-direction:column;gap:14px;}
+.dash-zoom{max-width:760px;width:100%;margin:0 auto;}
+.dash-note{text-align:center;font-size:11.5px;color:var(--ink-faint);margin-top:2px;}
+.db-grid{max-width:760px;margin:0 auto;}
+.db-cta{text-align:center;}
+.db-shot{background:#000;border:1px solid var(--line);border-radius:var(--r);padding:10px;position:relative;}
+.db-shot img{width:100%;height:auto;display:block;border-radius:2px;}
+.hv-proof img{height:auto;}
+.db-shot figcaption{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.04em;color:var(--ink-faint);margin-top:10px;text-align:center;}
+.db-list{list-style:none;display:flex;flex-direction:column;gap:18px;}
+.db-list li{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;}
+.db-key{font-family:var(--font-mono);font-size:11px;letter-spacing:.06em;padding:6px 9px;border-radius:3px;white-space:nowrap;border:1px solid var(--line-strong);color:var(--ink-2);background:var(--surface);}
+.db-key.up{background:rgba(95,202,189,.16);border-color:rgba(95,202,189,.45);color:var(--accent);}
+.db-key.dn{background:rgba(217,106,147,.16);border-color:rgba(217,106,147,.45);color:var(--ember);}
+.db-list b{display:block;color:var(--ink);font-size:15px;font-weight:700;margin-bottom:3px;}
+.db-list p{font-size:13.5px;color:var(--ink-dim);line-height:1.65;}
+.db-cta{margin-top:28px;}
+@media (max-width:900px){.db-grid{grid-template-columns:1fr;gap:30px;}}
+.near-proof{margin:16px 0 0;padding:12px 14px;border:1px solid var(--line);border-left:2px solid var(--accent);border-radius:var(--r);background:rgba(95,202,189,.04);text-align:left;}
+.near-proof q{display:block;font-size:13px;line-height:1.55;color:var(--ink-2);quotes:none;}
+.near-proof .np-by{display:block;margin-top:6px;font-family:var(--font-mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-faint);}
+.near-proof .np-by a{color:var(--accent);text-decoration:none;}
+.near-trust{margin-top:10px;text-align:center;font-family:var(--font-mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-dim);}
+.final-cta .near-proof{max-width:520px;margin:26px auto 0;}
+.guar{display:inline-flex;align-items:center;gap:6px;margin-top:10px;font-family:var(--font-mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);border:1px solid rgba(95,202,189,.35);background:rgba(95,202,189,.06);padding:4px 9px;border-radius:3px;}
+.kit{max-width:900px;margin:0 auto 34px;border:1px solid var(--line-strong);border-radius:var(--r);background:var(--surface);padding:24px 26px;}
+.kit-h{font-family:var(--font-mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);margin-bottom:16px;}
+.kit-h .dia{color:var(--accent);}
+.kit-list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 28px;}
+.kit-list li{display:flex;flex-direction:column;gap:2px;padding-left:16px;position:relative;}
+.kit-list li::before{content:'◆';position:absolute;left:0;top:2px;font-size:9px;color:var(--accent);}
+.kit-list b{color:var(--ink);font-size:14.5px;font-weight:700;}
+.kit-list span{color:var(--ink-dim);font-size:13px;line-height:1.55;}
+@media (max-width:700px){.kit-list{grid-template-columns:1fr;}}
+.gal-note{text-align:center;font-family:var(--font-mono);font-size:10.5px;color:var(--ink-faint);max-width:720px;margin:34px auto 0;line-height:1.7;letter-spacing:.02em;}
+/* ── Premium pass: product-window chrome, spec numerals, calmer hero ── */
+body{counter-reset:sec}
+.shead .eyebrow.centered{counter-increment:sec}
+.shead .eyebrow.centered::before{content:counter(sec,decimal-leading-zero) " /";width:auto;height:auto;background:none;color:var(--accent);letter-spacing:.2em;white-space:nowrap}
+.hero-cta{margin-top:34px}
+.hero-quote{margin-top:28px;max-width:470px;padding:2px 0 2px 16px;background:transparent;border:0;border-left:1px solid var(--line-strong);border-radius:0}
+.hero-quote q{font-size:14.5px;font-weight:400;color:var(--ink-2)}
+.hv-proof{border-color:rgba(255,255,255,.10);box-shadow:0 0 0 1px rgba(95,202,189,.06),0 40px 90px rgba(0,0,0,.6),0 0 140px rgba(95,202,189,.07)}
+.hv-bar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:14px;height:38px;padding:0 16px;background:linear-gradient(180deg,#0e1014,#0a0b0e);border-bottom:1px solid var(--line);font-family:var(--font-mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-dim)}
+.hv-dots{display:flex;gap:6px}
+.hv-dots i{width:8px;height:8px;border-radius:50%;border:1px solid var(--line-strong)}
+.hv-t{color:var(--ink-2);white-space:nowrap}
+.hv-st{justify-self:end;display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.hv-st::before{content:'';width:6px;height:6px;background:var(--accent);transform:rotate(45deg)}
+.track-in{grid-template-columns:repeat(6,1fr);counter-reset:ti}
+.track-i{position:relative;padding:26px 20px}
+.track-i::before{counter-increment:ti;content:counter(ti,decimal-leading-zero);position:absolute;top:12px;right:14px;font-family:var(--font-mono);font-size:9px;letter-spacing:.14em;color:var(--ink-faint)}
+.track-i b{font-size:clamp(22px,2.4vw,30px)}
+@media (max-width:1000px){
+  .track-in{grid-template-columns:repeat(3,1fr)}
+  .track-i{border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .track-i:nth-child(3n){border-right:0}
+  .track-i:nth-child(n+4){border-bottom:0}
+}
+@media (max-width:760px){
+  .track-in{grid-template-columns:1fr 1fr}
+  .track-i{padding:20px 18px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .track-i:nth-child(even){border-right:0}
+  .track-i:nth-child(n+5){border-bottom:0}
+  .hv-bar{grid-template-columns:auto 1fr;padding:0 12px}
+  .hv-t{display:none}
+  .hv-st{justify-self:end}
+}
+
+/* ── CLARITY PASS (Dec 2026): stronger slogan, explainer, market tabs, lighter page ── */
+[hidden]{display:none!important}
+section{padding:104px 0}
+.hero{padding:150px 0 84px}
+.hero h1 .turn{background:linear-gradient(95deg,#f3f5f7 0%,#bfe9e2 45%,#5fcabd 100%);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:800;padding-bottom:.08em}
+.hero h1 .kw{color:var(--ink-dim)}
+.section-title .q,.final-cta h2 .q{color:#8b929b}
+.lede{font-size:17px}
+#how{border-bottom:1px solid var(--line-soft);background:linear-gradient(180deg,var(--void),var(--bg))}
+#how .shead{margin-bottom:34px}
+.hr-panel{border:1px solid var(--line);border-radius:8px;background:radial-gradient(60% 90% at 51% 34%,rgba(95,202,189,.07),transparent 70%),var(--surface);overflow:hidden}
+.hr-svg{display:block;width:100%;height:auto;padding:26px 0 6px}
+.hr-svg path{fill:none;vector-effect:non-scaling-stroke}
+.hr-line{stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round}
+.hr-env{stroke:rgba(255,255,255,.17);stroke-width:1;stroke-dasharray:3 6}
+.hr-alt{stroke:rgba(217,106,147,.55);stroke-width:1.5;stroke-dasharray:4 6}
+.hr-svg path.hr-dia{fill:#5fcabd;stroke:#eafffb;stroke-width:1.2}
+.hr-dia,.hr-halo{transform-box:fill-box;transform-origin:center}
+.hr-panel.visible .hr-line{stroke-dasharray:1;animation:hrDraw 2.6s cubic-bezier(.45,.05,.3,1) both}
+.hr-panel.visible .hr-dia,.hr-panel.visible .hr-halo{animation:hrPop .6s cubic-bezier(.2,1.5,.4,1) 1.15s both}
+.hr-panel.visible .hr-alt{animation:hrFade .8s ease 2.1s both}
+@keyframes hrDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes hrPop{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:none}}
+@keyframes hrFade{from{opacity:0}to{opacity:1}}
+.hr-steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.hr-steps li{padding:26px 28px 28px;border-right:1px solid var(--line)}
+.hr-steps li:last-child{border-right:0}
+.hr-n{display:inline-flex;width:26px;height:26px;align-items:center;justify-content:center;border:1px solid rgba(95,202,189,.5);border-radius:50%;font-family:var(--font-mono);font-size:12px;color:var(--accent)}
+.hr-steps h3{font-size:19px;margin:14px 0 8px}
+.hr-steps p{font-size:15px;line-height:1.6;color:var(--ink-2)}
+.hr-note{padding:12px 28px 14px;border-top:1px solid var(--line);font-size:12px;color:var(--ink-faint)}
+#proof .shead{margin-bottom:26px}
+#proof .shead-sub{font-size:17px;color:var(--ink-2)}
+.proof-tabs{margin-bottom:30px}
+.proof-tab{font-family:var(--font-body);font-size:14.5px;font-weight:500;letter-spacing:0;text-transform:none;color:var(--ink-2);padding:10px 18px;min-height:44px;border-color:var(--line-strong)}
+.proof-tab i{font-style:normal;font-family:var(--font-mono);font-size:11px;color:var(--ink-faint);margin-left:4px}
+.proof-tab.active{background:var(--ink);color:var(--void);border-color:var(--ink)}
+.proof-tab.active i{color:#4a5058}
+.proof-tab:focus-visible,.wall-more:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.proof-grid > .proof-card:nth-child(n){grid-column:auto;justify-self:stretch;width:auto}
+.proof-grid > .proof-card:nth-child(n) img{height:clamp(300px,27vw,430px)}
+.proof-grid > .proof-card.wide:nth-child(n){grid-column:1 / -1}
+.proof-grid > .proof-card.wide:nth-child(n) img{height:clamp(400px,44vw,660px)}
+.proof-grid > .proof-card.last:nth-child(n){grid-column:1 / -1;justify-self:center;width:calc(50% - 11px)}
+.proof-fine{text-align:center;margin-top:22px;font-size:12.5px;color:var(--ink-faint)}
+.proof-card-label{font-size:12px}
+.wall:not(.wall-open) .wall-tile:nth-child(n+10){display:none}
+.offer-chips li{font-size:11.5px;letter-spacing:.04em}
+.offer-alt{font-size:14px}
+.track-i span{font-size:11px;letter-spacing:.06em}
+.price-billing{font-size:12px}
+.near-trust{font-size:12px!important;letter-spacing:.02em!important;text-transform:none!important}
+.btn-plan{font-size:12.5px}
+.start-list li{font-size:15px}
+.start-sub{font-size:11.5px;letter-spacing:.04em}
+.more-plans summary{font-size:12px;color:var(--ink-2)}
+.pq{margin:56px auto 26px}
+/* three plans at every width: fewer choices, bigger text */
+@media (min-width:1200px){
+  .pricing-grid>.price-card.pc-extra{display:none}
+  .more-plans{display:block}
+  @supports (grid-template-rows:subgrid){
+    .pricing-grid{grid-template-columns:repeat(3,minmax(0,1fr));max-width:1060px;column-gap:16px}
+    .pricing-grid>.price-card.pc-extra{display:none}
+    .pricing-grid>.price-card{padding:32px 28px}
+    .pricing-grid>.price-card>.price-amount{font-size:50px}
+    .pricing-grid>.price-card>.price-billing,.pricing-grid>.price-card>.near-trust{font-size:12.5px}
+    .pricing-grid>.price-card .btn-plan{font-size:12.5px;padding:15px 8px}
+  }
+}
+@media (min-width:940px){.pricing-grid>.pc-m1{order:1}.pricing-grid>.pc-m6{order:2}.pricing-grid>.pc-y1{order:3}}
+.price-card.featured{border-color:rgba(95,202,189,.5);box-shadow:0 0 60px rgba(95,202,189,.08)}
+@media (max-width:1000px){
+  .proof-grid > .proof-card:nth-child(n),.proof-grid > .proof-card.wide:nth-child(n),.proof-grid > .proof-card.last:nth-child(n){width:auto;grid-column:auto;justify-self:stretch}
+  .proof-grid > .proof-card:nth-child(n) img,.proof-grid > .proof-card.wide:nth-child(n) img{height:auto;min-height:0}
+}
+@media (max-width:900px){.nav-links{gap:18px}}
+@media (max-width:760px){
+  .hr-steps{grid-template-columns:1fr}
+  .hr-steps li{border-right:0;border-bottom:1px solid var(--line);padding:20px;display:grid;grid-template-columns:26px 1fr;column-gap:14px}
+  .hr-steps li:last-child{border-bottom:0}
+  .hr-steps h3{margin:1px 0 6px;font-size:18px}
+  .hr-steps p{grid-column:2}
+  .hr-note{padding:12px 20px 14px}
+  .hr-svg{width:124%;margin-left:-14%}
+}
+@media (max-width:640px){
+  section{padding:68px 0}
+  .hero{padding:124px 0 52px}
+  .hero-badge{margin-bottom:20px}
+  .hero .lede{margin-top:18px;line-height:1.6}
+  .hero-cta{margin-top:24px}
+  .urgency-bar .ub-d{display:none}
+  .wall:not(.wall-open) .wall-tile:nth-child(n+6){display:none}
+  .proof-tabs{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;margin:0 -10px 22px;padding:2px 10px 6px;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+  .proof-tabs::-webkit-scrollbar{display:none}
+  .proof-tab{flex:0 0 auto}
+  .proof-card-label{flex-direction:column;align-items:flex-start!important;gap:9px}
+}
+@media (prefers-reduced-motion:reduce){.hr-line,.hr-dia,.hr-halo,.hr-alt{animation:none!important}}
+
+/* ── /lp2 only ── */
+.kit-line{max-width:760px;margin:0 auto 34px;text-align:center;font-family:var(--font-mono);font-size:12px;letter-spacing:.04em;color:var(--ink-dim);line-height:1.7}
+.kit-line .dia{color:var(--accent);margin-right:6px}
+.hero h1 .kw{display:block;margin-top:10px;font-size:clamp(15px,1.5vw,19px);font-weight:600;letter-spacing:-.01em;line-height:1.3}
+.urgency-bar.disc-bar .ub-k{color:var(--accent)}
+.testi-disc,.hv-proof figcaption .cap-fine{color:var(--ink-dim)}
+.inc-list h3{font-size:17px}.inc-list p,.inc-steps .st{font-size:14.5px}
+.near-trust{line-height:1.6}
+@media (max-width:640px){
+  .hero-grid .lede{order:3;margin-top:16px}
+  .hero-grid .hero-cta{order:4;margin-top:22px}
+  .hero-grid .offer-chips{order:5}
+  .hero-grid>.hv-proof{order:6;margin-top:26px}
+  .hero-grid .offer-alt{order:7;margin-top:20px}
+  .hero-grid .hero-quote{order:8}
+}
+</style>
+</head>
+<body>
+
+<div class="arch" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- DISCLAIMER BAR (ad landing page: keep it — do not replace with "latest call") -->
+<div class="urgency-bar disc-bar" role="note">
+  <span class="dot"></span>
+  <span class="ub-k">14-day guarantee</span>
+  <span class="ub-v"><b>Prepaid plans</b> · money back within 14 days<span class="ub-mid"> · <em>charting software, not financial advice</em></span></span>
+</div>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#" class="nav-logo">
+    <img src="/logo.png" width="500" height="500" alt="IllumiTrade®">
+    <span class="wm">Illumi<span>Trade®</span></span>
+  </a>
+  <a href="https://buy.stripe.com/bJe7sK0Jnd4t4uEfxK0Ba0b" data-plan="monthly" target="_blank" rel="noopener" class="nav-cta">Start free</a>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <div class="hero-badge"><span class="dia">◆</span> 430+ traders since 2022</div>
+      <h1>
+        <span class="dia-wrap" aria-hidden="true">
+          <svg class="dia-mark" viewBox="12 20 76 72" width="40" height="38">
+            <g class="dia-g" fill="none" stroke="#bfe9e2" stroke-width="1.4" stroke-linejoin="round" opacity="0.92">
+              <polygon points="32,22 68,22 78,44 22,44"/>
+              <polygon points="12,44 32,22 68,22 88,44 50,90" />
+              <line x1="12" y1="44" x2="88" y2="44"/>
+              <line x1="32" y1="22" x2="50" y2="90"/>
+              <line x1="68" y1="22" x2="50" y2="90"/>
+              <line x1="50" y1="22" x2="50" y2="90" stroke-width="1"/>
+            </g>
+          </svg>
+        </span>Anticipate
+        <span class="turn">market moves.</span>
+        <span class="kw">with this TradingView indicator suite</span>
+      </h1>
+      <p class="lede"><b>When a market goes quiet, pressure builds.</b> The Diamond marks that moment on your chart: gold, oil, forex, stocks or crypto. <b>You make the call.</b></p>
+      <div class="hero-cta">
+        <a href="https://buy.stripe.com/bJe7sK0Jnd4t4uEfxK0Ba0b" data-plan="monthly" target="_blank" rel="noopener" class="btn btn-go">Start 7 days free <span class="arr">→</span></a>
+        <a href="#proof" class="btn-line">See examples</a>
+      </div>
+      <ul class="offer-chips" aria-label="What the free trial means">
+        <li>$0 today, then $80/mo</li><li>Cancel in 1 click</li><li>Reminder email before it ends</li>
+      </ul>
+      <p class="offer-alt">Rather pay once? <a href="https://buy.stripe.com/cNi28qeAd9She5e0CQ0Ba02" data-plan="m6" target="_blank" rel="noopener">6 months · $360 · save 25%</a> · 14-day money-back guarantee</p>
+      <blockquote class="hero-quote reveal"><q>Just wanted to say how great your indicator and strategies are. It keeps me patient and a better trader</q><cite>Member message · <a href="#testimonials">More member messages ↓</a></cite></blockquote>
+    </div>
+    <figure class="hv-proof">
+      <div class="hv-bar" aria-hidden="true"><span class="hv-dots"><i></i><i></i><i></i></span><span class="hv-t">ILT® on TradingView</span><span class="hv-st">OIL · Apr 2026</span></div>
+      <div class="frame">
+        <span class="corner tl"></span><span class="corner br"></span>
+        <div class="hv-chart">
+        <img src="/proof-oil-diamond.webp" width="1200" height="1200" fetchpriority="high" alt="ILT® indicator displayed on an OIL chart in TradingView, April 2026">
+        <span class="hv-ring" aria-hidden="true"></span>
+      </div>
+      </div>
+      <figcaption class="slim">
+        <div class="cap-fine">Chart example · OIL · Apr 2026. Selected historical example. Not a trading result and not indicative of future performance.</div>
+      </figcaption>
+      <svg class="hv-neon" aria-hidden="true" focusable="false">
+        <defs>
+          <!-- site theme colours: ice-teal --accent (bottom) → ember --ember (top) -->
+          <linearGradient id="neonGrad" x1="0" y1="1" x2="0" y2="0">
+            <stop offset="0" stop-color="#5fcabd"/>
+            <stop offset=".2" stop-color="#6fd6c9"/>
+            <stop offset=".55" stop-color="#a68ccb"/>
+            <stop offset=".85" stop-color="#d96a93"/>
+            <stop offset="1" stop-color="#e2799f"/>
+          </linearGradient>
+          <linearGradient id="neonHot" x1="0" y1="1" x2="0" y2="0">
+            <stop offset="0" stop-color="#bfe9e2"/>
+            <stop offset=".55" stop-color="#e4e4ea"/>
+            <stop offset="1" stop-color="#f6d6e2"/>
+          </linearGradient>
+        </defs>
+        <rect class="n-base"/>
+        <rect class="n-glow" data-len=".2"/>
+        <rect class="n-glow2" data-len=".12"/>
+        <rect class="n-tail" data-len=".34"/>
+        <rect class="n-head" data-len=".13"/>
+        <rect class="n-core" data-len=".035"/>
+      </svg>
+    </figure>
+  </div>
+</header>
+
+<!-- HOW IT READS -->
+<section id="how">
+  <div class="container">
+    <div class="shead reveal">
+      <div class="eyebrow centered">How it works</div>
+      <h2 class="section-title">Quiet. Diamond. <span class="q">Your call.</span></h2>
+    </div>
+    <div class="hr-panel reveal">
+      <svg class="hr-svg" viewBox="0 0 1100 300" role="img" aria-label="Illustration: price swings get smaller, a Diamond prints, then price can go up or down">
+        <defs>
+          <linearGradient id="hrg" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#565c64"/><stop offset=".45" stop-color="#bfe9e2"/><stop offset="1" stop-color="#5fcabd"/></linearGradient>
+          <radialGradient id="hrh"><stop offset="0" stop-color="#5fcabd" stop-opacity=".34"/><stop offset="1" stop-color="#5fcabd" stop-opacity="0"/></radialGradient>
+        </defs>
+        <path class="hr-env" d="M0,63.0 20,64.0 40,65.6 60,67.5 80,69.6 100,71.9 120,74.4 140,77.0 160,79.8 180,82.7 200,85.7 220,88.9 240,92.1 260,95.4 280,98.8 300,102.3 320,105.9 340,109.5 360,113.3 380,117.1 400,121.0 420,124.9 440,128.9 460,133.0 480,137.1 500,141.3 520,145.6 540,149.9 560,151.0"/><path class="hr-env" d="M0,267.0 20,266.0 40,264.4 60,262.5 80,260.4 100,258.1 120,255.6 140,253.0 160,250.2 180,247.3 200,244.3 220,241.1 240,237.9 260,234.6 280,231.2 300,227.7 320,224.1 340,220.5 360,216.7 380,212.9 400,209.0 420,205.1 440,201.1 460,197.0 480,192.9 500,188.7 520,184.4 540,180.1 560,179.0"/>
+        <path class="hr-alt" d="M560,161.7 564,161.4 568,160.8 572,160.3 576,160.4 580,161.2 584,162.2 588,162.8 592,163.0 596,163.2 600,164.6 604,167.9 608,173.1 612,178.7 616,183.1 620,183.7 624,181.4 628,177.8 632,174.6 636,173.2 640,173.6 644,175.0 648,175.8 652,175.2 656,173.4 660,171.7 664,171.7 668,174.6 672,180.3 676,187.3 680,193.6 684,197.8 688,199.3 692,198.9 696,198.3 700,198.6 704,200.3 708,202.4 712,203.6 716,202.6 720,199.4 724,195.2 728,191.9 732,191.0 736,193.3 740,198.0 744,203.4 748,207.8 752,210.5 756,211.8 760,213.0 764,215.4 768,219.3 772,224.2 776,228.3 780,229.9 784,228.6 788,224.8 792,220.2 796,216.9 800,215.9 804,217.2 808,219.6 812,221.7 816,222.5 820,222.3 824,222.2 828,223.8 832,227.9 836,234.1 840,240.7 844,245.8 848,248.1 852,247.4 856,245.0 860,242.4 864,241.1 868,241.4 872,242.5 876,242.8 880,241.5 884,238.6 888,235.3 892,233.4 896,234.4 900,238.4 904,244.4 908,250.4 912,254.7 916,256.8 920,257.0 924,256.9 928,257.6 932,259.7 936,262.3 940,264.0 944,263.4 948,260.1 952,255.1 956,250.2 960,247.4 964,247.4 968,250.0 972,253.7 976,256.8 980,258.5 984,258.9 988,259.4 992,261.2 996,265.0 1000,270.1 1004,274.9 1008,277.6 1012,277.2 1016,273.9 1020,269.3 1024,265.2 1028,263.1 1032,262.9 1036,263.8 1040,264.4 1044,263.6 1048,261.7 1052,259.8 1056,259.5 1060,262.0 1064,267.1 1068,273.3 1072,278.7 1076,281.8 1080,282.0 1084,280.2 1088,278.1 1092,276.9 1096,277.2 1100,278.0"/>
+        <circle cx="560" cy="162" r="74" fill="url(#hrh)" class="hr-halo"/>
+        <path class="hr-line" pathLength="1" d="M0,148.2 4,133.6 8,122.8 12,115.9 16,112.5 20,111.5 24,111.8 28,112.2 32,111.6 36,109.3 40,105.2 44,99.9 48,94.2 52,89.5 56,86.9 60,87.7 64,92.7 68,102.0 72,115.2 76,131.5 80,149.5 84,167.5 88,184.1 92,198.0 96,208.3 100,214.7 104,217.5 108,217.6 112,215.8 116,213.5 120,211.7 124,211.1 128,212.0 132,214.3 136,217.3 140,220.0 144,221.3 148,220.1 152,215.8 156,207.9 160,196.7 164,182.8 168,167.3 172,151.5 176,136.8 180,124.3 184,115.0 188,109.2 192,106.7 196,107.1 200,109.5 204,112.8 208,116.1 212,118.6 216,119.8 220,119.8 224,119.0 228,117.9 232,117.6 236,118.8 240,122.2 244,128.3 248,136.9 252,147.7 256,159.9 260,172.4 264,184.2 268,194.3 272,202.0 276,206.7 280,208.6 284,207.9 288,205.4 292,201.8 296,197.9 300,194.5 304,192.1 308,190.6 312,190.1 316,190.0 320,189.7 324,188.6 328,186.3 332,182.2 336,176.4 340,169.1 344,160.8 348,152.1 352,144.0 356,137.0 360,131.8 364,128.7 368,127.8 372,128.7 376,131.2 380,134.6 384,138.3 388,141.8 392,144.7 396,146.9 400,148.3 404,149.2 408,150.0 412,151.0 416,152.6 420,155.0 424,158.4 428,162.5 432,167.1 436,171.8 440,176.2 444,179.9 448,182.6 452,184.0 456,184.1 460,183.2 464,181.5 468,179.2 472,176.8 476,174.6 480,172.7 484,171.2 488,170.1 492,169.4 496,168.8 500,168.3 504,167.6 508,166.8 512,165.9 516,164.9 520,164.0 524,163.3 528,162.5 532,161.7 536,161.0 540,160.5 544,160.3 548,160.4 552,160.6 556,161.1 560,161.7 564,161.9 568,162.6 572,163.1 576,162.9 580,162.1 584,161.1 588,160.5 592,160.4 596,160.1 600,158.7 604,155.4 608,150.3 612,144.6 616,140.2 620,139.6 624,141.9 628,145.5 632,148.7 636,150.1 640,149.7 644,148.3 648,147.5 652,148.1 656,149.9 660,151.6 664,151.6 668,148.7 672,143.0 676,136.0 680,129.7 684,125.5 688,124.0 692,124.4 696,125.1 700,124.7 704,123.1 708,120.9 712,119.8 716,120.7 720,123.9 724,128.1 728,131.5 732,132.3 736,130.0 740,125.3 744,119.9 748,115.5 752,112.8 756,111.5 760,110.3 764,107.9 768,104.0 772,99.1 776,95.1 780,93.4 784,94.7 788,98.6 792,103.1 796,106.5 800,107.4 804,106.1 808,103.7 812,101.6 816,100.8 820,101.1 824,101.1 828,99.5 832,95.4 836,89.2 840,82.6 844,77.5 848,75.2 852,75.9 856,78.4 860,80.9 864,82.2 868,81.9 872,80.9 876,80.5 880,81.8 884,84.8 888,88.0 892,89.9 896,88.9 900,84.9 904,78.9 908,72.9 912,68.6 916,66.6 920,66.3 924,66.5 928,65.7 932,63.6 936,61.0 940,59.3 944,59.9 948,63.2 952,68.2 956,73.1 960,76.0 964,75.9 968,73.3 972,69.6 976,66.5 980,64.8 984,64.4 988,63.9 992,62.1 996,58.3 1000,53.2 1004,48.4 1008,45.7 1012,46.1 1016,49.4 1020,54.0 1024,58.1 1028,60.3 1032,60.4 1036,59.5 1040,58.9 1044,59.7 1048,61.6 1052,63.5 1056,63.8 1060,61.3 1064,56.3 1068,50.0 1072,44.6 1076,41.5 1080,41.3 1084,43.1 1088,45.2 1092,46.4 1096,46.2 1100,45.3" stroke="url(#hrg)"/>
+        <path class="hr-dia" d="M560,141 L576,162 L560,183 L544,162 Z"/>
+      </svg>
+      <ol class="hr-steps">
+        <li><span class="hr-n">1</span><h3>The market goes quiet</h3><p>Price swings get smaller. ILT® measures that compression for you, on any market.</p></li>
+        <li><span class="hr-n">2</span><h3>The Diamond prints</h3><p>It marks the compression on your chart. You can set a TradingView alert on it.</p></li>
+        <li><span class="hr-n">3</span><h3>You make the call</h3><p>One dashboard shows 21 timeframes side by side. You decide what to do, or to wait.</p></li>
+      </ol>
+      <p class="hr-note">Illustration, not a real chart. A Diamond marks a chart condition: it is not a prediction or a signal to buy or sell. Price can go either way. Alerts on indicators need a paid TradingView plan.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CHART EXAMPLES -->
+<section id="proof">
+  <div class="container wide">
+    <div class="shead reveal">
+      <div class="eyebrow centered">On the chart</div>
+      <h2 class="section-title">ILT<sup>®</sup> on real charts. <span class="q">Examples.</span></h2>
+      <p class="shead-sub">Which market do you trade?</p>
+    </div>
+    <div class="proof-tabs" role="group" aria-label="Choose your market"><button type="button" class="proof-tab active" aria-pressed="true" data-f="hl">Highlights</button><button type="button" class="proof-tab" aria-pressed="false" data-f="metals">Gold &amp; silver <i>6</i></button><button type="button" class="proof-tab" aria-pressed="false" data-f="oil">Oil <i>3</i></button><button type="button" class="proof-tab" aria-pressed="false" data-f="stocks">Stocks &amp; indices <i>6</i></button><button type="button" class="proof-tab" aria-pressed="false" data-f="vix">VIX <i>3</i></button><button type="button" class="proof-tab" aria-pressed="false" data-f="crypto">Crypto <i>13</i></button></div>
+    <div class="proof-grid" id="proof-all" data-show="hl">
+      <div class="proof-card reveal" data-m="metals" data-hl onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-silver-top-jan-2026.webp" width="2400" height="1194" alt="ILT® on TradingView — SILVER — Jan–Nov 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">SILVER — Jan–Nov 2026 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" data-m="oil" data-hl onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-oil-oct25-apr26.webp" width="2200" height="1101" alt="ILT® on TradingView — OIL — Oct 2025–Jul 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">OIL — Oct 2025–Jul 2026 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" data-m="metals" data-hl onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-gold-top-2026.webp" width="1600" height="974" alt="ILT® on TradingView — GOLD — Aug 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">GOLD — Aug 2026 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" data-m="stocks" data-hl onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-jpm-tops-bottoms-2026.webp" width="1600" height="973" alt="ILT® on TradingView — JPM — Bull / Bear labels over 12 months"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">JPM — Bull / Bear labels over 12 months <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" data-m="vix" data-hl onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-vix-warning-oct-2026.webp" width="2400" height="1460" alt="ILT® on TradingView — VIX 4-day chart — Oct–Nov 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">VIX — Oct–Nov 2026 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" data-m="stocks" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-fr-short-dec2026.webp" width="2400" height="1411" alt="ILT® on TradingView — FR (EUR) daily chart, Dec 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">FR (EUR) — Daily · Dec 2026 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" data-m="metals" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-silver-surge-sep25.webp" width="2200" height="1380" alt="ILT® on TradingView — SILVER — Diamond marker"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">SILVER — Diamond marker <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" data-m="oil" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-brent-breakout-2026.webp" width="1200" height="1200" alt="ILT® on TradingView — BRENT — Oct 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BRENT — Oct 2026 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" data-m="stocks" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/68f90487a51a4_G335YG8WwAAs8li.webp" width="1434" height="1434" alt="ILT® on TradingView — PLTR — Chart example"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">PLTR — Chart example <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" data-m="metals" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/697c72c69859e_XAGEUR_2026-01-29_13-55-27.webp" width="1500" height="892" alt="ILT® on TradingView — SILVER/EUR — Jan 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">SILVER/EUR — Jan 2026 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" data-m="oil" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/68fa004542d53_25329c56-87d3-4094-94bd-04571255617d.webp" width="897" height="897" alt="ILT® on TradingView — OIL — Chart example"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">OIL — Chart example <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" data-m="stocks" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/68e373332d913_G2j30dIXAAA80Z8.webp" width="1500" height="883" alt="ILT® on TradingView — SOCIÉTÉ GÉNÉRALE — Chart example"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">SOCIÉTÉ GÉNÉRALE — Chart example <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" data-m="stocks" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/68a579c6e6e06_Gyx0Os7XAAAqd_k.webp" width="949" height="949" alt="ILT® on TradingView — PLTR — Chart example (2)"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">PLTR — Chart example (2) <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" data-m="metals" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/691dc82dcbb76_PLATINUM_2025-11-19_14-24-32.webp" width="1500" height="944" alt="ILT® on TradingView — PLATINUM — Nov 2025"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">PLATINUM — Nov 2025 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" data-m="stocks" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/6979ce0cc7e8f_HSI1_2026-01-28_09-44-26.webp" width="1500" height="892" alt="ILT® on TradingView — HSI — Jan 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">HSI — Jan 2026 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" data-m="metals" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/697cfc520cf9c_XAGEUR_2026-01-30_19-24-28.webp" width="1500" height="917" alt="ILT® on TradingView — SILVER — Jan 2026 (2)"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">SILVER — Jan 2026 (2) <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" data-m="vix" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-vix-may-2025.webp" width="853" height="918" alt="ILT® on TradingView — VIX — Diamond marker · May 2025"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">VIX — Diamond marker · May 2025 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" data-m="vix" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/6924903d0090f_VIX_2025-10-10_17-34-13.webp" width="1500" height="1033" alt="ILT® on TradingView — VIX — Oct 2025"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">VIX — Oct 2025 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" data-m="crypto" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-btc-three-tops-nov2025.webp" width="1471" height="791" alt="ILT® on TradingView — BTC — Oct–Nov 2025"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Oct–Nov 2025 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" data-m="crypto" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-btc-sep-oct-2025.webp" width="2200" height="1008" alt="ILT® on TradingView — BTC — Sep–Oct 2025"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Sep–Oct 2025 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" data-m="crypto" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-usdt-supply-top-2026-nov8.webp" width="1300" height="1300" alt="ILT® on TradingView — USDT SUPPLY — Diamond marker · Oct–Nov 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">USDT SUPPLY — Diamond marker · Oct–Nov 2026 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" data-m="crypto" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-btc-posts-dec2026.webp" width="2400" height="1403" alt="ILT® on TradingView — Bitcoin 4-hour chart, Sep–Dec 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — 4h · Sep–Dec 2026 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" data-m="crypto" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-btc-diamond.webp" width="1100" height="1100" alt="ILT® on TradingView — BTC — Diamond marker · Feb 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Diamond marker · Feb 2026 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" data-m="crypto" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/65a106cfdd206_6584311dc999c_INJUSDT.P_2023-12-21_13-34-24.webp" width="1300" height="1494" alt="ILT® on TradingView — INJ — Dec 2023"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">INJ — Dec 2023 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" data-m="crypto" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/67652773480c9_BTCUSDT.P_2024-12-20_09-13-19.webp" width="778" height="872" alt="ILT® on TradingView — BTC — Dec 2024"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Dec 2024 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" data-m="crypto" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/68ee160934db8_BTCUSDT.P_2025-10-14_11-13-58.webp" width="971" height="870" alt="ILT® on TradingView — BTC — Oct 2025"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Oct 2025 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" data-m="crypto" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/65ccf007aad58_GGTiBwnWkAAeH5-.webp" width="1200" height="1200" alt="ILT® on TradingView — BTC — Chart example"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Chart example <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" data-m="crypto" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/dashboard-ilt-btc-2m-dec2026.webp" width="2200" height="939" alt="ILT® Add-on and ILT® 2+ on a Bitcoin 2M chart in TradingView, Dec 2026, with the multi-timeframe dashboard in the corner"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC 2M — ILT® Add-on + ILT® 2+ with the 21-timeframe dashboard <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" data-m="crypto" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/67d93de12a62a_GmKV03IboAA37Op.webp" width="954" height="954" alt="ILT® on TradingView — BTC — Long-term view"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Long-term view <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" data-m="crypto" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/65a1061ab86d8_659556581b9db_BTCUSD_2024-01-03_13-30-11.webp" width="1782" height="1493" alt="ILT® on TradingView — BTC — Divergence label · Jan 2024"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Divergence label · Jan 2024 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" data-m="crypto" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/6968f45dd8659_G6BeR69XUAA7DkV.webp" width="1500" height="941" alt="ILT® on TradingView — BTC — Chart example (2)"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Chart example (2) <span class="tag tag-conf">Chart example</span></div></div>
+      <button class="wall-more proof-more" type="button" id="proof-more">See all 31 charts ↓</button>
+    </div>
+    <p class="proof-fine">Selected chart examples show how the indicator displays, not trading results or predictions. Not financial advice.</p>
+  </div>
+</section>
+
+<!-- WHAT'S INCLUDED + GETTING STARTED (compact, right before pricing) -->
+<section id="features">
+  <div class="container">
+    <div class="shead reveal">
+      <div class="eyebrow centered">What's Included</div>
+      <h2 class="section-title">Everything on one chart. <span class="q">Nothing to draw.</span></h2>
+    </div>
+    <figure class="feat reveal" style="max-width:1100px;margin:0 auto 32px"><figcaption class="feat-k"><span class="feat-d"></span>ILT® V1 on a real chart · the key elements labelled</figcaption><a href="/ilt-v1-annotated-hd.webp" target="_blank" rel="noopener" aria-label="Open the full-size chart"><img loading="lazy" decoding="async" src="/ilt-v1-annotated-hd.webp" width="3152" height="1843" alt="ILT® V1 on a TradingView chart with labels: Gradient Colored Line, Fuchsia and Aqua Diamonds and the multi-timeframe dashboard"></a></figure>
+    <div class="inc reveal">
+      <ul class="inc-list">
+        <li><h3>Compression, measured</h3><p>The GCL shows how tight volatility is on every timeframe. At an extreme, a <b>Diamond</b> prints.</p></li>
+        <li><h3>Divergences, labeled</h3><p><b>Bull, Bear and hidden</b>, labeled automatically.</p></li>
+        <li><h3>Levels &amp; trendlines, drawn for you</h3><p><b>Channels, zones and multi-timeframe trendlines</b>, updated every bar.</p></li>
+        <li><h3>Alerts that watch for you</h3><p>Native <b>TradingView alerts</b> on Diamonds and divergences, on desktop and phone (paid TradingView plan).</p></li>
+      </ul>
+      <div class="inc-steps">
+        <div class="inc-h">From checkout to your charts in hours</div>
+        <div class="st"><span>01</span><div><b>Share your TradingView username</b> at checkout or by email. No downloads: it lives inside TradingView.</div></div>
+        <div class="st"><span>02</span><div><b>Access appears in your account</b>, usually within a few hours.</div></div>
+        <div class="st"><span>03</span><div><b>Open the markets you trade</b>, on any timeframe. Your call.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS (right before pricing) -->
+<section id="testimonials">
+  <div class="container">
+    <div class="shead reveal">
+      <div class="eyebrow centered">Testimonials</div>
+      <h2 class="section-title">What our members say. <span class="q">In their own words.</span></h2>
+      <p class="shead-sub">Real messages from our DMs, text unedited, names hidden. Individual experiences, not typical results.</p>
+    </div>
+    <div class="feat-grid">
+      <figure class="feat reveal"><figcaption class="feat-k"><span class="feat-d"></span>Came back after trying others</figcaption><img loading="lazy" decoding="async" src="/review-others-playing-catch.webp" width="760" height="183" alt="Member message: coming back to the best tool I've used. I tried some others &amp; have to say you developed a monster &amp; others are just playing catch"></figure>
+      <figure class="feat reveal"><figcaption class="feat-k"><span class="feat-d"></span>Renewed: "losing too much of an edge without it"</figcaption><img loading="lazy" decoding="async" src="/review-edge-without-it.webp" width="760" height="246" alt="Member message after renewing: Was losing too much of an edge without it. Very enlightening, I am no longer in the dark"></figure>
+      <figure class="feat reveal"><figcaption class="feat-k"><span class="feat-d"></span>Renewed after the subscription ended</figcaption><img loading="lazy" decoding="async" src="/review-blind-trader.webp" width="469" height="150" alt="Member message: I've run out of subscription and I feel like a blind trader. I'm renewing it tomorrow"></figure>
+    </div>
+    <div class="wall" id="wall">
+      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-monster.webp" width="580" height="204" alt="Member message: Not going to lie, that indicator you created is a monster. Absolute incredible job"></figure>
+      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-patient-trader.webp" width="670" height="240" alt="Member message: Just wanted to say how great your indicator and strategies are. It keeps me patient and a better trader"></figure>
+      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-renewed-3-months.webp" width="540" height="174" alt="Member message: Great! Just renewed for 3 months!"></figure>
+      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-trendlines-auto.webp" width="760" height="89" alt="Member message: I see the trendlines prints automatically this is amazing bro"></figure>
+      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-legit.webp" width="760" height="466" alt="Member message: Been using the indicator for the last week. From what I can tell testing and back testing, this is fire. Legit AF"></figure>
+      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-improved-a-lot.webp" width="760" height="218" alt="Member message: I used your first version of the indicator a while ago and I must say you improved a lot my friend! Great work"></figure>
+      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-confidence.webp" width="675" height="275" alt="Member message: Haha sir I love your indicator. Every day I look at it and it gives me so much confidence"></figure>
+      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-recommended-friends.webp" width="760" height="302" alt="Member message: Sick indicator bro! I recommended it to my friends as well, they will buy too"></figure>
+      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-aqua-diamonds.webp" width="760" height="242" alt="Member message: Ordinals has so many aqua diamonds on 2 and 4 hr. Love the indicator my friend"></figure>
+      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-no-stress.webp" width="606" height="210" alt="Member message: The indicators remove all the stress"></figure>
+      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-best-ever.webp" width="732" height="198" alt="Member message: Best indicator ever"></figure>
+      <figure class="wall-tile reveal"><img loading="lazy" decoding="async" src="/review-damn-good.webp" width="660" height="270" alt="Member message: Whoa, that's a damn good indicator"></figure>
+    </div>
+    <button class="wall-more wall-toggle" type="button" onclick="document.getElementById('wall').classList.add('wall-open');this.remove();">Show all 15 messages ↓</button>
+    <p class="testi-disc"><strong>Real messages from IllumiTrade® members</strong> — text unedited, names hidden. They are individual opinions and experiences, <strong>not typical or expected results</strong>, and we have not independently verified any member's trading results. Most traders lose money. ILT® is charting software that displays chart conditions: it does not predict the market, give buy or sell signals, or guarantee any outcome, and every trading decision is yours alone. Trading involves substantial risk of loss. Past performance does not indicate future results. Educational use only, not financial advice.</p>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+  <div class="container">
+    <div class="shead reveal">
+      <div class="eyebrow centered">Pricing</div>
+      <h2 class="section-title">The ILT<sup>®</sup> Trader Kit. <span class="q">One price, everything inside.</span></h2>
+    </div>
+    <p class="kit-line reveal"><span class="dia">◆</span> Every plan includes the full kit: all 4 indicators, no tiers, no locked features.</p>
+    <div class="start reveal" id="start-free">
+      <div class="start-l">
+        <div class="start-k"><span class="dia">◆</span> Start here</div>
+        <h3>7 days free. Try the full suite on your own charts.</h3>
+        <ul class="start-list">
+          <li><b>The full kit from day one:</b> 4 indicators, 21-timeframe dashboards and Diamond &amp; divergence markers</li>
+          <li><b>$0 today.</b> $80/month starts only after day 7, and only if you stay</li>
+          <li><b>Cancel in 1 click</b>, with a reminder email 2 days before the trial ends</li>
+          <li><b>Access within hours</b> (24h max) · start with a free TradingView account (2 indicators per chart); alerts need a paid TradingView plan</li>
+          <li><b>Every future update</b> lands in your account at no extra cost</li>
+        </ul>
+      </div>
+      <div class="start-r">
+        <a href="https://buy.stripe.com/bJe7sK0Jnd4t4uEfxK0Ba0b" data-plan="monthly" target="_blank" rel="noopener" class="btn btn-go">Start 7 days free <span class="arr">→</span></a>
+        <div class="start-sub">$0 today · then $80/mo until you cancel</div>
+        <div class="start-alt">Prefer to pay once and save? <a href="https://buy.stripe.com/cNi28qeAd9She5e0CQ0Ba02" data-plan="m6" target="_blank" rel="noopener">6 months · $360</a><br><span class="ng">◆ 14-day money-back guarantee on every prepaid plan</span></div>
+      </div>
+    </div>
+    <div class="pricing-grid reveal">
+      <div class="price-card pc-m6">
+        <span class="price-tag trial">◆ Prepay &amp; save</span>
+        <div class="price-period">6 Months <span class="best">· Save 25%</span></div>
+        <div class="price-amount"><sup>$</sup>60<span class="mo">/mo · about $2 a day</span></div>
+        <div class="price-billing"><s>$480</s> <span class="now">$360 one-time</span> · <span class="save">save $120</span> · no auto-renew</div>
+        <div class="price-divider"></div>
+        <div class="pay"><a href="https://buy.stripe.com/cNi28qeAd9She5e0CQ0Ba02" data-plan="m6" target="_blank" rel="noopener" class="btn-plan">Get 6 months →</a></div>
+        <div class="near-trust"><span class="ng">◆ 14-day money-back guarantee</span><br>Or pay in 2 installments of $180: <a href="https://buy.stripe.com/4gM7sKajX5C18KUfxK0Ba0g" target="_blank" rel="noopener">split payment</a></div>
+      </div>
+      <div class="price-card pc-y1" id="card-y1">
+        <span class="price-tag trial" data-y1="tag">◆ 14-day money-back</span>
+        <div class="price-period" data-y1="period">1 Year <span class="best">· Best value</span></div>
+        <div class="price-amount" data-y1="amount"><sup>$</sup>58<span class="mo">/mo</span></div>
+        <div class="price-billing" data-y1="billing"><s>$960</s> <span class="now">$699 one-time</span> · <span class="save">save $261</span> · no auto-renew</div>
+        <div class="price-divider"></div>
+        <div class="pay"><a href="https://buy.stripe.com/8x214m63H5C1e5egBO0Ba03" data-plan="y1" target="_blank" rel="noopener" class="btn-plan">Get 1 year →</a></div>
+        <div class="near-trust">Or pay in 2 installments of $349.50: <a href="https://buy.stripe.com/6oUcN49fT9Sh8KU4T60Ba0h" target="_blank" rel="noopener">split payment</a></div>
+      </div>
+      <div class="price-card featured pc-m1">
+        <span class="price-tag trial">◆ First week free</span>
+        <div class="price-period">1 Month</div>
+        <div class="price-amount"><sup>$</sup>80<span class="mo">/mo</span></div>
+        <div class="price-billing">7 days free, then $80/mo until you cancel</div>
+        <div class="price-divider"></div>
+        <div class="pay"><a href="https://buy.stripe.com/bJe7sK0Jnd4t4uEfxK0Ba0b" data-plan="monthly" target="_blank" rel="noopener" class="btn-plan">Start free week →</a></div>
+        <div class="near-trust">$0 today. Card required so your access starts instantly. Reminder email 2 days before day 7. <a href="https://billing.stripe.com/p/login/cNidR877L6G56CM85i0Ba00" target="_blank" rel="noopener">Cancel in 1 click</a>.</div>
+      </div>
+      <div class="price-card pc-m3 pc-extra">
+        <span class="price-tag trial">◆ 14-day money-back</span>
+        <div class="price-period">3 Months</div>
+        <div class="price-amount"><sup>$</sup>70<span class="mo">/mo</span></div>
+        <div class="price-billing"><s>$240</s> <span class="now">$210 one-time</span> · <span class="save">save $30</span> · no auto-renew</div>
+        <div class="price-divider"></div>
+        <div class="pay"><a href="https://buy.stripe.com/5kQdR8dw9e8x8KU2KY0Ba01" data-plan="m3" target="_blank" rel="noopener" class="btn-plan">Get 3 months →</a></div>
+        <div class="near-trust" style="visibility:hidden" aria-hidden="true">&nbsp;</div>
+      </div>
+      <div class="price-card pc-life pc-extra">
+        <span class="price-tag trial">◆ 14-day money-back</span>
+        <div class="price-period">Lifetime</div>
+        <div class="price-amount"><sup>$</sup>3,750<span class="mo"> once</span></div>
+        <div class="price-billing">One-time payment · no renewals, ever</div>
+        <div class="price-divider"></div>
+        <div class="pay"><a href="https://buy.stripe.com/dRm4gyeAd7K95yIcly0Ba04" data-plan="lifetime" target="_blank" rel="noopener" class="btn-plan">Get lifetime →</a></div>
+        <div class="near-trust" style="visibility:hidden" aria-hidden="true">&nbsp;</div>
+      </div>
+    </div>
+
+    <details class="more-plans reveal"><summary>Other plans: 3 months · Lifetime</summary>
+    <div class="price-bookends reveal">
+      <div class="price-bookend">
+        <div>
+          <div class="pb-name">3 Months</div>
+          <div class="pb-sub"><s>$240</s> <span class="now">$210 one-time</span> · <span class="save">14-day guarantee</span></div>
+        </div>
+        <div class="pb-price">$70<span class="mo">/mo</span></div>
+        <a href="https://buy.stripe.com/5kQdR8dw9e8x8KU2KY0Ba01" data-plan="m3" target="_blank" rel="noopener" class="pb-link">Get →</a>
+      </div>
+      <div class="price-bookend">
+        <div>
+          <div class="pb-name">Lifetime</div>
+          <div class="pb-sub">One-time · <span class="save">14-day guarantee</span></div>
+        </div>
+        <div class="pb-price">$3,750</div>
+        <a href="https://buy.stripe.com/dRm4gyeAd7K95yIcly0Ba04" data-plan="lifetime" target="_blank" rel="noopener" class="pb-link">Choose →</a>
+      </div>
+    </div>
+    </details>
+
+    <div class="checkout-reassure reveal">
+      <p>Access within hours (24h max) · Questions? <a href="mailto:illumitrade.contact@gmail.com" data-chat-open>Email us</a></p>
+      <p>ILT® is charting software: it shows you the chart, you make the call. Not financial advice.</p>
+      <details class="pay-alt">
+        <summary>Prefer to pay with crypto (USDC / USDT)?</summary>
+        <div class="pa-body">
+          <p style="margin-bottom:10px;">We accept <b style="color:var(--ink-2);">USDC or USDT on BNB Smart Chain (BEP-20)</b> for any plan:</p>
+          <p class="pa-amounts">1 Month $80 · 3 Months $210 · 6 Months $360 · 1 Year $699 · Lifetime $3,750</p>
+          <div class="pa-address">
+            <div>
+              <span class="pa-net">BNB Smart Chain (BEP-20)</span>
+              <code id="usdt-addr">0x25E33A73210d13c18435CDA2eccd90519c0288E4</code>
+            </div>
+            <button type="button" class="pa-copy" onclick="copyUsdt(this)">Copy</button>
+          </div>
+          <p class="pa-warn">⚠ Send on BEP-20 only — funds sent on any other network cannot be recovered.</p>
+          <p style="margin-top:10px;">After sending, <a href="mailto:illumitrade.contact@gmail.com">email us</a> or <a href="https://x.com/illumi_trade" target="_blank" rel="noopener">DM us on X</a> with your <b style="color:var(--ink-2);">TradingView username</b> — access is granted within 24h.</p>
+        </div>
+      </details>
+      <div class="risk-note center" role="note">You are buying access to charting software, not trading signals or investment advice.</div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <div class="shead reveal">
+      <div class="eyebrow centered">Questions</div>
+      <h2 class="section-title">Everything traders ask <span class="q">before joining.</span></h2>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-col">
+      <details class="faq-item">
+        <summary>Is ILT® a signal service?</summary>
+        <div class="faq-a">No. ILT® is <b>charting software</b>. It shows chart conditions such as compression, divergences and levels. It does not tell you when to buy or sell, and it does not predict prices.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Do I need a paid TradingView plan?</summary>
+        <div class="faq-a">Not to start. A <b>free TradingView account</b> shows up to 2 indicators per chart, so you can try ILT® on your own charts. <b>To show all 4 indicators together and get Diamond alerts on your phone, you need a paid TradingView plan</b> (Essential or higher). It is a separate subscription, paid to TradingView, which sets these limits.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Which assets and timeframes does it work on?</summary>
+        <div class="faq-a"><b>Every asset TradingView offers</b> (crypto, forex, stocks, indices, gold, oil) and every timeframe.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Do I need trading experience?</summary>
+        <div class="faq-a">No. It is a <b>charting and analysis tool, not a trading system</b>. You make your own decisions.</div>
+      </details>
+      </div>
+      <div class="faq-col">
+      <details class="faq-item">
+        <summary>Is it worth $80 a month?</summary>
+        <div class="faq-a">Judge it on your own charts: the first 7 days cost $0. If you keep it, the 6-month plan brings the price down to $60 a month, about $2 a day. <b>ILT® is for traders who want to make their own decisions with a clearer chart.</b> If you want someone to tell you what to trade, it is not the right tool.</div>
+      </details>
+      <details class="faq-item">
+        <summary>How often does a Diamond appear?</summary>
+        <div class="faq-a">It depends on the market and the timeframe. A setup that lines up on several timeframes <b>can take a few weeks to form on one market</b>, so it helps to follow several markets instead of a single chart.</div>
+      </details>
+      <details class="faq-item">
+        <summary>How do I cancel the free trial?</summary>
+        <div class="faq-a">In 1 click: <a href="https://billing.stripe.com/p/login/cNidR877L6G56CM85i0Ba00" target="_blank" rel="noopener">Manage or cancel your membership →</a> — enter the email you signed up with and you'll get a secure login link. <b>Cancel any time before day 7 and you pay nothing.</b> Prepaid plans never auto-renew — they simply expire at the end of the period.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Is there a money-back guarantee?</summary>
+        <div class="faq-a">Yes. The monthly plan starts with <b>7 free days</b>. Every prepaid plan, lifetime included, comes with a <b>14-day money-back guarantee</b>: if ILT® isn't for you, send us one message within 14 days of your purchase and we refund you in full, no questions asked. The guarantee applies to first-time customers. Your TradingView access is removed when the refund is issued.</div>
+      </details>
+      </div>
+    </div>
+    <p class="faq-more reveal">Still have a question? <a href="mailto:illumitrade.contact@gmail.com" data-chat-open>Email us →</a> — we reply personally.</p>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <div class="container reveal">
+    <div class="eyebrow centered" style="margin-bottom:22px;">Try It</div>
+    <h2>Your first 7 days <span class="q">are free.</span></h2>
+    <p>See ILT® on your own charts. <b>$0 today, then $80/mo until you cancel.</b></p>
+    <a href="https://buy.stripe.com/bJe7sK0Jnd4t4uEfxK0Ba0b" data-plan="monthly" target="_blank" rel="noopener" class="btn btn-go">Start 7 days free <span class="arr">→</span></a>
+    <p class="hero-micro">Cancel in 1 click · or <a href="https://buy.stripe.com/cNi28qeAd9She5e0CQ0Ba02" data-plan="m6" target="_blank" rel="noopener" style="color:var(--ink-dim);">get 6 months · $360</a> with a 14-day money-back guarantee · <a href="#pricing" style="color:var(--ink-dim);">Compare plans ↑</a></p>
+    <div class="near-proof"><q>Only used it on smaller time frames but it works wel, I'll send payment tmr once this trial expires.</q><span class="np-by">Trial member · unedited message · <a href="#testimonials">Read more testimonials ↓</a></span></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <a href="#" class="footer-logo">Illumi<span>Trade®</span></a>
+    <div class="footer-links">
+      <a href="/">Home</a>
+      <a href="/blog">Blog</a>
+      <a href="mailto:illumitrade.contact@gmail.com">Contact</a>
+      <a href="https://billing.stripe.com/p/login/cNidR877L6G56CM85i0Ba00" target="_blank" rel="noopener">Manage subscription</a>
+      <a href="https://x.com/illumi_trade" target="_blank" rel="noopener">X (Twitter)</a>
+    </div>
+  </div>
+  <div class="footer-inner" style="margin-top:16px;">
+    <span class="footer-copy">© 2026 IllumiTrade® — All rights reserved.</span>
+  </div>
+  <div class="footer-disc">
+    <p><strong>Risk disclaimer.</strong> The information provided by IllumiTrade® is for informational and educational purposes only and does not constitute investment advice, a recommendation, or a solicitation to buy or sell any financial instrument. Trading involves a risk of loss up to the full amount of capital invested. Past performance is not indicative of future results. Indicators, markers, alerts and any illustrations on this page describe chart conditions only; they are not predictions, signals to buy or sell, or a guarantee of any result. Testimonials reflect individual opinions and are not indicative of future performance. IllumiTrade® does not provide personalized investment advice. Every trading decision is your sole responsibility.</p>
+    <p style="margin-top:10px;">TradingView is a trademark of TradingView, Inc. IllumiTrade® is an independent product and is not affiliated with or endorsed by TradingView.</p>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<!-- STICKY MOBILE CTA -->
+<div class="m-cta" id="m-cta" aria-hidden="true">
+  <a href="https://buy.stripe.com/bJe7sK0Jnd4t4uEfxK0Ba0b" data-plan="monthly" target="_blank" rel="noopener" class="btn btn-go" tabindex="-1">Start 7 days free <span class="arr">→</span></a>
+  <span class="m-cta-sub">$0 today, then $80/mo · cancel in 1 click</span>
+</div>
+
+<!-- CHAT QUICK CONTACT (looks like a chat, arrives in Gmail via /api/contact) -->
+<button type="button" class="chat-fab" id="chat-fab" aria-controls="chat" aria-expanded="false" aria-label="Questions? Chat with us">
+  <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path fill="currentColor" d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9.4l-4.7 3.6A1 1 0 0 1 3 20.8V5a2 2 0 0 1 1-2zm3 6.2a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6zm5 0a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6zm5 0a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6z"/></svg>
+  <span>Questions? <b>Chat with us</b></span>
+</button>
+<div class="chat" id="chat" hidden role="dialog" aria-labelledby="chat-title">
+  <div class="chat-head">
+    <div class="chat-id"><span class="chat-av" aria-hidden="true">◆</span><div><b id="chat-title">IllumiTrade</b><small><i class="chat-dot"></i>We reply personally</small></div></div>
+    <button type="button" class="chat-x" data-chat-close aria-label="Close">✕</button>
+  </div>
+  <div class="chat-body" id="chat-body" aria-live="polite">
+    <div class="chat-msg">Hi 👋 Questions about ILT®, the plans or TradingView? Ask here, we reply <b>personally to your email</b>.</div>
+  </div>
+  <form class="chat-form" id="chat-form" novalidate>
+    <textarea id="chat-text" rows="3" maxlength="4000" placeholder="Type your question…" aria-label="Your question" required></textarea>
+    <input id="chat-email" type="email" inputmode="email" autocomplete="email" placeholder="Your email, for our reply" aria-label="Your email" required>
+    <input type="text" id="chat-hp" class="chat-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <p class="chat-err" id="chat-err" role="alert"></p>
+    <button type="submit" class="chat-send" id="chat-send">Send →</button>
+    <p class="chat-note">Or email illumitrade.contact@gmail.com</p>
+  </form>
+</div>
+
+<!-- ON-SITE CHECKOUT -->
+<div class="co" id="co" hidden role="dialog" aria-modal="true" aria-labelledby="co-plan-name">
+  <div class="co-bg" data-co-close></div>
+  <div class="co-panel">
+    <button type="button" class="co-x" data-co-close aria-label="Close">✕</button>
+    <div class="co-k">Secure checkout</div>
+    <div class="co-plan"><b id="co-plan-name">1 Month</b><a href="#pricing" class="co-change" data-co-close>Change plan</a></div>
+    <div class="co-sub" id="co-plan-sub"></div>
+    <div class="co-steps"><span id="co-s1" class="on"><i>1</i>Your access</span><span id="co-s2"><i>2</i>Payment</span></div>
+
+    <form id="co-step1" novalidate>
+      <label class="co-f"><span>Email</span>
+        <input id="co-email" type="email" inputmode="email" autocomplete="email" placeholder="you@email.com" required></label>
+      <button type="button" class="co-addu" id="co-addu">+ Add my TradingView username <em class="co-opt">optional</em></button>
+      <label class="co-f" id="co-ufield" hidden><span>TradingView username <em class="co-opt">optional</em></span>
+        <input id="co-user" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="e.g. trader_123">
+        <small>We grant your invite-only access to this username. <b>A free TradingView account works to start</b>. Alerts need a paid TradingView plan. Find it top-right in TradingView, under your profile. <b>Not sure? Leave it empty</b> and just reply to your welcome email with it.</small></label>
+      <p class="co-note" id="co-note" hidden></p>
+      <button type="submit" class="btn co-btn" id="co-next">Continue to payment <span class="arr">→</span></button>
+      <p class="co-fine">We may email you once if you don't finish.</p>
+      <p class="co-err" id="co-err1" role="alert"></p>
+    </form>
+
+    <div id="co-step2" hidden>
+      <div class="co-who"><span><b id="co-who-email"></b> · <b id="co-who-user"></b></span><button type="button" id="co-edit">Edit</button></div>
+      <div id="co-express"></div>
+      <div class="co-or" id="co-or" hidden>or pay with card</div>
+      <div id="co-payment"><div class="co-sk"></div><div class="co-sk"></div><div class="co-sk" style="width:60%"></div></div>
+      <div class="co-promo" id="co-promo" hidden>
+        <button type="button" class="co-promo-toggle" id="co-promo-toggle">Have a promo code?</button>
+        <form class="co-promo-form" id="co-promo-form" hidden autocomplete="off">
+          <input id="co-promo-input" type="text" autocapitalize="characters" spellcheck="false" maxlength="40" placeholder="Promo code" aria-label="Promo code">
+          <button type="submit">Apply</button>
+        </form>
+        <div class="co-promo-msg" id="co-promo-msg" role="status" aria-live="polite"></div>
+      </div>
+      <div class="co-total"><span>Due today</span><b id="co-due">—</b></div>
+      <div class="co-then" id="co-then"></div>
+      <p class="co-proof"><q>It keeps me patient and a better trader</q><span>Member message</span></p>
+      <button type="button" class="btn co-btn" id="co-pay" disabled>Start my free trial <span class="arr">→</span></button>
+      <p class="co-why" id="co-why" hidden></p>
+      <p class="co-err" id="co-err2" role="alert"></p>
+    </div>
+
+    <p class="co-trust" id="co-trust">🔒 Secured by <b>Stripe</b> · Cancel in 1 click</p>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <span class="lightbox-close" onclick="closeLightbox()">✕</span>
+  <span class="lightbox-nav prev" onclick="event.stopPropagation();navLightbox(-1)" aria-label="Previous">‹</span>
+  <span class="lightbox-nav next" onclick="event.stopPropagation();navLightbox(1)" aria-label="Next">›</span>
+  <img id="lightbox-img" src="" alt="Enlarged chart" onclick="event.stopPropagation()">
+  <div class="lightbox-cap" id="lightbox-cap" onclick="event.stopPropagation()"></div>
+  <div class="lightbox-count" id="lightbox-count"></div>
+</div>
+
+<script>
+// ─── SCROLL REVEAL ───
+const reveals = document.querySelectorAll('.reveal:not(.wall-tile):not(.proof-card)');
+if ('IntersectionObserver' in window) {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting){ e.target.classList.remove('hidden'); e.target.classList.add('visible'); } });
+  }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+  reveals.forEach(el => { el.classList.add('hidden'); observer.observe(el); });
+  setTimeout(() => { reveals.forEach(el => { el.classList.remove('hidden'); el.classList.add('visible'); }); }, 1600);
+}
+
+// ─── TESTIMONIAL WALL: cascade reveal (one tile after another, scroll-triggered) ───
+(function(){
+  var tiles=[].slice.call(document.querySelectorAll('#wall .wall-tile, #proof .proof-card'));
+  if(!tiles.length || !('IntersectionObserver' in window)) return;
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  tiles.forEach(function(t){ t.classList.add('wt-hide'); });
+  var io=new IntersectionObserver(function(entries){
+    var batch=entries.filter(function(e){return e.isIntersecting;})
+      .sort(function(a,b){return a.boundingClientRect.top-b.boundingClientRect.top || a.boundingClientRect.left-b.boundingClientRect.left;});
+    batch.forEach(function(e,i){
+      var el=e.target, d=Math.min(i,9)*110;
+      io.unobserve(el);
+      el.style.transitionDelay=d+'ms';
+      el.classList.add('wt-go');
+      requestAnimationFrame(function(){ requestAnimationFrame(function(){ el.classList.remove('wt-hide'); }); });
+      setTimeout(function(){ el.classList.remove('wt-go'); el.style.transitionDelay=''; }, d+1000);
+    });
+  },{threshold:0.05, rootMargin:'0px 0px -40px 0px'});
+  tiles.forEach(function(t){ io.observe(t); });
+  // safety net: never leave a tile hidden
+  setTimeout(function(){ tiles.forEach(function(t){ t.classList.remove('wt-hide'); }); }, 15000);
+})();
+
+// ─── PROOF: choose your market ───
+function showProof(f){
+  var g=document.getElementById('proof-all'), wide=null;
+  g.setAttribute('data-show',f);
+  g.querySelectorAll('.proof-card').forEach(function(c){
+    var on = f==='all' || (f==='hl' ? c.hasAttribute('data-hl') : c.getAttribute('data-m')===f);
+    c.hidden=!on; c.classList.remove('wide','last');
+    if(on){ if(!wide){ wide=c; c.classList.add('wide'); } if(f!=='hl') c.classList.remove('wt-hide'); }
+  });
+  var vis=[].filter.call(g.querySelectorAll('.proof-card'),function(c){return !c.hidden;});
+  if(vis.length>1 && vis.length%2===0) vis[vis.length-1].classList.add('last');
+  document.getElementById('proof-more').hidden = f!=='hl';
+  document.querySelectorAll('.proof-tab').forEach(function(t){ var a=t.getAttribute('data-f')===f; t.classList.toggle('active',a); t.setAttribute('aria-pressed',a?'true':'false'); });
+}
+document.querySelectorAll('.proof-tab').forEach(function(t){ t.addEventListener('click',function(){
+  showProof(t.getAttribute('data-f')); try{ window.ILT&&ILT.track('proof_market',{market:t.getAttribute('data-f')}); }catch(e){}
+}); });
+document.getElementById('proof-more').addEventListener('click',function(){ showProof('all'); });
+showProof('hl');
+
+// ─── LIGHTBOX (gallery mode) ───
+var lbCards = [], lbIndex = 0;
+function visibleProofCards(){
+  return Array.prototype.filter.call(
+    document.querySelectorAll('.proof-card'),
+    function(c){ return !c.hidden; }
+  );
+}
+function renderLightbox(){
+  var card = lbCards[lbIndex];
+  if(!card) return;
+  var img = card.querySelector('img');
+  var label = card.querySelector('.proof-card-label');
+  document.getElementById('lightbox-img').src = img.src;
+  document.getElementById('lightbox-img').alt = img.alt || 'Enlarged chart';
+  var capEl = document.getElementById('lightbox-cap');
+  var capTxt = '';
+  if(label){ var lc = label.cloneNode(true); Array.prototype.forEach.call(lc.querySelectorAll('.proof-x'), function(n){ n.remove(); }); capTxt = lc.textContent.replace(/\s+/g,' ').trim(); }
+  capEl.textContent = capTxt;
+  if(card.dataset.x){
+    var xa = document.createElement('a'); xa.className='lightbox-x'; xa.href=card.dataset.x; xa.target='_blank'; xa.rel='noopener';
+    xa.textContent='View the post on X ↗'; capEl.appendChild(document.createElement('br')); capEl.appendChild(xa);
+  }
+  document.getElementById('lightbox-count').textContent = (lbIndex+1) + ' / ' + lbCards.length;
+}
+function openLightbox(card){
+  lbCards = visibleProofCards();
+  lbIndex = Math.max(0, lbCards.indexOf(card));
+  if(lbCards.length === 0){ lbCards = [card]; lbIndex = 0; }
+  renderLightbox();
+  document.getElementById('lightbox').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function navLightbox(dir){
+  if(lbCards.length === 0) return;
+  lbIndex = (lbIndex + dir + lbCards.length) % lbCards.length;
+  renderLightbox();
+}
+function closeLightbox(){
+  document.getElementById('lightbox').classList.remove('open');
+  document.body.style.overflow = '';
+}
+document.addEventListener('keydown', function(e){
+  if(!document.getElementById('lightbox').classList.contains('open')) return;
+  if(e.key === 'Escape') closeLightbox();
+  else if(e.key === 'ArrowLeft') navLightbox(-1);
+  else if(e.key === 'ArrowRight') navLightbox(1);
+});
+// swipe support (mobile)
+(function(){
+  var lb = document.getElementById('lightbox'), sx = null;
+  lb.addEventListener('touchstart', function(e){ sx = e.touches[0].clientX; }, {passive:true});
+  lb.addEventListener('touchend', function(e){
+    if(sx === null) return;
+    var dx = e.changedTouches[0].clientX - sx;
+    if(Math.abs(dx) > 48) navLightbox(dx < 0 ? 1 : -1);
+    sx = null;
+  }, {passive:true});
+})();
+
+// ─── USDT COPY ───
+function copyUsdt(btn){
+  var addr = document.getElementById('usdt-addr').textContent.trim();
+  function done(){ btn.textContent='Copied ✓'; btn.classList.add('done');
+    setTimeout(function(){ btn.textContent='Copy'; btn.classList.remove('done'); }, 2200); }
+  if (navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(addr).then(done);
+  } else {
+    var ta=document.createElement('textarea'); ta.value=addr; document.body.appendChild(ta);
+    ta.select(); document.execCommand('copy'); document.body.removeChild(ta); done();
+  }
+}
+
+// ─── NAV scroll state ───
+window.addEventListener('scroll', () => {
+  document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 40);
+}, {passive:true});
+
+// ─── STICKY MOBILE CTA: show after hero, hide over pricing / final CTA ───
+(function(){
+  var bar=document.getElementById('m-cta'); if(!bar) return;
+  // appears as soon as the main hero button has scrolled off screen
+  var hero=document.querySelector('.hero-cta')||document.querySelector('.hero'), stops=[document.getElementById('pricing'),document.querySelector('.final-cta')];
+  function inView(el){ if(!el) return false; var r=el.getBoundingClientRect(); return r.top<window.innerHeight && r.bottom>0; }
+  function upd(){
+    var past = hero ? hero.getBoundingClientRect().bottom < 80 : window.scrollY>600;
+    var on = past && !stops.some(inView) && !document.getElementById('lightbox').classList.contains('open');
+    bar.classList.toggle('show', on); bar.setAttribute('aria-hidden', on?'false':'true');
+    bar.querySelector('a').tabIndex = on?0:-1;
+  }
+  window.addEventListener('scroll',upd,{passive:true}); window.addEventListener('resize',upd); upd();
+})();
+
+// ─── ENGRAVED DIAMOND — slow scroll rotation ───
+(function(){
+  var d = document.querySelector('.dia-g');
+  if(!d) return;
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var ticking = false;
+  function update(){
+    var y = window.scrollY || window.pageYOffset;
+    d.style.setProperty('--dia-spin', ((y / 820) * 360).toFixed(1) + 'deg');
+    ticking = false;
+  }
+  window.addEventListener('scroll', function(){ if(!ticking){ window.requestAnimationFrame(update); ticking=true; } }, {passive:true});
+  update();
+})();
+
+// ─── HERO NEON BEAM: constant-speed comet around the chart frame ───
+(function(){
+  var fig=document.querySelector('.hv-proof'), svg=fig && fig.querySelector('.hv-neon');
+  if(!svg || !svg.animate) return;
+  var rects=[].slice.call(svg.querySelectorAll('rect'));
+  var movers=rects.filter(function(r){ return r.hasAttribute('data-len'); });
+  var still=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var DUR=6800, anims=[], visible=true, lastW=0, lastH=0, raf=0;
+  function layout(){
+    raf=0;
+    var b=svg.getBoundingClientRect(), w=b.width, h=b.height;
+    if(w<10 || h<10 || (Math.abs(w-lastW)<.5 && Math.abs(h-lastH)<.5)) return;
+    lastW=w; lastH=h;
+    // stroke centred on the 1px border line
+    rects.forEach(function(r){
+      r.setAttribute('x','.5'); r.setAttribute('y','.5');
+      r.setAttribute('width',(w-1).toFixed(2)); r.setAttribute('height',(h-1).toFixed(2));
+      r.setAttribute('rx','4'); r.setAttribute('ry','4');
+    });
+    var L; try{ L=rects[0].getTotalLength(); }catch(e){}
+    if(!L || !isFinite(L)) L=2*(w+h-2)-(8-2*Math.PI)*4;
+    var t=anims.length ? (anims[0].currentTime||0)%DUR : 0;
+    anims.forEach(function(a){ a.cancel(); }); anims=[];
+    movers.forEach(function(r){
+      var len=L*parseFloat(r.getAttribute('data-len'));
+      r.style.strokeDasharray=len.toFixed(2)+'px '+(L-len).toFixed(2)+'px';
+      // every layer ends at the same "head" point → comet with a fading tail
+      if(still){ r.style.strokeDashoffset=(len-L*0.62).toFixed(2)+'px'; return; }
+      var a=r.animate([{strokeDashoffset:len+'px'},{strokeDashoffset:(len-L)+'px'}],
+                      {duration:DUR,iterations:Infinity,easing:'linear'});
+      a.currentTime=t; if(!visible) a.pause();
+      anims.push(a);
+    });
+    svg.classList.add('ready');
+  }
+  function queue(){ if(!raf) raf=requestAnimationFrame(layout); }
+  if('ResizeObserver' in window) new ResizeObserver(queue).observe(fig);
+  window.addEventListener('resize',queue,{passive:true});
+  window.addEventListener('load',queue);
+  // pause off-screen (saves battery, keeps the scroll smooth)
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(en){
+      visible=en[0].isIntersecting;
+      anims.forEach(function(a){ visible ? a.play() : a.pause(); });
+    }).observe(fig);
+  }
+  queue();
+})();
+
+// ─── HIGH-TECH FX: hero spotlight, card edge light, counting numbers ───
+(function(){
+  var fine=window.matchMedia('(hover:hover) and (pointer:fine)').matches;
+  var still=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+  document.querySelectorAll('.proof-card,.ft-card,.price-card,.price-bookend,.wall-tile,.feat,.testi-card,.hiw-step,.track-i,.cmp')
+    .forEach(function(el){ el.classList.add('fx'); });
+  if(fine){
+    var hero=document.querySelector('.hero'), raf=0, last=null, ev=null;
+    document.addEventListener('pointermove',function(e){ ev=e; if(!raf) raf=requestAnimationFrame(tick); },{passive:true});
+    function tick(){
+      raf=0; var e=ev; if(!e) return;
+      if(hero){ var r=hero.getBoundingClientRect(), inH=e.clientY>=r.top&&e.clientY<=r.bottom;
+        hero.classList.toggle('lit',inH);
+        if(inH){ hero.style.setProperty('--hx',(e.clientX-r.left)+'px'); hero.style.setProperty('--hy',(e.clientY-r.top)+'px'); } }
+      var t=e.target && e.target.closest ? e.target.closest('.fx') : null;
+      if(last && last!==t) last.classList.remove('on');
+      if(t){ var b=t.getBoundingClientRect(); t.style.setProperty('--mx',(e.clientX-b.left)+'px'); t.style.setProperty('--my',(e.clientY-b.top)+'px'); t.classList.add('on'); }
+      last=t;
+    }
+    document.addEventListener('pointerleave',function(){ if(last){last.classList.remove('on'); last=null;} if(hero) hero.classList.remove('lit'); });
+  }
+  // count-up on the track-record numbers (final text stays exactly as written)
+  var nums=document.querySelectorAll('.track-i b');
+  if(still || !('IntersectionObserver' in window)) return;
+  nums.forEach(function(b){
+    var txt=b.textContent.trim(), m=txt.match(/^(\d+)(.*)$/); if(!m) return;
+    var end=parseInt(m[1],10), suf=m[2]; b.dataset.final=txt;
+    var io=new IntersectionObserver(function(en){
+      if(!en[0].isIntersecting) return; io.disconnect();
+      var t0=performance.now(), dur=1400;
+      (function step(now){ var k=Math.min(1,(now-t0)/dur), ease=1-Math.pow(1-k,3);
+        b.textContent=Math.round(end*ease)+suf; if(k<1) requestAnimationFrame(step); else b.textContent=b.dataset.final; })(t0);
+    },{threshold:.6});
+    io.observe(b);
+  });
+})();
+</script>
+
+<script>
+// ─── CHAT quick contact: bubble appears once the visitor scrolls past the hero; messages go to Gmail via /api/contact ───
+(function(){
+  var MAIL='illumitrade.contact@gmail.com';
+  var fab=document.getElementById('chat-fab'), box=document.getElementById('chat'), hero=document.querySelector('.hero'), lb=document.getElementById('lightbox');
+  if(!fab||!box) return;
+  var form=document.getElementById('chat-form'), txt=document.getElementById('chat-text'), em=document.getElementById('chat-email'),
+      hp=document.getElementById('chat-hp'), err=document.getElementById('chat-err'), btn=document.getElementById('chat-send'), body=document.getElementById('chat-body');
+  var isOpen=false, openedAt=0, sending=false;
+  function track(n,p){ try{ window.ILT&&ILT.track(n,p||{}); }catch(e){} }
+  function upd(){
+    var past = hero ? hero.getBoundingClientRect().bottom < 80 : window.scrollY > 600;
+    fab.classList.toggle('show', (past||isOpen) && !(lb && lb.classList.contains('open')));
+  }
+  function open(prefill, where){
+    if(!isOpen){
+      box.hidden=false; isOpen=true; openedAt=Date.now();
+      requestAnimationFrame(function(){ box.classList.add('open'); });
+      fab.setAttribute('aria-expanded','true'); upd();
+      track('chat_open',{where:where||'bubble'});
+    }
+    if(prefill && !txt.value) txt.value=prefill;
+    if(!form.hidden) setTimeout(function(){ try{ txt.focus({preventScroll:true}); }catch(e){ txt.focus(); } },80);
+  }
+  function close(){
+    box.classList.remove('open'); isOpen=false; fab.setAttribute('aria-expanded','false');
+    setTimeout(function(){ if(!isOpen) box.hidden=true; },230); upd();
+  }
+  fab.addEventListener('click',function(){ isOpen?close():open('','bubble'); });
+  box.querySelector('[data-chat-close]').addEventListener('click',close);
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&isOpen) close(); });
+  // any link with data-chat-open opens the chat instead of the mail app (the mailto: href stays as a no-JS fallback)
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('[data-chat-open]'); if(!a) return;
+    e.preventDefault();
+    var s=a.closest('section[id],header,footer'); open(a.getAttribute('data-chat-open')||'', s?(s.id||s.tagName.toLowerCase()):'page');
+  });
+  function bubble(html, me){ var d=document.createElement('div'); d.className='chat-msg'+(me?' me':''); if(me) d.textContent=html; else d.innerHTML=html; body.appendChild(d); body.scrollTop=body.scrollHeight; }
+  function fail(msg, field){
+    err.innerHTML=msg; btn.disabled=false; btn.textContent='Send →'; sending=false;
+    if(field==='email'){ em.setAttribute('aria-invalid','true'); em.focus(); }
+    if(field==='message'){ txt.setAttribute('aria-invalid','true'); txt.focus(); }
+  }
+  [txt,em].forEach(function(el){ el.addEventListener('input',function(){ el.removeAttribute('aria-invalid'); err.textContent=''; }); });
+  form.addEventListener('submit',function(e){
+    e.preventDefault(); if(sending) return;
+    var message=txt.value.trim(), email=em.value.trim();
+    if(message.length<2) return fail('Please type your question.','message');
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return fail('Please enter your email so we can reply.','email');
+    sending=true; btn.disabled=true; btn.textContent='Sending…'; err.textContent='';
+    var ref=''; try{ ref=(window.ILT&&ILT.ref&&ILT.ref())||''; }catch(x){}
+    fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({message:message,email:email,website:hp.value,elapsed:Date.now()-openedAt,page:location.pathname,ref:ref})})
+      .then(function(r){ return r.json().catch(function(){return {};}).then(function(j){ return {ok:r.ok,j:j}; }); })
+      .then(function(x){
+        if(!x.ok||!x.j.ok){ var j=x.j||{}; if(j.field) return fail(j.error, j.field); throw 0; }
+        bubble(message,true);
+        var safe=email.replace(/[<>&"]/g,'');
+        bubble('Thanks! Your message is in. We\'ll reply personally to <b>'+safe+'</b>. Check your spam folder if you don\'t see it.');
+        form.hidden=true; sending=false; track('chat_sent');
+      })
+      .catch(function(){ fail('Couldn\'t send right now. Email us directly at <a href="mailto:'+MAIL+'">'+MAIL+'</a>.'); track('chat_error'); });
+  });
+  window.addEventListener('scroll',upd,{passive:true}); window.addEventListener('resize',upd); upd();
+})();
+</script>
+
+<script>
+// ─── ON-SITE CHECKOUT ─────────────────────────────────────────────────────
+// Every Stripe button keeps its Payment Link as href: if anything here fails
+// (no keys yet, Stripe.js blocked, API error) the visitor simply goes to the
+// usual Stripe page — a sale is never lost.
+(function(){
+  var API='/api/checkout', STRIPE_JS='https://js.stripe.com/dahlia/stripe.js';
+  var PLANS={
+    monthly:{name:'1 Month', sub:'7 days free · then $80/mo · cancel in 1 click', cta:'Start my free trial', then:'Then $80/mo after your 7-day trial', why:'$0 today. Card required so your access starts instantly. Reminder email 2 days before day 7. Cancel in 1 click.', trust:'$0 today · Cancel in 1 click'},
+    m3:{name:'3 Months', sub:'One-time $210 · save $30 · no auto-renew', cta:'Pay & get access', then:'One-time payment · no auto-renew', trust:'One-time payment · 14-day money-back guarantee'},
+    m6:{name:'6 Months', sub:'One-time $360 · save $120 · no auto-renew', cta:'Pay & get access', then:'One-time payment · no auto-renew', trust:'One-time payment · 14-day money-back guarantee'},
+    y1:{name:'1 Year', sub:'One-time $699 · save $261 · no auto-renew', cta:'Pay & get access', then:'One-time payment · no auto-renew', trust:'One-time payment · 14-day money-back guarantee'},
+    lifetime:{name:'Lifetime', sub:'One-time $3,750 · all future updates included', cta:'Pay & get lifetime access', then:'One-time payment · lifetime access', trust:'One-time payment · 14-day money-back guarantee'}
+  };
+  var $=function(id){return document.getElementById(id);};
+  var co=$('co'); if(!co || !window.fetch || !window.Promise) return;
+  // plain reminder, monthly free trial only (no checkbox, no extra click)
+  var NOTE_MONTHLY='I understand my free week turns into $80/month unless I cancel (1 click) before it ends. We email you a reminder 2 days before it ends.';
+  // Promo code (6-month plan only): typed in the checkout, or carried by /lp?promo=CODE (applied when the session is created)
+  var PROMO_PLANS={m6:1}, urlPromo='';
+  try{
+    var pm=/[?&]promo=([A-Za-z0-9-]{3,40})(&|#|$)/.exec(location.search);
+    if(pm) sessionStorage.setItem('ilt_promo',pm[1]);
+    urlPromo=sessionStorage.getItem('ilt_promo')||'';
+  }catch(e){}
+  function promoMsg(t,c){ var m=$('co-promo-msg'); if(!m) return; m.textContent=t||''; m.className='co-promo-msg'+(c?' '+c:''); }
+  function promoReset(p){
+    var box=$('co-promo'); if(!box) return;
+    box.hidden=!PROMO_PLANS[p];
+    $('co-promo-form').hidden=true; $('co-promo-toggle').hidden=false; $('co-promo-input').value=''; promoMsg('');
+  }
+  var ready=false, plan=null, fallbackUrl=null, stripeP=null, checkout=null, actionsP=null, lastFocus=null, busy=false;
+
+  // is checkout configured on the server? (until then: normal Stripe links)
+  var checked=false;   // true once the server has answered (or failed)
+  var readyP=fetch(API,{cache:'no-store'}).then(function(r){return r.ok?r.json():{ready:false};})
+    .then(function(j){ ready=!!(j && j.ready); if(ready) setTimeout(loadStripe, 2500); })
+    .catch(function(){ ready=false; })
+    .then(function(){ checked=true; });
+
+  function loadStripe(){
+    if(stripeP) return stripeP;
+    stripeP=new Promise(function(res,rej){
+      if(window.Stripe) return res(window.Stripe);
+      var sc=document.createElement('script'); sc.src=STRIPE_JS; sc.async=true;
+      sc.onload=function(){ window.Stripe?res(window.Stripe):rej(new Error('Stripe.js')); };
+      sc.onerror=function(){ stripeP=null; rej(new Error('Stripe.js blocked')); };
+      document.head.appendChild(sc);
+      setTimeout(function(){ rej(new Error('Stripe.js timeout')); }, 12000);
+    });
+    return stripeP;
+  }
+  function goFallback(){ try{ window.ILT&&ILT.track('checkout_fallback',{plan:plan}); }catch(e){} if(fallbackUrl){ var u=fallbackUrl; close(); window.location.href=u; } }
+
+  document.addEventListener('click',function(e){
+    var a=e.target.closest && e.target.closest('a[data-plan]');
+    if(!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    var p=a.getAttribute('data-plan'); if(!PLANS[p]) return;
+    if(ready){ e.preventDefault(); open(p, a.href, a); return; }
+    if(checked) return;   // the server said on-site checkout is off → normal Stripe link
+    // clicked before the server answered (first second, slow phone): wait for it instead of leaving the page
+    e.preventDefault();
+    var href=a.href, src=a, waited=false;
+    var done=function(){ if(waited) return; waited=true; if(ready) open(p, href, src); else window.location.href=href; };
+    readyP.then(done); setTimeout(done, 4000);
+  });
+
+  function step(n){
+    $('co-step1').hidden = n!==1; $('co-step2').hidden = n!==2;
+    $('co-s1').className = n===1?'on':'done'; $('co-s2').className = n===2?'on':'';
+  }
+  function open(p, href, src){
+    plan=p; fallbackUrl=href; lastFocus=src||null;
+    if(PROMO_PLANS[p] && urlPromo){ fallbackUrl=href+(href.indexOf('?')<0?'?':'&')+'prefilled_promo_code='+encodeURIComponent(urlPromo); }
+    promoReset(p);
+    var c=PLANS[p];
+    $('co-plan-name').textContent=c.name; $('co-plan-sub').textContent=c.sub;
+    $('co-trust').innerHTML='🔒 Secured by <b>Stripe</b> · '+c.trust;
+    $('co-err1').textContent=''; $('co-err2').textContent='';
+    var nt=$('co-note'); nt.textContent=NOTE_MONTHLY; nt.hidden=(p!=='monthly');
+    var uf=$('co-ufield'), ua=$('co-addu'); if(uf&&ua){ var hv=!!$('co-user').value; uf.hidden=!hv; ua.hidden=hv; }
+    step(1); loadStripe().catch(function(){});
+    window.ILT&&ILT.track('checkout_open',{plan:p},'checkout',{});
+    co.hidden=false; document.body.classList.add('co-lock');
+    requestAnimationFrame(function(){ co.classList.add('open'); });
+    setTimeout(function(){ ($('co-email').value&&!$('co-ufield').hidden?$('co-user'):$('co-email')).focus(); }, 60);
+  }
+  function close(){
+    if(!co.hidden){ try{ window.ILT&&ILT.track('checkout_close',{plan:plan,step:$('co-step2').hidden?1:2}); }catch(e){} }
+    co.classList.remove('open'); document.body.classList.remove('co-lock');
+    setTimeout(function(){ co.hidden=true; resetPayment(); }, 260);
+    if(lastFocus && lastFocus.focus) try{ lastFocus.focus({preventScroll:true}); }catch(e){}
+  }
+  function resetPayment(){
+    checkout=null; actionsP=null; busy=false;
+    $('co-express').innerHTML=''; $('co-or').hidden=true;
+    $('co-payment').innerHTML='<div class="co-sk"></div><div class="co-sk"></div><div class="co-sk" style="width:60%"></div>';
+    $('co-due').textContent='—'; var b=$('co-pay'); b.disabled=true;
+  }
+  co.addEventListener('click',function(e){
+    if(e.target.closest('[data-co-close]')){
+      var isChange=e.target.closest('.co-change'); if(isChange) e.preventDefault();
+      close();
+      if(isChange){ var pr=$('pricing'); if(pr) pr.scrollIntoView({behavior:'smooth'}); }
+    }
+  });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape' && !co.hidden) close(); });
+  $('co-edit').addEventListener('click',function(){ resetPayment(); step(1); ($('co-ufield').hidden?$('co-email'):$('co-user')).focus(); });
+  $('co-addu').addEventListener('click',function(){ $('co-addu').hidden=true; $('co-ufield').hidden=false; $('co-user').focus(); });
+
+  // step 1 → create the Checkout Session, then mount Stripe Elements
+  var EMAIL_RE=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/, USER_RE=/^@?[A-Za-z0-9_.\-]{2,40}$/;
+  $('co-step1').addEventListener('submit',function(e){
+    e.preventDefault(); if(busy) return;
+    var em=$('co-email'), us=$('co-user'), err=$('co-err1');
+    var email=em.value.trim(), user=us.value.trim().replace(/^@/,'');
+    em.setAttribute('aria-invalid','false'); us.setAttribute('aria-invalid','false'); err.textContent='';
+    if(!EMAIL_RE.test(email)){ em.setAttribute('aria-invalid','true'); err.textContent='Please enter a valid email.'; em.focus(); return; }
+    if(user && !USER_RE.test(user)){ us.setAttribute('aria-invalid','true'); err.textContent='This TradingView username looks wrong (letters, numbers, _ . - only). You can also leave it empty.'; us.focus(); return; }
+    busy=true; var nb=$('co-next'); nb.disabled=true;
+    try{ window.ILT&&ILT.track('checkout_email_ok',{plan:plan,has_user:user?1:0}); }catch(e){}
+    $('co-who-email').textContent=email; $('co-who-user').textContent=user?('@'+user):'TradingView username: later';
+    $('co-then').textContent=PLANS[plan].then;
+    var cw=$('co-why'); if(cw){ if(PLANS[plan].why){ cw.textContent=PLANS[plan].why; cw.hidden=false; } else { cw.hidden=true; } }
+    $('co-pay').innerHTML=PLANS[plan].cta+' <span class="arr">→</span>';
+    promoReset(plan);
+    step(2);
+
+    var sessionP=fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({plan:plan,email:email,username:user,promo:(PROMO_PLANS[plan]&&urlPromo)?urlPromo:undefined})})
+      .then(function(r){ return r.json().then(function(j){ j._status=r.status; return j; }); });
+
+    Promise.all([sessionP, loadStripe()]).then(function(v){
+      var j=v[0];
+      if(j._status===400){ step(1); err.textContent=j.error||'Please check your details.';
+        if(j.field){ var f=j.field==='email'?em:us; f.setAttribute('aria-invalid','true'); f.focus(); } throw 'handled'; }
+      if(!j.clientSecret || !j.publishableKey) throw new Error(j.error||'no session');
+      if(j.promo){ $('co-promo-toggle').hidden=true; promoMsg('\u2713 Code '+String(j.promo).toUpperCase()+' applied','ok'); } else if(j.promo_debug){ try{ console.warn('promo not applied',j.promo_debug); }catch(e){} }
+      mount(j);
+    }).catch(function(x){ if(x!=='handled') goFallback(); })
+      .then(function(){ busy=false; nb.disabled=false; });
+  });
+
+  var APPEARANCE={
+    theme:'night',
+    variables:{colorPrimary:'#5fcabd', colorBackground:'#08090b', colorText:'#f3f5f7', colorTextSecondary:'#878d96',
+      colorDanger:'#d96a93', fontFamily:'"Hanken Grotesk", system-ui, sans-serif', fontSizeBase:'15px', borderRadius:'4px', spacingUnit:'4px'},
+    rules:{
+      '.Input':{border:'1px solid rgba(255,255,255,0.12)', boxShadow:'none'},
+      '.Input:focus':{border:'1px solid #5fcabd', boxShadow:'0 0 0 1px rgba(95,202,189,0.35)'},
+      '.Tab':{border:'1px solid rgba(255,255,255,0.10)', boxShadow:'none', backgroundColor:'#08090b'},
+      '.Tab--selected':{border:'1px solid #5fcabd', boxShadow:'none'}
+    }
+  };
+  var FONTS=[{cssSrc:'https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap'}];
+
+  function mount(j){
+    var stripe=window.Stripe(j.publishableKey);
+    var opts={clientSecret:j.clientSecret, elementsOptions:{appearance:APPEARANCE, fonts:FONTS}};
+    try{ checkout=stripe.initCheckoutElementsSdk(Object.assign({adaptivePricing:{allowed:true}},opts)); } // local currency when enabled in Stripe
+    catch(e){ checkout=stripe.initCheckoutElementsSdk(opts); }
+    checkout.on('change',function(s){
+      try{ $('co-due').textContent=s.total.total.amount; }catch(e){}
+      $('co-pay').disabled=!s.canConfirm;
+    });
+    $('co-payment').innerHTML='';
+    try{
+      var ex=checkout.createExpressCheckoutElement();
+      ex.on('ready',function(ev){ if(ev && ev.availablePaymentMethods) $('co-or').hidden=false; });
+      ex.on('confirm',function(ev){ confirmWith({expressCheckoutConfirmEvent:ev}); });
+      ex.mount('#co-express');
+    }catch(e){ /* wallets optional */ }
+    var pe=checkout.createPaymentElement({layout:'tabs'});
+    pe.mount('#co-payment');
+    try{ pe.on('ready',function(){ try{ window.ILT&&ILT.track('checkout_card_shown',{plan:plan}); }catch(e){} }); }catch(e){}
+    actionsP=checkout.loadActions();
+    actionsP.then(function(r){ if(!r || r.type==='error') goFallback(); }).catch(goFallback);
+  }
+
+  function confirmWith(opts){
+    var b=$('co-pay'), err=$('co-err2'); err.textContent=''; b.disabled=true;
+    try{ window.ILT&&ILT.track('checkout_pay_click',{plan:plan}); }catch(e){}
+    var label=b.innerHTML; b.textContent='Processing…';
+    (actionsP||Promise.reject()).then(function(r){
+      if(!r || r.type==='error') throw new Error('load');
+      return r.actions.confirm(opts||undefined);
+    }).then(function(res){
+      // success → Stripe redirects to /thankyou ; we only land here on an error
+      if(res && res.type==='error'){ err.textContent=res.error.message; try{ window.ILT&&ILT.track('checkout_error',{plan:plan,msg:String(res.error.message||'').slice(0,60)}); }catch(e){} }
+    }).catch(function(){ err.textContent='Something went wrong. Please try again.'; })
+      .then(function(){ b.innerHTML=label; b.disabled=false; });
+  }
+  $('co-pay').addEventListener('click',function(){ confirmWith(); });
+
+  // promo code box (6-month plan)
+  (function(){
+    var pt=$('co-promo-toggle'), pf=$('co-promo-form'); if(!pt||!pf) return;
+    pt.addEventListener('click',function(){ pt.hidden=true; pf.hidden=false; $('co-promo-input').focus(); });
+    pf.addEventListener('submit',function(e){
+      e.preventDefault();
+      var code=$('co-promo-input').value.trim(); if(!code||!actionsP) return;
+      var btn=pf.querySelector('button'); btn.disabled=true; promoMsg('');
+      actionsP.then(function(r){
+        if(!r||r.type==='error') throw new Error('load');
+        return r.actions.applyPromotionCode(code);
+      }).then(function(res){
+        if(res && res.type==='success'){ pf.hidden=true; promoMsg('\u2713 Code '+code.toUpperCase()+' applied','ok'); window.ILT&&ILT.track('promo_apply',{ok:1,plan:plan}); }
+        else { promoMsg((res&&res.error&&res.error.message)||'This code is not valid.','bad'); window.ILT&&ILT.track('promo_apply',{ok:0,plan:plan}); }
+      }).catch(function(){ promoMsg('Could not apply the code. Please try again.','bad'); })
+        .then(function(){ btn.disabled=false; });
+    });
+  })();
+})();
+</script>
+
+<script>
+// In-page jumps to the offer / pricing. The page is long and its images load while it scrolls, which pushes the
+// target further down: load the images above it first, then re-aim until it stays put (stops if the visitor scrolls).
+(function(){
+  function aim(el, smooth){
+    var nav=document.getElementById('nav'), r=nav?nav.getBoundingClientRect():null;
+    var top=el.getBoundingClientRect().top+window.pageYOffset-((r&&r.bottom>0)?r.bottom:0)-14;
+    window.scrollTo({top:Math.max(0,top), behavior:smooth?'smooth':'auto'});
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href="#pricing"]');
+    if(!a || a.hasAttribute('data-co-close') || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    var target=document.getElementById('pricing');
+    if(!target) return;
+    e.preventDefault();
+    try{ document.querySelectorAll('img[loading="lazy"]').forEach(function(im){
+      if(im.compareDocumentPosition(target) & Node.DOCUMENT_POSITION_FOLLOWING) im.loading='eager'; }); }catch(x){}
+    var stop=false, off=function(){ stop=true; };
+    ['wheel','touchstart','keydown'].forEach(function(t){ window.addEventListener(t, off, {once:true, passive:true}); });
+    aim(target, true);
+    [900, 1800, 3000].forEach(function(ms){ setTimeout(function(){ if(!stop) aim(target, false); }, ms); });
+    try{ history.replaceState(null, '', '#pricing'); }catch(x){}
+  });
+})();
+</script>
+
+<script>
+/* Ad traffic mode: lp?offer=trial, or any paid X click (utm_source=X&utm_medium=paid), puts the free week first (matches the ads). */
+(function(){
+  try{
+    var q=location.search;
+    var m=/[?&]offer=(trial)(&|#|$)/.exec(q) || (/[?&]utm_source=x(&|#|$)/i.test(q) && /[?&]utm_medium=paid(&|#|$)/i.test(q));
+    if(m) sessionStorage.setItem('ilt_offer','trial');
+    if(sessionStorage.getItem('ilt_offer')!=='trial') return;
+    var tr='https://buy.stripe.com/bJe7sK0Jnd4t4uEfxK0Ba0b';
+    function set(a,plan,href,html){ a.setAttribute('data-plan',plan); a.setAttribute('href',href); a.innerHTML=html; }
+    var mi=document.querySelector('.hero-micro');
+    if(mi) mi.innerHTML='Free week: $0 today · card required · cancel in 1 click · <a href="#pricing">See plans</a>';
+    var hb=document.querySelector('.hero-cta a.btn'); if(hb) set(hb,'monthly',tr,'Start free week <span class="arr">→</span>');
+    var nv=document.querySelector('.nav-cta');
+    if(nv && nv.getAttribute('data-plan')==='m6'){ set(nv,'monthly',tr,'Start free week'); }
+    var all=document.querySelectorAll('a.btn[data-plan="m6"]');
+    for(var i=0;i<all.length;i++){ var a=all[i];
+      if(/^Get 6 Months · \$360/.test(a.textContent.trim())) set(a,'monthly',tr,'Try 7 days free <span class="arr">→</span>');
+    }
+    var sub=document.querySelector('.m-cta-sub'); if(sub) sub.textContent='$0 today · cancel in 1 click';
+  }catch(e){}
+})();
+</script>
+</body>
+</html>

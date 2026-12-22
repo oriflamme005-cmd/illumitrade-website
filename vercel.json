@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/home",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/x",
       "destination": "/?utm_source=x&utm_medium=social&utm_campaign=bio",
       "permanent": false
@@ -70,6 +75,10 @@
     {
       "source": "/lp",
       "destination": "/lp.html"
+    },
+    {
+      "source": "/lp2",
+      "destination": "/lp2.html"
     },
     {
       "source": "/start",
