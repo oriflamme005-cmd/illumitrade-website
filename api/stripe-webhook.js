@@ -523,17 +523,19 @@ function welcomeEmail({ first, trialEnd, planLabel, username, bfUntil }) {
       ? `Welcome to IllumiTrade. Your payment is confirmed and your 1 year plan is active. As a Black Friday bonus you get 3 extra months: your access runs for 15 months, until ${bfUntil}. Thank you for your trust.`
       : `Welcome to IllumiTrade. Your payment is confirmed${planLabel ? ` and your ${planLabel} plan is active` : ''}. Thank you for your trust.`;
   const access = username
-    ? `Your access is being activated now on the TradingView account "${username}". You'll get a TradingView notification within a few hours. As soon as it arrives, take these 5 minutes:`
-    : `To switch on your indicators, I just need your TradingView username. Reply to this email with it (you'll find it by clicking your profile picture in the top-right corner of TradingView) and I'll grant access within a few hours. As soon as it's on, take these 5 minutes:`;
+    ? `Your access is being activated now on the TradingView account "${username}". You'll get a TradingView notification within a few hours. As soon as it arrives, take 5 minutes to see your first Diamond:`
+    : `To switch on your indicators, I just need your TradingView username. Reply to this email with it (you'll find it by clicking your profile picture in the top-right corner of TradingView) and I'll grant access within a few hours. As soon as it's on, take 5 minutes to see your first Diamond:`;
 
-  // ---- "First setup in 5 minutes" quickstart (same rules as the Quick Start Guide, pages 4-8) ----
-  const step1Title = 'STEP 1 · Add the 3 indicators (2 min)';
+  // ---- "See your first Diamond in 5 minutes" (same rules as the Quick Start Guide, pages 4-9) ----
+  // Starts with ONE indicator: a free TradingView account only allows 2 per chart, and has no indicator alerts and no Pine Screener.
+  const step1Title = 'STEP 1 · Add one indicator (1 min)';
   const step1 = [
-    'Open any chart → Indicators (fx) → Invite-only scripts tab → add:',
-    'ILT® V1 2026 · ILT® 2.0 2026 · ILT® Add-on 2026',
-    'Then toolbar → Save indicator template (name it "ILT"): all 3 load in one click on any chart.',
+    'Open a chart you know (gold, a stock, BTC…) on the Daily timeframe → Indicators (fx) → Invite-only scripts tab → add:',
+    'ILT® V1 2026',
+    'That\'s all you need for now. The Diamonds and the dashboard are in this one.',
   ];
-  const step2Title = 'STEP 2 · Learn the one setup to watch, on ILT® V1 (2 min)';
+  const step2Title = 'STEP 2 · Find a past Diamond (2 min)';
+  const step2 = 'Scroll back until you see Aqua Diamonds on ILT® V1, then look at what price did next. Do it on 3 or 4 of them. Some lead to a big move, some don\'t. These rules help you tell them apart:';
   const rules = [
     ['GCL sloping down', 'sideways market. No trade, just wait.'],
     ['Aqua Diamonds on a low GCL', 'a move is loading. Get ready, don\'t act yet.'],
@@ -541,26 +543,33 @@ function welcomeEmail({ first, trialEnd, planLabel, username, bfUntil }) {
     ['Direction', 'Colored Line Aqua → long. Fuchsia → short.'],
     ['Exit', 'the Colored Line flips colour, or Fuchsia Diamonds appear (exhaustion).'],
   ];
-  const step3Title = 'STEP 3 · Find a market where a setup is loading (1 min)';
-  const step3 = 'Open your favourite chart and look at the V1 dashboard on the right: one column per timeframe. A setup loading on several timeframes at once is the strongest one. Trade in the direction of the higher-timeframe trend.';
-  const step3Patience = 'Important: a clean setup does not appear every day. On a single market, a clean multi-timeframe setup can take several weeks to form, and that is exactly what makes it worth waiting for. If your market shows nothing clean today, don\'t force a trade: check other tickers (BTC, ETH, gold, silver, oil, indices, major stocks…) until you find one where the setup is loading.';
-  const bonusTitle = 'BONUS · Find every diamond in one click';
-  const bonus = [
-    'Your access also includes the ILT® GCL Scanners. They scan your whole watchlist in TradingView\'s Pine Screener and show you instantly which markets have a 💎 Diamond: no more checking charts one by one.',
-    'Indicators (fx) → Invite-only scripts → click the ⭐ on "ILT GCL Scanner 2026 - Pine Screener" (D/W/M) and/or the Intraday one (15m to 4H). Then Products → Screeners → Pine → choose your watchlist and the scanner, timeframe 1D (15m for Intraday), set "New Daily Diamond" to True and click Scan.',
-    'Higher the timeframe, bigger the move. The full how-to is on the last pages of both guides.',
+  const step3Title = 'STEP 3 · See if one is loading now (1 min)';
+  const step3 = 'Look at the V1 dashboard on the right: one column per timeframe. An Aqua 💎 means a setup is loading there. Several at once is the strongest case. Trade in the direction of the higher-timeframe trend.';
+  const step3Patience = 'Nothing today? That\'s normal. On one market, a clean setup can take several weeks to form. Don\'t force a trade: check other markets (gold, silver, oil, indices, major stocks, BTC, ETH…).';
+  const step4Title = 'STEP 4 · Let the alert do the waiting (1 min)';
+  const step4 = [
+    'Right-click ILT® V1 2026 → Add alert → Less Than → 4 → Once Per Bar. TradingView then alerts you when the GCL gets that low, on the timeframe of your chart.',
+    'Alerts on indicators need a paid TradingView plan. On a free account, check the dashboard once a day instead.',
+  ];
+  const planTitle = 'NEXT · Add the rest of your kit';
+  const planRows = [
+    ['Free TradingView account', '2 indicators per chart. Use ILT® V1 2026 + ILT® Add-on 2026.'],
+    ['Paid TradingView plan', 'add ILT® 2.0 2026 and ILT® Add-on 2026, then toolbar → Save indicator template: everything loads in one click.'],
+    ['Scanners (paid TradingView plan)', 'the ILT® GCL Scanners check your whole watchlist and list the markets with a 💎. The how-to is on the last pages of both guides.'],
   ];
   const phoneTip = 'On your phone? If the dashboard covers your chart: open the indicator\'s Settings → Dashboard Settings → Layout → Vertical (1 column), then Text size → Tiny, and save your chart layout. The Quick Start Guide shows it step by step, right after the setup page.';
-  const guideLine = 'When you have 15 more minutes: the Quick Start Guide walks you through a full trade, step by step. 79%+ of members who took the time to understand these conditions stayed with ILT®.';
+  const guideLine = 'When you have 15 more minutes: the Quick Start Guide walks you through a full trade, step by step.';
+  const note = 'ILT® is charting software. A Diamond marks a chart condition, not a guaranteed move. Not financial advice.';
 
   const text = [
     hi, '', status, '', access, '',
     step1Title, ...step1, '',
-    step2Title, ...rules.map(([k, v]) => '• ' + k + ': ' + v),
+    step2Title, step2, ...rules.map(([k, v]) => '• ' + k + ': ' + v),
     'What it looks like on a real chart: ' + LINKS.chart, '',
     step3Title, step3, '',
     step3Patience, '',
-    bonusTitle, ...bonus, '',
+    step4Title, ...step4, '',
+    planTitle, ...planRows.map(([k, v]) => '• ' + k + ': ' + v), '',
     phoneTip, '',
     guideLine, '',
     'Quick Start Guide:', LINKS.quick, '',
@@ -568,7 +577,7 @@ function welcomeEmail({ first, trialEnd, planLabel, username, bfUntil }) {
     'Private Telegram community:', LINKS.telegram, '',
     'Manage your subscription:', LINKS.portal, '',
     'If anything is unclear, just reply here. I read every message personally.', '',
-    'Best regards,', '', 'ILT 💎', 'www.illumitrade.com', LINKS.x,
+    'Best regards,', '', 'ILT 💎', 'www.illumitrade.com', LINKS.x, '', note,
   ].join('\n');
 
   const esc = (x) => String(x).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -584,6 +593,7 @@ ${h(step1Title)}
 <p style="margin:0 0 6px"><b>${esc(step1[1])}</b></p>
 <p style="margin:0">${esc(step1[2])}</p>
 ${h(step2Title)}
+<p style="margin:0 0 8px">${esc(step2)}</p>
 <ul style="margin:0 0 12px;padding-left:20px">
 ${rules.map(([k, v]) => `<li style="margin:0 0 6px"><b>${esc(k)}:</b> ${esc(v)}</li>`).join('\n')}
 </ul>
@@ -592,10 +602,13 @@ ${rules.map(([k, v]) => `<li style="margin:0 0 6px"><b>${esc(k)}:</b> ${esc(v)}<
 ${h(step3Title)}
 <p style="margin:0 0 10px">${esc(step3)}</p>
 <p style="margin:0;padding:10px 12px;background:#eef8f7;border-left:3px solid #0b7f75">${esc(step3Patience)}</p>
-${h(bonusTitle)}
-<p style="margin:0 0 6px">${esc(bonus[0])}</p>
-<p style="margin:0 0 6px">${esc(bonus[1])}</p>
-<p style="margin:0"><b>${esc(bonus[2])}</b></p>
+${h(step4Title)}
+<p style="margin:0 0 6px">${esc(step4[0])}</p>
+<p style="margin:0">${esc(step4[1])}</p>
+${h(planTitle)}
+<ul style="margin:0 0 12px;padding-left:20px">
+${planRows.map(([k, v]) => `<li style="margin:0 0 6px"><b>${esc(k)}:</b> ${esc(v)}</li>`).join('\n')}
+</ul>
 <p style="margin:14px 0 0;padding:10px 12px;background:#eef8f7;border-left:3px solid #0b7f75">${esc(phoneTip)}</p>
 <p style="margin:22px 0 14px">${esc(guideLine)}</p>
 ${block('Quick Start Guide:', LINKS.quick)}
@@ -605,9 +618,10 @@ ${block('Manage your subscription:', LINKS.portal)}
 <p>If anything is unclear, just reply here. I read every message personally.</p>
 <p>Best regards,</p>
 <p>ILT 💎<br><a href="${LINKS.site}">www.illumitrade.com</a><br><a href="${LINKS.x}">${LINKS.x}</a></p>
+<p style="font-size:12px;color:#777">${esc(note)}</p>
 </div>`;
 
-  const subject = first ? `Your ILT® Trader Kit is ready, ${first}: first setup in 5 minutes` : 'Your ILT® Trader Kit is ready: first setup in 5 minutes';
+  const subject = first ? `Welcome ${first}: see your first Diamond in 5 minutes` : 'Welcome to ILT®: see your first Diamond in 5 minutes';
   return { subject, text, html };
 }
 

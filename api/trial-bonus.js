@@ -149,18 +149,25 @@ function fmtDate(sec) {
 function bonusEmail({ first, newEnd, days }) {
   const hi = first ? `Hi ${first},` : 'Hi there,';
   const date = fmtDate(newEnd);
-  const intro = `Quick update on your ILT® free trial: I've just added ${days} extra free days, so you have more time to read the guide and test the indicator on your own charts.`;
+  const intro = `Quick update on your ILT® free trial: I've just added ${days} extra free days, so you have more time to test it on your own charts.`;
   const when = `Your trial now runs until ${date} (same time of day you started). Nothing is charged before then, and you can cancel in 1 click any time before it ends.`;
-  const how = 'Where to start (about 10 minutes):';
+  const how = 'Not started yet? 5 minutes are enough to see your first Diamond:';
+  const steps = [
+    'Open a market you know on the Daily timeframe and add ILT® V1 2026 (Indicators → Invite-only scripts).',
+    'Scroll back to the last Aqua Diamonds and look at what price did next. Not every Diamond leads to a move: the rules are in the Quick Start Guide.',
+    'Set your alert: right-click ILT® V1 2026 → Add alert → Less Than → 4. This needs a paid TradingView plan. On a free account, check the V1 dashboard once a day instead.',
+  ];
+  const stuck = 'Stuck on any step? Reply to this email and tell me where. I read every message personally.';
   const prepaid = 'Prefer to pay less per month? Prepaid plans start at $58/month: pay once, no auto-renew, with a 14-day money-back guarantee. If you switch, your free trial closes automatically, so you are never charged twice:';
 
   const text = [
     hi, '', intro, '', when, '',
     how,
-    '1. Quick Start Guide (5 min read): ' + LINKS.quick,
-    '2. Full Edition Guide, for the details: ' + LINKS.full,
-    '3. Save time with the ILT® GCL Scanners: they scan your whole watchlist in TradingView\'s Pine Screener and show every market with a 💎 Diamond (how-to on the last pages of the guides).',
-    '4. Stuck on the setup? Reply to this email, or ask in the private Telegram: ' + LINKS.telegram, '',
+    ...steps.map((x, i) => (i + 1) + '. ' + x), '',
+    stuck, '',
+    'Quick Start Guide: ' + LINKS.quick,
+    'Full Edition Guide, for the details: ' + LINKS.full,
+    'Private Telegram: ' + LINKS.telegram, '',
     prepaid + ' ' + LINKS.prepaid, '',
     'Manage or cancel your subscription: ' + LINKS.portal, '',
     'Best regards,', '', 'ILT 💎', 'www.illumitrade.com', LINKS.x,
@@ -172,13 +179,12 @@ function bonusEmail({ first, newEnd, days }) {
 <p>${esc(hi)}</p>
 <p>${esc(intro)}</p>
 <p><b>${esc(when)}</b></p>
-<p>${esc(how)}</p>
+<p><b>${esc(how)}</b></p>
 <ol style="margin:0 0 14px;padding-left:20px">
-<li>Quick Start Guide (5 min read): ${a(LINKS.quick)}</li>
-<li>Full Edition Guide, for the details: ${a(LINKS.full)}</li>
-<li>Save time with the ILT® GCL Scanners: they scan your whole watchlist in TradingView's Pine Screener and show every market with a 💎 Diamond (how-to on the last pages of the guides).</li>
-<li>Stuck on the setup? Reply to this email, or ask in the private Telegram: ${a(LINKS.telegram)}</li>
+${steps.map((x) => `<li style="margin:0 0 6px">${esc(x)}</li>`).join('\n')}
 </ol>
+<p>${esc(stuck)}</p>
+<p>Quick Start Guide: ${a(LINKS.quick)}<br>Full Edition Guide, for the details: ${a(LINKS.full)}<br>Private Telegram: ${a(LINKS.telegram)}</p>
 <p>${esc(prepaid)} <a href="${LINKS.prepaid}">See the prepaid plans</a></p>
 <p>Manage or cancel your subscription: ${a(LINKS.portal)}</p>
 <p>Best regards,</p>
