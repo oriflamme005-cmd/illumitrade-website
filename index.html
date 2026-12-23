@@ -1242,6 +1242,27 @@ section{padding:104px 0}
 @keyframes gemGlint{0%,62%,100%{opacity:0;transform:scale(.3) rotate(0)}76%{opacity:1;transform:scale(1) rotate(45deg)}}
 .hv-ring{left:27.3%;top:84.9%}
 @media (prefers-reduced-motion:reduce){.gem-glint{animation:none}}
+
+/* ── Dec 23: six charts, readable on a phone; hero chart moved up on mobile ── */
+.proof-card picture{display:block}
+#proof-all > .proof-card:nth-child(n){grid-column:auto;justify-self:stretch;width:auto}
+#proof-all > .proof-card[hidden]{display:none}
+#proof-all .proof-zoom{top:12px;left:12px;right:auto;bottom:auto}
+#proof-all .imgwrap:has(img[src*="oil-apr"]) .proof-zoom{top:auto;bottom:12px}
+.proof-x-all{text-align:center;margin:26px 0 0;font-size:15px}
+.proof-x-all a{color:var(--accent);text-decoration:underline;text-underline-offset:4px;display:inline-block;padding:10px}
+@media (max-width:640px){
+  .hero .hero-grid{gap:0}
+  .hero .hero-grid>div{display:contents}
+  .hero-grid .hero-badge{order:1;justify-self:start}
+  .hero-grid h1{order:2}
+  .hero-grid .lede{order:3}
+  .hero-grid .hero-cta{order:4}
+  .hero-grid .offer-chips{order:5}
+  .hero-grid>.hv-proof{order:6;margin-top:26px}
+  .hero-grid .offer-alt{order:7;margin-top:20px}
+  .hero-grid .hero-quote{order:8}
+}
 </style>
 </head>
 <body>
@@ -1391,31 +1412,18 @@ section{padding:104px 0}
     <div class="shead reveal">
       <div class="eyebrow centered">Public calls</div>
       <h2 class="section-title">Real calls. <span class="q">Real outcomes.</span></h2>
-      <p class="shead-sub">Which market do you trade?</p>
+      <p class="shead-sub">Six markets. Each post came before the move.</p>
     </div>
-    <div class="proof-tabs" role="group" aria-label="Choose your market"><button type="button" class="proof-tab active" aria-pressed="true" data-f="hl">Highlights</button><button type="button" class="proof-tab" aria-pressed="false" data-f="crypto">Bitcoin &amp; crypto <i>6</i></button><button type="button" class="proof-tab" aria-pressed="false" data-f="silver">Gold, silver &amp; platinum <i>4</i></button><button type="button" class="proof-tab" aria-pressed="false" data-f="oil">Oil <i>3</i></button><button type="button" class="proof-tab" aria-pressed="false" data-f="stocks">Stocks &amp; indices <i>3</i></button><button type="button" class="proof-tab" aria-pressed="false" data-f="vix">VIX <i>3</i></button></div>
-    <div class="proof-grid" id="proof-all" data-show="hl">
-      <div class="proof-card reveal" data-m="crypto" data-hl data-x="https://x.com/illumi_trade/status/2132776243900858478" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-btc-posts-dec2026.webp" width="2400" height="1403" alt="Bitcoin 4-hour chart with the ILT Add-on: an IllumiTrade post on Sep 21 2026 near $87k, a post on Oct 21, BTC falling to a local low near $41k in early Dec, a Dec 5 post saying the local bottom was reached and a Dec 9 post (BTC/USD, TradingView)"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label"><span>BTC — Top flagged near $87k → low near $41k (≈ −53%) · Local bottom post Dec 5</span> <span class="proof-tags"><a class="proof-x" href="https://x.com/illumi_trade/status/2132776243900858478" target="_blank" rel="noopener" onclick="event.stopPropagation()">View on X ↗</a><span class="tag tag-pred">◆ Posted live</span></span></div></div>
-      <div class="proof-card reveal" data-m="silver" data-hl onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-silver-top-jan-2026.webp" width="2400" height="1194" alt="IllumiTrade posted Expect a dump when nobody expects it on Jan 29 2026 at the silver top near $120; silver was near $53 on Nov 15 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">SILVER — Top Flagged at $120 → $53 <span class="tag tag-pred">◆ Flagged</span></div></div>
-      <div class="proof-card reveal" data-m="vix" data-hl data-x="https://x.com/illumi_trade/status/2124781353090621624" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-vix-warning-oct-2026.webp" width="2400" height="1460" alt="VIX 4-day chart with the ILT Add-on, dated Nov 23 2026: a public post on X on Oct 13 2026 with the VIX below 20, followed by a spike to 40 in November"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label"><span>VIX — Warned Oct 13 below $20 → Spike to $40 in Nov</span> <span class="proof-tags"><a class="proof-x" href="https://x.com/illumi_trade/status/2124781353090621624" target="_blank" rel="noopener" onclick="event.stopPropagation()">View on X ↗</a><span class="tag tag-conf">Confirmed</span></span></div></div>
-      <div class="proof-card reveal" data-m="oil" data-hl onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-oil-jul-2026.webp" width="1415" height="884" alt="IllumiTrade posted an ILT Diamond on WTI crude oil on Jul 6 2026 near $68; oil reached $87.7 by Jul 22"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">OIL — Diamond at $68 → $87.7 <span class="tag tag-pred">◆ Flagged</span></div></div>
-      <div class="proof-card reveal" data-m="stocks" data-hl onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/68a579c6e6e06_Gyx0Os7XAAAqd_k.webp" width="949" height="949" alt="Palantir chart with the ILT Add-on: a public post on X on Aug 13 2025 near $187, followed by a drop to about $157 by Aug 19"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">PLTR — Aug 13, 2025 post near $187 → $157 in 6 days <span class="tag tag-pred">◆ Flagged</span></div></div>
+    <div class="proof-grid proof-six" id="proof-all">
+      <div class="proof-card reveal" data-m="vix" onclick="openLightbox(this)"><div class="imgwrap"><picture><source media="(max-width:640px)" srcset="/proof-vix-oct-2025-m.webp" width="1200" height="1544"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/6924903d0090f_VIX_2025-10-10_17-34-13.webp" width="1500" height="1033" alt="VIX chart: public post on X on Oct 10 2025 at 11:56, followed by a vertical spike later the same day"></picture><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">VIX — Oct 10, 2025 post → spike the same day <span class="tag tag-conf">Confirmed</span></div></div>
+      <div class="proof-card reveal" data-m="silver" onclick="openLightbox(this)"><div class="imgwrap"><picture><source media="(max-width:640px)" srcset="/proof-silver-crash-jan-2026-m.webp" width="1200" height="1200"><img loading="lazy" decoding="async" src="/proofs/697cfc520cf9c_XAGEUR_2026-01-30_19-24-28.webp" width="1500" height="917" alt="SILVER/EUR chart with the ILT Add-on: public post on X on Jan 29 2026 at 16:00 near the top around 100 euros, then a drop to about 66 euros on Jan 30"></picture><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">SILVER — Jan 29, 2026 post near the top (≈ €100) → €66 the next day <span class="tag tag-pred">◆ Posted live</span></div></div>
       <div class="proof-card reveal" data-m="crypto" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/65a106cfdd206_6584311dc999c_INJUSDT.P_2023-12-21_13-34-24.webp" width="1300" height="1494" alt="Injective (INJ) chart: public post on X in late September 2023 near $7, then a rise to about $42 in December 2023"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">INJ — Sep 2023 post near $7 → $42 in Dec <span class="tag tag-major">+ Major</span></div></div>
-      <div class="proof-card reveal" data-m="crypto" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proofs/67652773480c9_BTCUSDT.P_2024-12-20_09-13-19.webp" width="778" height="872" alt="Bitcoin chart: public post on X on Oct 13 2024 near $63k, then a rise to about $106k by mid December 2024"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Oct 13, 2024 post near $63k → $106k by mid-Dec <span class="tag tag-pred">◆ Posted live</span></div></div>
-      <div class="proof-card reveal" data-m="silver" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proofs/691dc82dcbb76_PLATINUM_2025-11-19_14-24-32.webp" width="1500" height="944" alt="Platinum daily chart with the ILT Add-on: public post on X on Mar 10 2025 near $960, then a rise above $1,650 in October 2025"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">PLATINUM — Mar 10, 2025 post near $960 → above $1,650 in Oct <span class="tag tag-pred">◆ Posted live</span></div></div>
       <div class="proof-card reveal" data-m="crypto" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/65a1061ab86d8_659556581b9db_BTCUSD_2024-01-03_13-30-11.webp" width="1782" height="1493" alt="Bitcoin chart: public post on X on Jan 3 2024 at 10:32 near $45.4k, followed by a drop to about $41.2k shortly after 13:00"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Jan 3, 2024 post near $45.4k → $41.2k in under 3 hours <span class="tag tag-pred">◆ Flagged</span></div></div>
-      <div class="proof-card reveal" data-m="vix" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/6924903d0090f_VIX_2025-10-10_17-34-13.webp" width="1500" height="1033" alt="VIX chart: public post on X on Oct 10 2025 at 11:56, followed by a vertical spike later the same day"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">VIX — Oct 10, 2025 post → spike the same day <span class="tag tag-conf">Confirmed</span></div></div>
       <div class="proof-card reveal" data-m="stocks" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-spx-dec2023.webp" width="1668" height="1582" alt="S&amp;P 500 intraday chart: public post on X near 4,775 with the ILT Add-on, followed by a drop to 4,698 within about two hours (Dec 2023)"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">SPX — Dec 2023 post near 4,775 → 4,698 in ~2 hours <span class="tag tag-pred">◆ Posted live</span></div></div>
       <div class="proof-card reveal" data-m="oil" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-oil-apr-2026.webp" width="1500" height="1500" alt="IllumiTrade posted on WTI crude oil on Apr 7 2026 near $108; oil fell to about $91 the next day"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">OIL — $108 Top Flagged → $91 <span class="tag tag-pred">◆ Flagged</span></div></div>
-      <div class="proof-card reveal" data-m="crypto" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/65ccf007aad58_GGTiBwnWkAAeH5-.webp" width="1200" height="1200" alt="Bitcoin chart: public post on X on Jan 26 2024 near $40k, then a rise to about $51.7k in mid February 2024"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Jan 26, 2024 post near $40k → $51.7k in Feb <span class="tag tag-major">+ Major</span></div></div>
-      <div class="proof-card reveal" data-m="vix" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-vix-may-2025.webp" width="853" height="918" alt="ILT Diamond on VIX May 18 2025, followed by an overnight gap from 17.25 to 19.85"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">VIX — Diamond → +15% Overnight Gap <span class="tag tag-pred">◆ Flagged</span></div></div>
-      <div class="proof-card reveal" data-m="silver" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-silver-surge-sep25.webp" width="2200" height="1380" alt="SILVER/EUR 5-minute chart with the ILT Add-on: a public Diamond post at 08:53 on Sep 25 2025, followed by a straight surge of about +2% in 80 minutes"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">SILVER — Diamond at 08:53 → +2% in ~80 min (5-min chart) <span class="tag tag-pred">◆ Flagged</span></div></div>
-      <div class="proof-card reveal" data-m="stocks" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/68e373332d913_G2j30dIXAAA80Z8.webp" width="1500" height="883" alt="Societe Generale 8-hour chart with the ILT Add-on: public post on X on Aug 14 2025 near 58 euros, then a drop to 51.4 euros on Aug 26"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">SOCIÉTÉ GÉNÉRALE — Aug 14, 2025 post near €58 → €51.4 on Aug 26 <span class="tag tag-pred">◆ Flagged</span></div></div>
-      <div class="proof-card reveal" data-m="crypto" data-x="https://x.com/illumi_trade/status/2119416125670801811" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-usdt-supply-top-2026-nov8.webp" width="1300" height="1300" alt="Public call on Oct 9 2026: ILT Diamond alerts on the GCL at the top of the USDT supply chart, followed by a drop from about $184.1B to $176.8B by Nov 8 as stablecoin liquidity left crypto"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label"><span>USDT SUPPLY — Top Flagged Oct 9, 2026 → <span style="white-space:nowrap">−$7.3B</span> Liquidity Out</span> <span class="proof-tags"><a class="proof-x" href="https://x.com/illumi_trade/status/2119416125670801811" target="_blank" rel="noopener" onclick="event.stopPropagation()">View on X ↗</a><span class="tag tag-pred">◆ Flagged</span></span></div></div>
-      <div class="proof-card reveal" data-m="oil" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/68fa004542d53_25329c56-87d3-4094-94bd-04571255617d.webp" width="897" height="897" alt="Oil chart: public post on X on Oct 21 2025 near $57, then a rise to about $61.7"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">OIL — Oct 21, 2025 post near $57 → $61.7 <span class="tag tag-conf">Confirmed</span></div></div>
-      <div class="proof-card reveal" data-m="silver" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-gold-top-2026.webp" width="1600" height="974" alt="Gold 4-hour chart with the ILT Add-on: public post on X on Aug 26 2026 near $4,640, then a drop to about $4,180 by Sep 28"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">GOLD — Aug 26, 2026 post near $4,640 → $4,180 a month later <span class="tag tag-pred">◆ Posted live</span></div></div>
-      <button class="wall-more proof-more" type="button" id="proof-more">See all 19 charts ↓</button>
+      <div hidden class="proof-card reveal" data-m="crypto" data-hl data-x="https://x.com/illumi_trade/status/2132776243900858478" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-btc-posts-dec2026.webp" width="2400" height="1403" alt="Bitcoin 4-hour chart with the ILT Add-on: an IllumiTrade post on Sep 21 2026 near $87k, a post on Oct 21, BTC falling to a local low near $41k in early Dec, a Dec 5 post saying the local bottom was reached and a Dec 9 post (BTC/USD, TradingView)"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label"><span>BTC — Top flagged near $87k → low near $41k (≈ −53%) · Local bottom post Dec 5</span> <span class="proof-tags"><a class="proof-x" href="https://x.com/illumi_trade/status/2132776243900858478" target="_blank" rel="noopener" onclick="event.stopPropagation()">View on X ↗</a><span class="tag tag-pred">◆ Posted live</span></span></div></div>
     </div>
+    <p class="proof-x-all"><a href="https://x.com/illumi_trade" target="_blank" rel="noopener">See all 300+ dated calls on X ↗</a></p>
     <p class="proof-fine">Selected past examples. Not every call plays out, and past calls do not guarantee future ones.</p>
   </div>
 </section>
@@ -1586,7 +1594,7 @@ section{padding:104px 0}
         <div class="price-billing">7 days free, then $80/mo until you cancel</div>
         <div class="price-divider"></div>
         <div class="pay"><a href="https://buy.stripe.com/bJe7sK0Jnd4t4uEfxK0Ba0b" data-plan="monthly" target="_blank" rel="noopener" class="btn-plan">Start free week →</a></div>
-        <div class="near-trust">$0 today. Card required so your access starts instantly. Reminder email 2 days before day 7. <a href="https://billing.stripe.com/p/login/cNidR877L6G56CM85i0Ba00" target="_blank" rel="noopener">Cancel in 1 click</a>.</div>
+        <div class="near-trust">$0 today. Card required to start the trial. Access within a few hours (24h max). Reminder email 2 days before day 7. <a href="https://billing.stripe.com/p/login/cNidR877L6G56CM85i0Ba00" target="_blank" rel="noopener">Cancel in 1 click</a>.</div>
       </div>
       <div class="price-card pc-m3 pc-extra">
         <span class="price-tag trial">◆ 14-day money-back</span>
@@ -1871,26 +1879,6 @@ if ('IntersectionObserver' in window) {
   setTimeout(function(){ tiles.forEach(function(t){ t.classList.remove('wt-hide'); }); }, 15000);
 })();
 
-// ─── PROOF: choose your market ───
-function showProof(f){
-  var g=document.getElementById('proof-all'), wide=null;
-  g.setAttribute('data-show',f);
-  g.querySelectorAll('.proof-card').forEach(function(c){
-    var on = f==='all' || (f==='hl' ? c.hasAttribute('data-hl') : c.getAttribute('data-m')===f);
-    c.hidden=!on; c.classList.remove('wide','last');
-    if(on){ if(!wide){ wide=c; c.classList.add('wide'); } if(f!=='hl') c.classList.remove('wt-hide'); }
-  });
-  var vis=[].filter.call(g.querySelectorAll('.proof-card'),function(c){return !c.hidden;});
-  if(vis.length>1 && vis.length%2===0) vis[vis.length-1].classList.add('last');
-  document.getElementById('proof-more').hidden = f!=='hl';
-  document.querySelectorAll('.proof-tab').forEach(function(t){ var a=t.getAttribute('data-f')===f; t.classList.toggle('active',a); t.setAttribute('aria-pressed',a?'true':'false'); });
-}
-document.querySelectorAll('.proof-tab').forEach(function(t){ t.addEventListener('click',function(){
-  showProof(t.getAttribute('data-f')); try{ window.ILT&&ILT.track('proof_market',{market:t.getAttribute('data-f')}); }catch(e){}
-}); });
-document.getElementById('proof-more').addEventListener('click',function(){ showProof('all'); });
-showProof('hl');
-
 // ─── LIGHTBOX (gallery mode) ───
 var lbCards = [], lbIndex = 0;
 function visibleProofCards(){
@@ -1917,7 +1905,7 @@ function renderLightbox(){
   document.getElementById('lightbox-count').textContent = (lbIndex+1) + ' / ' + lbCards.length;
 }
 function openLightbox(card){
-  lbCards = visibleProofCards();
+  lbCards = card.hidden ? [card] : visibleProofCards();
   lbIndex = Math.max(0, lbCards.indexOf(card));
   if(lbCards.length === 0){ lbCards = [card]; lbIndex = 0; }
   renderLightbox();
@@ -1989,7 +1977,6 @@ function openLatestCall(bar){
   var img = file && document.querySelector('.proof-card img[src$="' + file + '"]');
   if(!img) return true; // fallback: plain jump to #proof
   var card = img.closest('.proof-card');
-  if(card.hidden) showProof('all');
   openLightbox(card);
   return false;
 }
@@ -2171,7 +2158,7 @@ function openLatestCall(bar){
 (function(){
   var API='/api/checkout', STRIPE_JS='https://js.stripe.com/dahlia/stripe.js';
   var PLANS={
-    monthly:{name:'1 Month', sub:'7 days free · then $80/mo · cancel in 1 click', cta:'Start my free week', then:'Then $80/mo after your 7-day trial', why:'$0 today. Card required so your access starts instantly. Reminder email 2 days before day 7. Cancel in 1 click.', trust:'$0 today · Cancel in 1 click'},
+    monthly:{name:'1 Month', sub:'7 days free · then $80/mo · cancel in 1 click', cta:'Start my free week', then:'Then $80/mo after your 7-day trial', why:'$0 today. Card required to start the trial. Access within a few hours (24h max). Reminder email 2 days before day 7. Cancel in 1 click.', trust:'$0 today · Cancel in 1 click'},
     m3:{name:'3 Months', sub:'One-time $210 · save $30 · no auto-renew', cta:'Pay & get access', then:'One-time payment · no auto-renew', trust:'One-time payment · 14-day money-back guarantee'},
     m6:{name:'6 Months', sub:'One-time $360 · save $120 · no auto-renew', cta:'Pay & get access', then:'One-time payment · no auto-renew', trust:'One-time payment · 14-day money-back guarantee'},
     y1:{name:'1 Year', sub:'One-time $699 · save $261 · no auto-renew', cta:'Pay & get access', then:'One-time payment · no auto-renew', trust:'One-time payment · 14-day money-back guarantee'},
