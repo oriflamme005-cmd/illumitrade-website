@@ -1103,6 +1103,21 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
 #proof-all .proof-zoom{top:12px;left:12px;right:auto;bottom:auto}
 #proof-all .imgwrap:has(img[src*="oil-apr"]) .proof-zoom{top:auto;bottom:12px}
 @media (max-width:1000px){#proof-all > .proof-card:nth-child(n) img{height:auto;min-height:0}}
+
+/* ── Dec 23 (2): VIX chart on top; on a phone it sits right under the headline ── */
+.hv-chart picture{display:block}
+@media (max-width:640px){
+  .hero .hero-grid h1{order:2}
+  .hero .hero-grid>.hv-proof{order:3;margin-top:20px}
+  .hero .hero-grid .hero-cta{order:4;margin-top:20px}
+  .hero .hero-grid .offer-chips{order:5}
+  .hero .hero-grid .hero-badge{order:1;}
+  .hero .hero-grid .hero-checks{order:6;margin-top:22px}
+  .hero .hero-grid .lede{order:7;margin-top:18px}
+  .hero .hero-grid .offer-alt{order:8;margin-top:18px}
+  .hero .hero-grid .hero-proof,.hero .hero-grid .hero-quote{order:9}
+  .hv-proof figcaption.slim{padding:10px 14px}
+}
 </style>
 </head>
 <body>
@@ -1170,12 +1185,11 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
       <div class="frame">
         <span class="corner tl"></span><span class="corner br"></span>
         <div class="hv-chart">
-        <img src="/hero-silver-diamond.webp" width="1544" height="1544" fetchpriority="high" alt="ILT® indicator displayed on a silver chart in TradingView, October 2024">
-        <span class="hv-ring" aria-hidden="true"></span>
+        <picture><source media="(max-width:640px)" srcset="/hero-vix-oct-2025-m.webp" width="880" height="810"><img src="/hero-vix-oct-2025.webp" width="1033" height="1010" fetchpriority="high" alt="ILT® indicator displayed on a VIX chart in TradingView, October 2025"></picture>
       </div>
       </div>
       <figcaption class="slim">
-        <div class="cap-fine">Chart example · SILVER · Oct 2024. Selected historical example. Not a trading result and not indicative of future performance.</div>
+        <div class="cap-fine">Chart example · VIX · Oct 2025. Selected historical example. Not a trading result and not indicative of future performance.</div>
       </figcaption>
       <svg class="hv-neon" aria-hidden="true" focusable="false">
         <defs>
@@ -1214,11 +1228,11 @@ body.co-lock .m-cta{transform:translateY(110%)!important;}
     </div>
 
     <div class="proof-grid" id="proof-all">
-      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><picture><source media="(max-width:640px)" srcset="/proof-vix-oct-2025-m.webp" width="1200" height="1544"><img loading="lazy" decoding="async" src="/proofs/6924903d0090f_VIX_2025-10-10_17-34-13.webp" width="1500" height="1033" alt="ILT® on TradingView — VIX — Oct 2025"></picture><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">VIX — Oct 2025 <span class="tag tag-conf">Chart example</span></div></div>
-      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><picture><source media="(max-width:640px)" srcset="/proof-silver-crash-jan-2026-m.webp" width="1200" height="1200"><img loading="lazy" decoding="async" src="/proofs/697cfc520cf9c_XAGEUR_2026-01-30_19-24-28.webp" width="1500" height="917" alt="ILT® on TradingView — SILVER/EUR — Jan 2026"></picture><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">SILVER/EUR — Jan 2026 <span class="tag tag-conf">Chart example</span></div></div>
       <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proofs/65a106cfdd206_6584311dc999c_INJUSDT.P_2023-12-21_13-34-24.webp" width="1300" height="1494" alt="ILT® on TradingView — INJ — Sep–Dec 2023"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">INJ — Sep–Dec 2023 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><picture><source media="(max-width:640px)" srcset="/proof-silver-crash-jan-2026-m.webp" width="1200" height="1200"><img loading="lazy" decoding="async" src="/proofs/697cfc520cf9c_XAGEUR_2026-01-30_19-24-28.webp" width="1500" height="917" alt="ILT® on TradingView — SILVER/EUR — Jan 2026"></picture><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">SILVER/EUR — Jan 2026 <span class="tag tag-conf">Chart example</span></div></div>
       <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proofs/65a1061ab86d8_659556581b9db_BTCUSD_2024-01-03_13-30-11.webp" width="1782" height="1493" alt="ILT® on TradingView — BTC — Jan 2024"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Jan 2024 <span class="tag tag-conf">Chart example</span></div></div>
       <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-spx-dec2023.webp" width="1668" height="1582" alt="ILT® on TradingView — S&amp;P 500 — Dec 2023"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">S&amp;P 500 — Dec 2023 <span class="tag tag-conf">Chart example</span></div></div>
+      <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proofs/68a579c6e6e06_Gyx0Os7XAAAqd_k.webp" width="949" height="949" alt="ILT® on TradingView — PLTR — Aug 2025"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">PLTR — Aug 2025 <span class="tag tag-conf">Chart example</span></div></div>
       <div class="proof-card reveal" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-oil-apr-2026.webp" width="1500" height="1500" alt="ILT® on TradingView — OIL — Apr 2026"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">OIL — Apr 2026 <span class="tag tag-conf">Chart example</span></div></div>
     </div>
     <p class="gal-note reveal">Chart examples show how the indicator displays, not trading results or predictions. Not financial advice.</p>

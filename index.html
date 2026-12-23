@@ -1263,6 +1263,21 @@ section{padding:104px 0}
   .hero-grid .offer-alt{order:7;margin-top:20px}
   .hero-grid .hero-quote{order:8}
 }
+
+/* ── Dec 23 (2): VIX chart on top; on a phone it sits right under the headline ── */
+.hv-chart picture{display:block}
+@media (max-width:640px){
+  .hero .hero-grid h1{order:2}
+  .hero .hero-grid>.hv-proof{order:3;margin-top:20px}
+  .hero .hero-grid .hero-cta{order:4;margin-top:20px}
+  .hero .hero-grid .offer-chips{order:5}
+  .hero .hero-grid .hero-badge{order:6;margin:18px 0 0}
+  .hero .hero-grid .hero-checks{order:6;margin-top:22px}
+  .hero .hero-grid .lede{order:7;margin-top:18px}
+  .hero .hero-grid .offer-alt{order:8;margin-top:18px}
+  .hero .hero-grid .hero-proof,.hero .hero-grid .hero-quote{order:9}
+  .hv-proof figcaption.slim{padding:10px 14px}
+}
 </style>
 </head>
 <body>
@@ -1327,16 +1342,15 @@ section{padding:104px 0}
       <blockquote class="hero-quote reveal"><q>Coming back to the best tool I've used. I tried some others &amp; have to say you developed a monster.</q><cite>Member message · <a href="#testimonials">More member messages ↓</a></cite></blockquote>
     </div>
     <figure class="hv-proof">
-      <div class="hv-bar" aria-hidden="true"><span class="hv-dots"><i></i><i></i><i></i></span><span class="hv-t">ILT® on TradingView</span><span class="hv-st">SILVER · Oct 2024</span></div>
+      <div class="hv-bar" aria-hidden="true"><span class="hv-dots"><i></i><i></i><i></i></span><span class="hv-t">ILT® on TradingView</span><span class="hv-st">VIX · Oct 2025</span></div>
       <div class="frame">
         <span class="corner tl"></span><span class="corner br"></span>
         <div class="hv-chart">
-        <img src="/hero-silver-diamond.webp" width="1544" height="1544" fetchpriority="high" alt="Silver chart with the ILT Add-on: an IllumiTrade post with a Diamond on Oct 17 2024 near $31.5, then silver near $34 on Oct 21">
-        <span class="hv-ring" aria-hidden="true"></span>
+        <picture><source media="(max-width:640px)" srcset="/hero-vix-oct-2025-m.webp" width="880" height="810"><img src="/hero-vix-oct-2025.webp" width="1033" height="1010" fetchpriority="high" alt="VIX chart with the ILT Add-on: an IllumiTrade post on X on Oct 10 2025 at 11:56, followed by a vertical spike later the same day"></picture>
         </div>
       </div>
       <figcaption class="slim">
-        <div class="cap-fine">Chart example · SILVER · Oct 17 to 21, 2024. Selected historical example, not a trading result.</div>
+        <div class="cap-fine">VIX · Oct 10, 2025: posted at 11:56, spike the same day. Selected historical example, not a trading result.</div>
       </figcaption>
       <svg class="hv-neon" aria-hidden="true" focusable="false">
         <defs>
@@ -1415,11 +1429,11 @@ section{padding:104px 0}
       <p class="shead-sub">Six markets. Each post came before the move.</p>
     </div>
     <div class="proof-grid proof-six" id="proof-all">
-      <div class="proof-card reveal" data-m="vix" onclick="openLightbox(this)"><div class="imgwrap"><picture><source media="(max-width:640px)" srcset="/proof-vix-oct-2025-m.webp" width="1200" height="1544"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/6924903d0090f_VIX_2025-10-10_17-34-13.webp" width="1500" height="1033" alt="VIX chart: public post on X on Oct 10 2025 at 11:56, followed by a vertical spike later the same day"></picture><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">VIX — Oct 10, 2025 post → spike the same day <span class="tag tag-conf">Confirmed</span></div></div>
-      <div class="proof-card reveal" data-m="silver" onclick="openLightbox(this)"><div class="imgwrap"><picture><source media="(max-width:640px)" srcset="/proof-silver-crash-jan-2026-m.webp" width="1200" height="1200"><img loading="lazy" decoding="async" src="/proofs/697cfc520cf9c_XAGEUR_2026-01-30_19-24-28.webp" width="1500" height="917" alt="SILVER/EUR chart with the ILT Add-on: public post on X on Jan 29 2026 at 16:00 near the top around 100 euros, then a drop to about 66 euros on Jan 30"></picture><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">SILVER — Jan 29, 2026 post near the top (≈ €100) → €66 the next day <span class="tag tag-pred">◆ Posted live</span></div></div>
       <div class="proof-card reveal" data-m="crypto" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/65a106cfdd206_6584311dc999c_INJUSDT.P_2023-12-21_13-34-24.webp" width="1300" height="1494" alt="Injective (INJ) chart: public post on X in late September 2023 near $7, then a rise to about $42 in December 2023"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">INJ — Sep 2023 post near $7 → $42 in Dec <span class="tag tag-major">+ Major</span></div></div>
+      <div class="proof-card reveal" data-m="silver" onclick="openLightbox(this)"><div class="imgwrap"><picture><source media="(max-width:640px)" srcset="/proof-silver-crash-jan-2026-m.webp" width="1200" height="1200"><img loading="lazy" decoding="async" src="/proofs/697cfc520cf9c_XAGEUR_2026-01-30_19-24-28.webp" width="1500" height="917" alt="SILVER/EUR chart with the ILT Add-on: public post on X on Jan 29 2026 at 16:00 near the top around 100 euros, then a drop to about 66 euros on Jan 30"></picture><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">SILVER — Jan 29, 2026 post near the top (≈ €100) → €66 the next day <span class="tag tag-pred">◆ Posted live</span></div></div>
       <div class="proof-card reveal" data-m="crypto" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/65a1061ab86d8_659556581b9db_BTCUSD_2024-01-03_13-30-11.webp" width="1782" height="1493" alt="Bitcoin chart: public post on X on Jan 3 2024 at 10:32 near $45.4k, followed by a drop to about $41.2k shortly after 13:00"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">BTC — Jan 3, 2024 post near $45.4k → $41.2k in under 3 hours <span class="tag tag-pred">◆ Flagged</span></div></div>
       <div class="proof-card reveal" data-m="stocks" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-spx-dec2023.webp" width="1668" height="1582" alt="S&amp;P 500 intraday chart: public post on X near 4,775 with the ILT Add-on, followed by a drop to 4,698 within about two hours (Dec 2023)"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">SPX — Dec 2023 post near 4,775 → 4,698 in ~2 hours <span class="tag tag-pred">◆ Posted live</span></div></div>
+      <div class="proof-card reveal" data-m="stocks" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="https://www.illumitrade.com/proofs/68a579c6e6e06_Gyx0Os7XAAAqd_k.webp" width="949" height="949" alt="Palantir chart with the ILT Add-on: a public post on X on Aug 13 2025 near $187, followed by a drop to about $157 by Aug 19"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">PLTR — Aug 13, 2025 post near $187 → $157 in 6 days <span class="tag tag-pred">◆ Flagged</span></div></div>
       <div class="proof-card reveal" data-m="oil" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-oil-apr-2026.webp" width="1500" height="1500" alt="IllumiTrade posted on WTI crude oil on Apr 7 2026 near $108; oil fell to about $91 the next day"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label">OIL — $108 Top Flagged → $91 <span class="tag tag-pred">◆ Flagged</span></div></div>
       <div hidden class="proof-card reveal" data-m="crypto" data-hl data-x="https://x.com/illumi_trade/status/2132776243900858478" onclick="openLightbox(this)"><div class="imgwrap"><img loading="lazy" decoding="async" src="/proof-btc-posts-dec2026.webp" width="2400" height="1403" alt="Bitcoin 4-hour chart with the ILT Add-on: an IllumiTrade post on Sep 21 2026 near $87k, a post on Oct 21, BTC falling to a local low near $41k in early Dec, a Dec 5 post saying the local bottom was reached and a Dec 9 post (BTC/USD, TradingView)"><span class="proof-zoom">⛶ Fullscreen</span></div><div class="proof-card-label"><span>BTC — Top flagged near $87k → low near $41k (≈ −53%) · Local bottom post Dec 5</span> <span class="proof-tags"><a class="proof-x" href="https://x.com/illumi_trade/status/2132776243900858478" target="_blank" rel="noopener" onclick="event.stopPropagation()">View on X ↗</a><span class="tag tag-pred">◆ Posted live</span></span></div></div>
     </div>
