@@ -484,7 +484,7 @@ body{font-synthesis:none;font-variant-ligatures:none}
 <div class="proof-card z-call" onclick="openLightbox(this)"><div class="z-tw"><img src="/logo.png" width="34" height="34" alt="" loading="lazy"><div><b>IllumiTrade®</b><span>@illumi_trade, Sep 21, 2026, 21:41</span></div><p>#Bitcoin<br>&amp; now <s class="down">◆</s> on the #GCL.</p></div><button type="button" class="z-crop" aria-label="Bitcoin. Open the full screenshot"><img loading="lazy" decoding="async" src="/proof-btc-top-bottom-dec2026.webp" width="1700" height="992" alt="Bitcoin chart in TradingView with ILT®, with our public post on X of Sep 21, 2026" style="width:153.15%;left:-28.65%;top:-3.24%"></button><div class="proof-card-label"><b>Bitcoin</b> <span class="n">Sep 21, 2026</span></div></div>
 <div class="proof-card z-call" onclick="openLightbox(this)"><div class="z-tw"><img src="/logo.png" width="34" height="34" alt="" loading="lazy"><div><b>IllumiTrade®</b><span>@illumi_trade, Oct 16, 2026, 10:58</span></div><p>Time to buy or sell a supercar?<br>Answer on $UKOIL Soon 👀 💎</p></div><button type="button" class="z-crop" aria-label="Brent. Open the full screenshot"><img loading="lazy" decoding="async" src="/proof-brent-breakout-2026.webp" width="1200" height="1200" alt="Brent chart in TradingView with ILT®, with our public post on X of Oct 16, 2026" style="width:108.11%;left:0.00%;top:-3.24%"></button><div class="proof-card-label"><b>Brent</b> <span class="n">Oct 16, 2026</span></div></div>
 <div class="proof-card z-call" onclick="openLightbox(this)"><div class="z-tw"><img src="/logo.png" width="34" height="34" alt="" loading="lazy"><div><b>IllumiTrade®</b><span>@illumi_trade, Jul 6, 2026, 10:31</span></div><p>Here we go again $OIL</p></div><button type="button" class="z-crop" aria-label="Oil. Open the full screenshot"><img loading="lazy" decoding="async" src="/proof-oil-jul-2026.webp" width="1415" height="884" alt="Oil chart in TradingView with ILT®, with our public post on X of Jul 6, 2026" style="width:140.10%;left:-35.64%;top:-1.66%"></button><div class="proof-card-label"><b>Oil</b> <span class="n">Jul 6, 2026</span></div></div>
-<div class="proof-card z-call" onclick="openLightbox(this)"><div class="z-tw"><img src="/logo.png" width="34" height="34" alt="" loading="lazy"><div><b>IllumiTrade®</b><span>@illumi_trade, Mar 10, 2025, 10:19</span></div><p>In the future you will be shocked by $XPTUSD 💎</p></div><button type="button" class="z-crop" aria-label="Platinum. Open the full screenshot"><img loading="lazy" decoding="async" src="/proofs/691dc82dcbb76_PLATINUM_2025-11-19_14-24-32.webp" width="1500" height="944" alt="Platinum chart in TradingView with ILT®, with our public post on X of Mar 10, 2025" style="width:138.89%;left:-34.26%;top:-2.00%"></button><div class="proof-card-label"><b>Platinum</b> <span class="n">Mar 10, 2025</span></div></div>
+<div class="proof-card z-call" onclick="openLightbox(this)"><div class="z-tw"><img src="/logo.png" width="34" height="34" alt="" loading="lazy"><div><b>IllumiTrade®</b><span>@illumi_trade, Mar 10, 2025, 10:19</span></div><p>In the future you will be shocked by $XPTUSD 💎</p></div><button type="button" class="z-crop" aria-label="Platinum. Open the full screenshot"><img loading="lazy" decoding="async" src="/proofs/691dc82dcbb76_PLATINUM_2025-11-19_14-24-32.webp" width="1500" height="944" alt="Platinum chart in TradingView with ILT®, with our public post on X of Mar 10, 2025" style="width:138.89%;left:-34.26%;top:-2.00%"></button><div class="proof-card-label"><b>Platinum</b> <span class="n">Mar 10, 2025</span></div></div>
   </div>
   <details class="z-more z-calls"><summary><i></i>See 12 more charts, back to 2023</summary><div class="z-grid3"><div class="proof-card" onclick="openLightbox(this)"><button type="button" class="z-shot" aria-label="Gold, Aug 26, 2026, one month. Open the original screenshot"><img loading="lazy" decoding="async" src="/proof-gold-top-2026.webp" alt="Gold: public post on X, Aug 26, 2026, one month"></button><div class="proof-card-label"><b>Gold</b> <span class="n">Aug 26, 2026</span></div></div>
 <div class="proof-card" onclick="openLightbox(this)"><button type="button" class="z-shot" aria-label="Silver, Jul 8, 2026, under an hour. Open the original screenshot"><img loading="lazy" decoding="async" src="/proof-silver-jul2026.webp" alt="Silver: public post on X, Jul 8, 2026, under an hour"></button><div class="proof-card-label"><b>Silver</b> <span class="n">Jul 8, 2026</span></div></div>
@@ -744,13 +744,13 @@ var lbCards = [], lbIndex = 0;
 function visibleProofCards(){
   return Array.prototype.filter.call(
     document.querySelectorAll('.proof-card'),
-    function(c){ var g = c.closest('.proof-grid'); return !g || g.style.display !== 'none'; }
+    function(c){ return !c.hidden; }
   );
 }
 function renderLightbox(){
   var card = lbCards[lbIndex];
   if(!card) return;
-  var img = card.querySelector('img');
+  var img = card.querySelector('.z-crop img') || card.querySelector('img');
   var label = card.querySelector('.proof-card-label');
   document.getElementById('lightbox-img').src = img.src;
   document.getElementById('lightbox-img').alt = img.alt || 'Enlarged chart';
@@ -765,7 +765,7 @@ function renderLightbox(){
   document.getElementById('lightbox').classList.toggle('one',lbCards.length<2); document.getElementById('lightbox-count').textContent = (lbIndex+1) + ' / ' + lbCards.length;
 }
 function openLightbox(card){
-  lbCards = visibleProofCards();
+  lbCards = card.hidden ? [card] : visibleProofCards();
   lbIndex = Math.max(0, lbCards.indexOf(card));
   if(lbCards.length === 0){ lbCards = [card]; lbIndex = 0; }
   renderLightbox();

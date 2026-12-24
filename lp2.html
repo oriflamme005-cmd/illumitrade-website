@@ -748,7 +748,7 @@ function visibleProofCards(){
 function renderLightbox(){
   var card = lbCards[lbIndex];
   if(!card) return;
-  var img = card.querySelector('img');
+  var img = card.querySelector('.z-crop img') || card.querySelector('img');
   var label = card.querySelector('.proof-card-label');
   document.getElementById('lightbox-img').src = img.src;
   document.getElementById('lightbox-img').alt = img.alt || 'Enlarged chart';
@@ -763,7 +763,7 @@ function renderLightbox(){
   document.getElementById('lightbox').classList.toggle('one',lbCards.length<2); document.getElementById('lightbox-count').textContent = (lbIndex+1) + ' / ' + lbCards.length;
 }
 function openLightbox(card){
-  lbCards = visibleProofCards();
+  lbCards = card.hidden ? [card] : visibleProofCards();
   lbIndex = Math.max(0, lbCards.indexOf(card));
   if(lbCards.length === 0){ lbCards = [card]; lbIndex = 0; }
   renderLightbox();
